@@ -1,0 +1,597 @@
+[
+ {
+  "id": "TSS001",
+  "kategori": "tesisat",
+  "ad": "Çamaşır makinesi su giriş hortumu sızdırıyor",
+  "foto_ipuclari": [
+   "Çamaşır makinesinin arkasından ara musluğa giden gri veya beyaz hortum",
+   "Hortum somununun altında damla veya ıslaklık",
+   "Hortum çatlamış, kabarmış veya ezilmiş"
+  ],
+  "benzer_arizalar": [
+   "TSS002",
+   "TSS009",
+   "TSS010"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Çamaşır makinesi su giriş hortumu 3/4\"",
+    "miktar": "1 adet",
+    "not": "Boyunu ölç (1,5 m, 2 m, 3 m); iki ucu da 3/4\" olmalı",
+    "arama": "çamaşır makinesi giriş hortumu"
+   },
+   {
+    "ad": "Makine hortumu contası 3/4\"",
+    "miktar": "2 adet",
+    "not": "Sadece somun sızdırıyorsa conta değiştirmek yeter",
+    "arama": "makine hortum contası"
+   }
+  ],
+  "aletler": [
+   "Kova ve bez",
+   "Düz tornavida (conta çıkarmak için)"
+  ],
+  "uyarilar": [
+   "Önce makinenin fişini çek; ıslak elle fişe dokunma.",
+   "Plastik somunları sadece elle sık, pense kullanma; çatlar.",
+   "Contalı hortuma teflon sarma."
+  ],
+  "adimlar": [
+   "Makinenin fişini prizden çek.",
+   "Makinenin ara musluğunu saat yönünde sonuna kadar çevirip kapat.",
+   "Altına kova ve bez koy, fotoğraf çek.",
+   "Hortumu önce musluk ucundan, sonra makine ucundan saat yönünün tersine elle çevirerek sök.",
+   "Somunların içindeki contaya bak. Ezik, sert veya kayıpsa yenisini tak.",
+   "Hortum çatlak veya kabarıksa yenisini aynı boyda al.",
+   "Hortumu makineye ve musluğa saat yönünde elle sık, hortum kıvrılmasın.",
+   "Ara musluğu yavaşça aç, iki ucu kuru peçeteyle kontrol et.",
+   "Fişi kuru elle tak, kısa bir program başlat ve su alırken tekrar bak."
+  ],
+  "ustaya_git": [
+   "Su makinenin altından veya içinden geliyorsa (yetkili servis)",
+   "Ara musluk kapanmıyorsa veya gövdesinden su sızıyorsa",
+   "Prize veya fişe su değdiyse: sigortayı kapat, elektrikçi çağır"
+  ],
+  "kontrol": "Makine su alırken ve sonrasında 10 dakika boyunca hortum uçları kuru kalıyor.",
+  "riskli_yonlendirme": "RSK015"
+ },
+ {
+  "id": "TSS002",
+  "kategori": "tesisat",
+  "ad": "Bulaşık makinesi su giriş hortumu sızdırıyor",
+  "foto_ipuclari": [
+   "Eviye altındaki ara musluktan bulaşık makinesine giden hortum",
+   "Hortum bağlantısının altında ıslak dolap tabanı",
+   "Hortumun ucunda kutu şeklinde su kesme parçası olabilir"
+  ],
+  "benzer_arizalar": [
+   "TSS001",
+   "GDR013",
+   "TSS010"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Bulaşık makinesi su giriş hortumu 3/4\"",
+    "miktar": "1 adet",
+    "not": "Boyunu ölç; uçlarında kutulu su kesme parçası olan hortum makineye özeldir, servisten alınır",
+    "arama": "bulaşık makinesi giriş hortumu"
+   },
+   {
+    "ad": "Makine hortumu contası 3/4\"",
+    "miktar": "2 adet",
+    "not": "",
+    "arama": "makine hortum contası"
+   }
+  ],
+  "aletler": [
+   "Kova ve bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Önce makinenin fişini çek.",
+   "Plastik somunları elle sık.",
+   "Su kesme kutulu hortumu kesme veya açma; içinde elektrik parçası var."
+  ],
+  "adimlar": [
+   "Makinenin fişini prizden çek.",
+   "Eviye altındaki makine ara musluğunu saat yönünde kapat.",
+   "Dolabın tabanına bez ser, altına küçük kap koy, fotoğraf çek.",
+   "Sızıntının hortum somunundan mı, hortum gövdesinden mi geldiğini peçeteyle bul.",
+   "Somunsa: saat yönünün tersine elle sök, contayı değiştir, saat yönünde elle sık.",
+   "Hortum çatlaksa ve düz hortumsa: makinenin arkasındaki ucu da sök, aynı boyda yenisini tak.",
+   "Hortum makineyle dolap arasında ezilmesin; makineyi yerine iterken kontrol et.",
+   "Ara musluğu yavaşça aç, fişi kuru elle tak.",
+   "Kısa program başlat, su alırken bağlantıyı peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Su kesme kutusu çatlak veya ondan sızıyorsa (yetkili servis)",
+   "Su makinenin içinden veya altından geliyorsa",
+   "Dolap tabanı şişmiş ve priz yakınında ıslaklık varsa: sigortayı kapat"
+  ],
+  "kontrol": "Makine su alırken ve 10 dakika sonra bağlantıya tutulan peçete kuru kalıyor.",
+  "riskli_yonlendirme": "RSK015"
+ },
+ {
+  "id": "TSS003",
+  "kategori": "tesisat",
+  "ad": "Görünür boru rakorunda damlama (rakor sıkma ve teflon)",
+  "foto_ipuclari": [
+   "Duvarın dışında görünen boruda somunlu bağlantı (rakor) ve altında damla",
+   "Rakorun çevresinde yeşil veya beyaz kireç izi",
+   "Damlanın altında yerde veya dolapta ıslaklık"
+  ],
+  "benzer_arizalar": [
+   "TSS010",
+   "MSL010",
+   "TSS009"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "teflon bant"
+   },
+   {
+    "ad": "Rakor contası (ölçüye uygun)",
+    "miktar": "2 adet",
+    "not": "Somunlu rakorlarda sızdırmazlığı conta sağlar; eski contayı götür",
+    "arama": "rakor contası"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar 2 adet",
+   "Kova ve bez",
+   "Tel fırça"
+  ],
+  "uyarilar": [
+   "Kombi, şofben veya gaz borusuna giden rakora dokunma.",
+   "Bir anahtarla boruyu tut, diğeriyle somunu çevir; yoksa boru bükülür.",
+   "Aşırı sıkma; rakor veya boru çatlar."
+  ],
+  "adimlar": [
+   "Borunun gaz veya kombi borusu olmadığından emin ol. Sarı boyalı boru gazdır, dokunma.",
+   "Önce sadece sık: bir anahtarla rakorun gövdesini tut, diğer anahtarla somunu saat yönünde çeyrek tur çevir.",
+   "Kuru peçeteyle sil, 10 dakika bekle. Damla durduysa iş bitti.",
+   "Durmadıysa ara musluğu, yoksa ana vanayı kapat (TSS004). Bir musluk açıp basıncı boşalt.",
+   "Altına kova koy, fotoğraf çek. Gövdeyi tutarak somunu saat yönünün tersine sök.",
+   "Somunun içindeki contayı çıkar; sert veya ezikse yenisini tak.",
+   "Sızıntı borunun parçaya vidalandığı dişten geliyorsa o dişi tel fırçayla temizle.",
+   "Teflonu, dişin ucuna bakarken saat yönünde, bandı hafif gererek 10-15 tur sar. Teflon somunun dişine değil, erkek dişe sarılır.",
+   "Parçaları saat yönünde önce elle, sonra anahtarla çeyrek tur sık.",
+   "Suyu yavaşça aç, 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Su duvarın veya zeminin içinden geliyorsa",
+   "Rakor veya boru çatlak, ağır paslı ya da delikse",
+   "Kombi, şofben veya sayaç bağlantısındaysa"
+  ],
+  "kontrol": "Su açıkken 10 dakika sonra rakora tutulan peçete kuru kalıyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "TSS004",
+  "kategori": "tesisat",
+  "ad": "Evin ana su vanasını bulma ve kapatma (acil durum)",
+  "foto_ipuclari": [
+   "Su sayacının hemen yanında kollu veya yuvarlak tutamaklı vana",
+   "Mutfak veya banyo dolabının içinde, duvardan çıkan boruda vana",
+   "Merdiven boşluğunda veya apartman girişinde sayaç dolabı",
+   "Sayaç veya vanada tel mühür"
+  ],
+  "benzer_arizalar": [
+   "TSS010",
+   "TSS007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 10,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Vana etiketi veya renkli bant",
+    "miktar": "1 adet",
+    "not": "Vanayı bulunca işaretle, acilde aramazsın",
+    "arama": "renkli izole bant"
+   }
+  ],
+  "aletler": [
+   "El feneri veya telefon feneri",
+   "Eldiven"
+  ],
+  "uyarilar": [
+   "Sayaç veya vana üzerindeki tel mühürü asla koparma, ona bağlı vanayı çevirme; o vana su idaresinindir.",
+   "Su prizlere veya elektrikli cihazlara ulaştıysa suya basma; önce sigorta kutusundan ana şalteri indir, ulaşamıyorsan 112'yi ara.",
+   "Vanayı boru anahtarıyla zorlama; eski vana kırılabilir."
+  ],
+  "adimlar": [
+   "Önce su sayacını bul: daire girişinde, mutfakta, banyoda, lavabo veya eviye dolabının içinde ya da kapının dışında, merdiven sahanlığındaki sayaç dolabında olabilir.",
+   "Daire içinde bulamazsan apartman girişine, bodruma veya bahçedeki sayaç kutusuna bak.",
+   "Sayacın dairene giden tarafındaki, mühürsüz vanayı bul. Senin vanan budur.",
+   "Kollu vana: kolu çeyrek tur çevir. Kol boruya dik durunca vana kapalıdır.",
+   "Yuvarlak tutamaklı vana: tutamağı saat yönünde, duruncaya kadar birkaç tur çevir.",
+   "Evde bir musluğu aç. Su birkaç saniyede kesiliyorsa vana kapanmıştır.",
+   "Taşma varsa havlu ve kovayla suyu topla, elektriğe yakın ıslak yerlere dokunma.",
+   "Komşunu, apartman görevlisini veya yöneticiyi haberdar et; su alt kata akıyor olabilir.",
+   "Mühürsüz vana yoksa veya kapanmıyorsa 185 Su Arıza hattını ara.",
+   "Her şey düzelince vanayı yavaşça, saat yönünün tersine aç.",
+   "Acil durum geçince vanayı etiketle, evdekilere yerini göster; yılda bir kez kapatıp açarak dene."
+  ],
+  "ustaya_git": [
+   "Mühürsüz vana yoksa veya vana dönmüyor, kapanmıyorsa (185 ve tesisatçı)",
+   "Vanayı kapattığın halde su akmaya devam ediyorsa",
+   "Sızıntı duvardan, tavandan veya sayaçtan geliyorsa"
+  ],
+  "kontrol": "Evdeki bir musluk açıkken hiç su gelmiyor; vana tekrar açılınca su normal geliyor ve vana gövdesinden damlama yok.",
+  "riskli_yonlendirme": "RSK010"
+ },
+ {
+  "id": "TSS005",
+  "kategori": "tesisat",
+  "ad": "Tezgah altı su arıtma cihazı filtre değişimi",
+  "foto_ipuclari": [
+   "Eviye altında yan yana duran şeffaf veya beyaz filtre kapları",
+   "Filtre kaplarının içi kahverengi veya sararmış",
+   "Yanında basınç tankı ve ince plastik borular"
+  ],
+  "benzer_arizalar": [
+   "TSS010",
+   "TSS009"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Su arıtma filtre seti",
+    "miktar": "1 takım",
+    "not": "Cihazın kaç aşamalı olduğuna ve filtre boyuna bak; eski filtrelerin fotoğrafını götür",
+    "arama": "su arıtma filtre seti"
+   },
+   {
+    "ad": "Filtre kabı o-ringi",
+    "miktar": "1 takım (gerekirse)",
+    "not": "O-ring çatlak veya yassılaşmışsa",
+    "arama": "arıtma o ring"
+   }
+  ],
+  "aletler": [
+   "Filtre kabı anahtarı (cihazla gelir)",
+   "Kova ve bez",
+   "Eldiven"
+  ],
+  "uyarilar": [
+   "Kapları açmadan önce arıtmanın su girişini kapat ve basıncı boşalt; yoksa su fışkırır.",
+   "Kapları anahtarla sadece hafifçe sık; aşırı sıkarsan kap çatlar.",
+   "Membran filtre genelde daha seyrek değişir; kılavuza bak."
+  ],
+  "adimlar": [
+   "Arıtmaya su veren ara musluğun yanındaki küçük vanayı kapat. Tank vanasını da kapat.",
+   "Arıtma musluğunu açıp basıncı boşalt, sonra kapat.",
+   "Altına kova ve bez koy, filtrelerin sırasını fotoğrafla.",
+   "Filtre anahtarını ilk kaba geçir, saat yönünün tersine çevirerek kabı aç.",
+   "Eski filtreyi çıkar, kabı ılık suyla yıka. Sabun veya kimyasal kullanma.",
+   "O-ringi yuvasına düzgün oturt; çatlaksa değiştir.",
+   "Yeni filtreyi koy, kabı saat yönünde elle sık, sonra anahtarla hafifçe sıkıştır.",
+   "Diğer kaplar için aynı işi sırayla yap.",
+   "Hızlı bağlantılı ince filtreleri değiştirirken bağlantı halkasını bastırıp boruyu çek, yenisine boruyu sonuna kadar it.",
+   "Giriş vanasını yavaşça aç, kaçak var mı peçeteyle bak, sonra tank vanasını aç.",
+   "İlk tankı içmeden boşalt; kılavuzda yazıyorsa iki kez boşalt."
+  ],
+  "ustaya_git": [
+   "Filtre kabı çatlak veya dişi bozuksa",
+   "Bağlantılardan kaçak sıkınca geçmiyorsa",
+   "Cihaz pompalı ve elektrikliyse ve pompadan ses veya kaçak varsa"
+  ],
+  "kontrol": "Bağlantılar kuru, arıtma musluğundan su düzgün geliyor ve tank dolunca cihaz susuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "TSS006",
+  "kategori": "tesisat",
+  "ad": "Kış öncesi balkon ve dış musluk donma önlemi",
+  "foto_ipuclari": [
+   "Balkonda veya bahçede duvardan çıkan dış musluk",
+   "Balkonda açıkta kalan boru veya çamaşır makinesi musluğu",
+   "Musluğa takılı bahçe hortumu"
+  ],
+  "benzer_arizalar": [
+   "TSS007",
+   "TSS004"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Boru izolasyon köpüğü",
+    "miktar": "Açık boru boyunca",
+    "not": "Boru çapına uygun olanı al",
+    "arama": "boru izolasyon köpüğü"
+   },
+   {
+    "ad": "Dış musluk koruma kılıfı",
+    "miktar": "1 adet",
+    "not": "Yoksa izolasyon köpüğü ve bezle sarabilirsin",
+    "arama": "musluk koruma kılıfı"
+   },
+   {
+    "ad": "İzole bant",
+    "miktar": "1 rulo",
+    "not": "İzolasyonu sabitlemek için",
+    "arama": "izole bant"
+   }
+  ],
+  "aletler": [
+   "Makas",
+   "Kova"
+  ],
+  "uyarilar": [
+   "Balkon korkuluğuna çıkma veya dışarı sarkma; uzanamadığın boru ustanın işidir.",
+   "Elektrikli ısıtıcı kabloyu kendin döşeme."
+  ],
+  "adimlar": [
+   "Dış musluğa takılı hortumu sök, suyunu boşaltıp içeri kaldır.",
+   "Dış musluğu besleyen içerideki ara musluğu bul ve saat yönünde kapat.",
+   "Dış musluğu açık bırak; içindeki su boşalsın ve donunca boruyu patlatmasın.",
+   "Ara musluk yoksa musluğu kapalı bırak ve musluk ile açık boruyu iyi yalıt.",
+   "Açıkta kalan boruyu ölç, izolasyon köpüğünü boyuna kes.",
+   "Köpüğün yarığından boruyu içeri al, ekleri izole bantla sar.",
+   "Musluğa koruma kılıfı geçir.",
+   "Balkondaki çamaşır makinesi kullanılmıyorsa ara musluğunu kapat.",
+   "İlkbaharda ara musluğu yavaşça aç, dış musluktan sızıntı var mı bak."
+  ],
+  "ustaya_git": [
+   "Boru dış cepheden geçiyor ve ulaşmak için dışarı sarkmak gerekiyorsa",
+   "Ara musluk kapanmıyorsa",
+   "Geçen kış boru donup çatladıysa"
+  ],
+  "kontrol": "Dış musluk açıkken su gelmiyor, açık borular izolasyonla tamamen kaplı.",
+  "riskli_yonlendirme": "RSK014"
+ },
+ {
+  "id": "TSS007",
+  "kategori": "tesisat",
+  "ad": "Donmuş görünür boruyu güvenle çözme",
+  "foto_ipuclari": [
+   "Soğuk havada musluk açılınca hiç su gelmiyor veya damla geliyor",
+   "Açıkta duran boruda buzlanma veya kırağı",
+   "Boru yüzeyinde kabarma veya ince çatlak"
+  ],
+  "benzer_arizalar": [
+   "TSS006",
+   "TSS004"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Boru izolasyon köpüğü",
+    "miktar": "Boru boyunca",
+    "not": "Çözdükten sonra yeniden donmasın diye",
+    "arama": "boru izolasyon köpüğü"
+   }
+  ],
+  "aletler": [
+   "Saç kurutma makinesi",
+   "Havlular ve sıcak su",
+   "Kova",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Asla açık alev, çakmak, pürmüz veya sıcak hava tabancası kullanma; boru patlar, yangın çıkar.",
+   "Boruda çatlak görürsen hemen ana vanayı kapat (TSS004) ve tesisatçı çağır.",
+   "Saç kurutma makinesini suya ve ıslak yere değdirme; ıslak elle tutma."
+  ],
+  "adimlar": [
+   "Ana vananın yerini öğren (TSS004); gerekirse hemen kapatacaksın.",
+   "Boruyu fenerle baştan sona incele. Çatlak, kabarma veya damla varsa ana vanayı kapat ve tesisatçı çağır.",
+   "Çatlak yoksa o borunun beslediği musluğu biraz aç; eriyen su akabilsin.",
+   "Isıtmaya musluğa en yakın yerden başla, buza doğru ilerle.",
+   "Saç kurutmayı orta ısıda, borudan bir karış uzakta tut ve sürekli gezdir; tek noktada bekletme.",
+   "İstersen sıcak suya batırıp sıktığın havluyu boruya sar, soğudukça yenile.",
+   "Plastik boruyu yavaş ısıt; dokununca ılık olsun, sıcak değil.",
+   "Su akmaya başlayınca musluğu birkaç dakika açık bırak.",
+   "Boruyu ve bağlantıları kuru peçeteyle kontrol et.",
+   "Boru çözülünce izolasyon köpüğüyle sar, odanın camını kapalı tut."
+  ],
+  "ustaya_git": [
+   "Boruda çatlak, kabarma veya sızıntı varsa (önce ana vanayı kapat)",
+   "Donmuş boru duvarın içindeyse veya ulaşılamıyorsa",
+   "Bir saat ısıtmaya rağmen su gelmiyorsa"
+  ],
+  "kontrol": "Musluktan su normal akıyor ve boru boyunca 10 dakika kuru peçeteyle bakınca hiç ıslaklık yok.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "TSS008",
+  "kategori": "tesisat",
+  "ad": "Borulardan tıkırtı ve su darbesi sesi (kelepçe sabitleme)",
+  "foto_ipuclari": [
+   "Açıkta duran boru duvara sabitlenmemiş, sallanıyor",
+   "Kelepçe kırık veya duvardan çıkmış",
+   "Boru duvara veya dolaba çarptığı yerde iz"
+  ],
+  "benzer_arizalar": [
+   "TSS003",
+   "TSS001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Lastikli boru kelepçesi",
+    "miktar": "2-4 adet",
+    "not": "Boru çapını ölç; lastikli olan sesi keser",
+    "arama": "lastikli boru kelepçesi"
+   },
+   {
+    "ad": "Dübel ve vida 6 mm",
+    "miktar": "4 adet",
+    "not": "",
+    "arama": "dübel vida 6 mm"
+   }
+  ],
+  "aletler": [
+   "Matkap",
+   "Kablo ve boru dedektörü",
+   "Yıldız tornavida",
+   "Koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Delmeden önce dedektörle tara; prizlerin, anahtarların ve muslukların tam üstünü ve altını delme.",
+   "Delikten su gelirse hemen ana vanayı kapat (TSS004).",
+   "Kombi veya gaz borusuna kelepçe takma."
+  ],
+  "adimlar": [
+   "Sesin ne zaman geldiğini dinle: musluk aniden kapanınca mı, çamaşır veya bulaşık makinesi su alırken mi?",
+   "Sesin geldiği açıktaki boruyu bul, elle hafifçe salla; oynuyorsa kelepçe gerekir.",
+   "Boru çapını ölç, lastikli kelepçe al.",
+   "Kelepçe yerini işaretle: yaklaşık her 50-60 cm'de bir, özellikle dirsek yakınında.",
+   "Dedektörle işaretli yeri tara; uyarı varsa yeri değiştir.",
+   "Gözlüğünü tak, deliği del, dübeli tak.",
+   "Kelepçeyi boruya geçir ve vidala; boruyu ezecek kadar sıkma.",
+   "Musluğu hızlı açıp kapatarak sesi tekrar dene.",
+   "Musluk ve makine kollarını yavaş kapatmayı alışkanlık yap."
+  ],
+  "ustaya_git": [
+   "Ses duvarın içinden geliyorsa",
+   "Kelepçelere rağmen her musluk kapanışında güçlü çarpma sesi sürüyorsa (basınç düşürücü veya darbe önleyici gerekebilir)",
+   "Ses kombi veya termosifondan geliyorsa (yetkili servis)"
+  ],
+  "kontrol": "Musluk hızlı kapatıldığında veya makine su alırken borudan tıkırtı gelmiyor, boru elle oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "TSS009",
+  "kategori": "tesisat",
+  "ad": "Makine için ara musluğa T bağlantı ekleme",
+  "foto_ipuclari": [
+   "Eviye altında duvardan çıkan tek çıkışlı ara musluk",
+   "Yanında bağlanmayı bekleyen bulaşık veya çamaşır makinesi hortumu",
+   "Ara musluğa bağlı spiral flex hortum"
+  ],
+  "benzer_arizalar": [
+   "TSS003",
+   "TSS002",
+   "GDR015"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Makine çıkışlı ara musluk (1/2\" giriş, 3/4\" makine çıkışı)",
+    "miktar": "1 adet",
+    "not": "Mevcut ara musluğun yerine takılır; duvar çıkışının 1/2\" olduğuna bak",
+    "arama": "makine çıkışlı ara musluk"
+   },
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "teflon bant"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2\"",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Yeni musluğun yeri değişince eski hortum yetmezse",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar 2 adet",
+   "Kova ve bez",
+   "Diş fırçası"
+  ],
+  "uyarilar": [
+   "Bu iş evin ana vanası kapalıyken yapılır (TSS004).",
+   "Duvardaki bağlantı dönerse, oynarsa veya içinden su gelirse hemen dur.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Ana vanayı kapat. Bir musluk açıp borulardaki basıncı boşalt.",
+   "Altına kova ve bez koy, mevcut bağlantının fotoğrafını çek.",
+   "Spiral flex hortumu ara musluktan saat yönünün tersine çevirip sök.",
+   "Ara musluğu anahtarla saat yönünün tersine yavaşça çevirerek duvardan çıkar.",
+   "Duvardaki dişi diş fırçasıyla temizle; eski teflonu al.",
+   "Yeni musluğun duvara girecek dişine teflonu, dişin ucuna bakarken saat yönünde 10-15 tur sar.",
+   "Yeni musluğu saat yönünde elle başlat, sonra anahtarla, makine çıkışı makineye bakacak konuma gelene kadar çevir. Konumu geçersen geri çevirme, bir tur daha çevir; zorlanırsa dur.",
+   "Spiral flex hortumu üst çıkışa bağla, elle sık, anahtarla çeyrek tur ver.",
+   "Makine hortumunu 3/4\" çıkışa contasıyla elle sık.",
+   "Yeni musluğun iki kolunu da kapat, ana vanayı yavaşça aç.",
+   "Önce eviye kolunu, sonra makine kolunu aç; 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Duvardaki bağlantı ara musluğu çevirirken onunla birlikte dönüyorsa veya kırılırsa",
+   "Ana vana tam kapanmıyorsa",
+   "Duvar çıkışının ölçüsü farklıysa veya diş bozuksa"
+  ],
+  "kontrol": "İki kol da açıkken bağlantılar 10 dakika kuru kalıyor, makine su alıyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "TSS010",
+  "kategori": "tesisat",
+  "ad": "Tezgah altında su kaçağının yerini bulma",
+  "foto_ipuclari": [
+   "Eviye veya lavabo dolabının tabanında ıslaklık, şişme veya su lekesi",
+   "Dolabın içinde ara musluklar, spiral hortumlar, sifon ve makine hortumları",
+   "Damlanın geldiği yerde kireç veya pas izi"
+  ],
+  "benzer_arizalar": [
+   "TSS003",
+   "MSL009",
+   "GDR007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Kağıt havlu",
+    "miktar": "1 rulo",
+    "not": "Kaçağı bulmanın en iyi aracı",
+    "arama": "kağıt havlu"
+   }
+  ],
+  "aletler": [
+   "El feneri",
+   "Bez",
+   "Küçük kap"
+  ],
+  "uyarilar": [
+   "Dolapta priz veya uzatma kablosu ıslandıysa dokunma; o hattın sigortasını kapat.",
+   "Kaçak büyükse önce ana vanayı kapat (TSS004)."
+  ],
+  "adimlar": [
+   "Dolabı boşalt. Islak priz veya kablo varsa önce sigortayı kapat.",
+   "Bütün boruları, hortumları ve tabanı kurula.",
+   "Tabanı kuru kağıt havluyla kapla; damla nereye düşerse orası ıslanır.",
+   "Musluk kapalıyken 10 dakika bekle. Islanan yer varsa kaçak basınçlı taraftadır: ara musluk, spiral hortum uçları veya bataryanın altı.",
+   "Her bağlantıyı tek tek kuru kağıtla sar ve hangisinin ıslandığına bak.",
+   "Sonra sadece musluğu açıp eviyeyi doldurmadan su akıt. Şimdi ıslanırsa kaçak sifon veya gider bağlantısındadır.",
+   "Eviyeyi doldurup boşalt; kaçak artarsa sifon contasıdır.",
+   "Eviye kenarına su sıçratıp bak; tezgahtan aşağı süzülüyorsa kenar silikonu bozuktur.",
+   "Bulaşık makinesi veya arıtma varsa çalışırken ayrıca kontrol et.",
+   "Kaçağı bulunca ilgili rehbere geç: spiral hortum MSL009, ara musluk MSL010, sifon GDR007, rakor TSS003."
+  ],
+  "ustaya_git": [
+   "Su duvarın içinden, zeminden veya tavandan geliyorsa",
+   "Ara musluk kapanmıyor ve ana vana da kapanmıyorsa",
+   "Kaçağı bulamıyorsun ama dolap ıslanmaya devam ediyorsa"
+  ],
+  "kontrol": "Kaçağın kaynağı belli; tamirden sonra dolap tabanındaki kağıt havlu bir gün boyunca kuru kalıyor.",
+  "riskli_yonlendirme": "RSK009"
+ }
+]

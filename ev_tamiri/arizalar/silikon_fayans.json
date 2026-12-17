@@ -1,0 +1,949 @@
+[
+ {
+  "id": "SLK001",
+  "kategori": "silikon_fayans",
+  "ad": "Lavabo ile duvar arası silikon yenileme",
+  "foto_ipuclari": [
+   "Lavabo ile fayans arasındaki silikon kararmış veya küflü",
+   "Silikon yer yer kalkmış, arkasında boşluk var",
+   "Silikon sararmış, çatlamış veya parça parça kopmuş"
+  ],
+  "benzer_arizalar": [
+   "SLK005",
+   "SLK002",
+   "SLK004"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Antibakteriyel silikon (beyaz veya şeffaf)",
+    "miktar": "1 tüp",
+    "not": "Banyo ve mutfak için olanı al",
+    "arama": "antibakteriyel silikon"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Düz bir çizgi için",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Silikon sökücü jel",
+    "miktar": "1 adet",
+    "not": "İsteğe bağlı; eski silikon zor çıkarsa",
+    "arama": "silikon sökücü"
+   },
+   {
+    "ad": "İzopropil alkol veya ispirto",
+    "miktar": "1 küçük şişe",
+    "not": "Yüzeyi yağdan ve sabundan temizlemek için",
+    "arama": "izopropil alkol"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Maket bıçağı",
+   "Plastik silikon sıyırıcı",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Maket bıçağını hep kendinden uzağa doğru çek.",
+   "Islak yüzeye silikon çekme; ara tamamen kuru olmalı.",
+   "Yeni silikon 24 saat suya değmesin."
+  ],
+  "adimlar": [
+   "Maket bıçağıyla eski silikonun lavabo tarafını ve duvar tarafını boydan boya kes.",
+   "Silikonu bir ucundan tut ve yavaşça çekerek sök.",
+   "Kalan parçaları plastik sıyırıcıyla kazı. Çıkmıyorsa silikon sökücü sür ve kutusunda yazan süre kadar bekle.",
+   "Aralığı ispirtolu bezle sil. Sabun ve yağ kalmasın.",
+   "Aralığın tamamen kurumasını bekle. En iyisi bir gece beklemek.",
+   "Maskeleme bandını aralığın iki yanına yapıştır. Ortada 3-4 mm boşluk kalsın.",
+   "Silikon tüpünün dişli ucunu kes, memeyi tak, memenin ucunu aralık genişliğinde çapraz kes ve tüpü tabancaya yerleştir.",
+   "Tabancayı eşit bastırarak bir uçtan öbür uca durmadan çek.",
+   "Parmağını sabunlu suya batır ve silikonun üstünden bir kez kaydırarak düzelt.",
+   "Silikon kurumadan bantları hemen, yavaşça çekip çıkar.",
+   "Lavaboyu 24 saat kullanma."
+  ],
+  "ustaya_git": [
+   "Silikonun arkası hep ıslaksa veya duvarda kabarma varsa (gizli sızıntı olabilir)",
+   "Lavabo yerinden oynuyor veya duvardan ayrılıyorsa",
+   "Aralık 1 cm'den genişse"
+  ],
+  "kontrol": "Silikon düz ve boşluksuz. 24 saat sonra parmakla dokununca yapışmıyor ve lavaboyu kullanınca aradan su geçmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK002",
+  "kategori": "silikon_fayans",
+  "ad": "Küvet kenarı silikon yenileme",
+  "foto_ipuclari": [
+   "Küvet ile fayans arasındaki silikon siyah noktalı veya küflü",
+   "Silikon kenardan ayrılmış, altında boşluk görünüyor",
+   "Küvet kenarında sararmış, çatlak silikon"
+  ],
+  "benzer_arizalar": [
+   "SLK003",
+   "SLK005",
+   "SLK001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Antibakteriyel silikon (beyaz veya şeffaf)",
+    "miktar": "1-2 tüp",
+    "not": "Uzun küvetlerde iki tüp gerekebilir",
+    "arama": "antibakteriyel silikon"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Düz bir çizgi için",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Silikon sökücü jel",
+    "miktar": "1 adet",
+    "not": "İsteğe bağlı; eski silikon zor çıkarsa",
+    "arama": "silikon sökücü"
+   },
+   {
+    "ad": "İzopropil alkol veya ispirto",
+    "miktar": "1 küçük şişe",
+    "not": "Yüzeyi temizlemek için",
+    "arama": "izopropil alkol"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Maket bıçağı",
+   "Plastik silikon sıyırıcı",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Maket bıçağını küvete paralel ve kendinden uzağa çek; küveti çizme.",
+   "Islak yüzeye silikon çekme.",
+   "Yeni silikon 24 saat suya değmesin."
+  ],
+  "adimlar": [
+   "Maket bıçağıyla eski silikonun iki kenarını boydan boya kes.",
+   "Silikonu ucundan tutup çekerek sök. Kalanları plastik sıyırıcıyla kazı.",
+   "Aralığı ispirtolu bezle sil ve bir gece kurumaya bırak.",
+   "Küvetin tıpasını tak ve küveti yarıya kadar suyla doldur. Küvet biraz aşağı oturur; silikon sonra yırtılmaz.",
+   "Maskeleme bandını aralığın iki yanına yapıştır. Ortada 4-5 mm boşluk kalsın.",
+   "Silikon tüpünü aç, memenin ucunu çapraz kes ve tabancaya tak.",
+   "Silikonu bir köşeden başlayıp öbür köşeye kadar durmadan çek.",
+   "Sabunlu suya batırdığın parmakla silikonun üstünden bir kez geçip düzelt.",
+   "Bantları silikon kurumadan hemen yavaşça çek.",
+   "Küvetteki suyu 24 saat boşaltma ve küveti kullanma."
+  ],
+  "ustaya_git": [
+   "Küvetin altından veya alt kattan su izi geliyorsa",
+   "Küvet yerinden oynuyor, ayakları gevşekse",
+   "Küvet ile duvar arasındaki boşluk 1 cm'den genişse"
+  ],
+  "kontrol": "Silikon köşeden köşeye boşluksuz. 24 saat sonra suyu boşaltınca silikon yırtılmıyor ve duşta kenardan su geçmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK003",
+  "kategori": "silikon_fayans",
+  "ad": "Duş teknesi kenarı silikon yenileme",
+  "foto_ipuclari": [
+   "Duş teknesi ile fayans arasında kararmış veya kopmuş silikon",
+   "Tekne kenarında silikonun altına su girmiş, siyahlaşmış",
+   "Duş teknesinin köşelerinde boşluk"
+  ],
+  "benzer_arizalar": [
+   "SLK002",
+   "SLK005",
+   "SLK006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 75,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Antibakteriyel silikon (beyaz veya şeffaf)",
+    "miktar": "1 tüp",
+    "not": "Banyo için olanı al",
+    "arama": "antibakteriyel silikon"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Düz bir çizgi için",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "İzopropil alkol veya ispirto",
+    "miktar": "1 küçük şişe",
+    "not": "Yüzeyi temizlemek için",
+    "arama": "izopropil alkol"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Maket bıçağı",
+   "Plastik silikon sıyırıcı",
+   "Kova"
+  ],
+  "uyarilar": [
+   "Maket bıçağını kendinden uzağa çek; tekneyi çizme.",
+   "Islak yüzeye silikon çekme.",
+   "Yeni silikon 24 saat suya değmesin."
+  ],
+  "adimlar": [
+   "Maket bıçağıyla eski silikonun iki kenarını boydan boya kes.",
+   "Silikonu çekerek sök. Kalanları plastik sıyırıcıyla kazı.",
+   "Aralığı ispirtolu bezle sil ve bir gece kurumaya bırak.",
+   "Teknenin ortasına su dolu bir kova koy. Tekne ağırlıkla biraz oturur.",
+   "Maskeleme bandını aralığın iki yanına yapıştır. Ortada 3-4 mm boşluk kalsın.",
+   "Silikon tüpünü aç, memenin ucunu çapraz kes ve tabancaya tak.",
+   "Silikonu her kenarda bir köşeden öbür köşeye durmadan çek.",
+   "Sabunlu suya batırdığın parmakla üstünden bir kez geçip düzelt.",
+   "Bantları silikon kurumadan hemen çek.",
+   "Kovayı 24 saat yerinde bırak ve duşu kullanma."
+  ],
+  "ustaya_git": [
+   "Teknenin altından veya alt kattan su izi geliyorsa",
+   "Tekne basınca esniyor veya çatlaksa",
+   "Duvardaki fayanslar da boşta ve oynuyorsa"
+  ],
+  "kontrol": "Tekne çevresinde boşluksuz, düz bir silikon var. 24 saat sonra duş alınca kenarlardan su geçmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK004",
+  "kategori": "silikon_fayans",
+  "ad": "Mutfak tezgahı ile duvar arası silikon yenileme",
+  "foto_ipuclari": [
+   "Tezgah ile duvar fayansı arasında kararmış, yağlı silikon",
+   "Silikon kopmuş, arasına kırıntı ve kir dolmuş",
+   "Tezgah arkasında açık kalmış ince aralık"
+  ],
+  "benzer_arizalar": [
+   "SLK001",
+   "SLK013",
+   "SLK005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Antibakteriyel silikon (şeffaf)",
+    "miktar": "1 tüp",
+    "not": "Mermer veya granit tezgahta 'nötr silikon' yazanı al; diğerleri taşta leke yapabilir",
+    "arama": "antibakteriyel silikon şeffaf"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Düz bir çizgi için",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Yağ çözücü mutfak temizleyici",
+    "miktar": "1 adet",
+    "not": "Silikonun yapışması için yağ tamamen gitmeli",
+    "arama": "yağ çözücü sprey"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Maket bıçağı",
+   "Plastik silikon sıyırıcı",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Maket bıçağını kendinden uzağa çek.",
+   "Ocak yakınında çalışıyorsan önce ocağın soğuk olduğundan emin ol.",
+   "Yeni silikon 24 saat suya ve yağa değmesin."
+  ],
+  "adimlar": [
+   "Tezgahın üstünü boşalt.",
+   "Maket bıçağıyla eski silikonun iki kenarını kes ve silikonu çekerek sök.",
+   "Kalan parçaları plastik sıyırıcıyla kazı.",
+   "Aralığı yağ çözücüyle sil, sonra temiz ıslak bezle durula.",
+   "Aralığın tamamen kurumasını bekle.",
+   "Maskeleme bandını aralığın iki yanına yapıştır. Ortada 3 mm boşluk kalsın.",
+   "Silikon tüpünü aç, memenin ucunu çapraz kes ve tabancaya tak.",
+   "Silikonu bir uçtan öbür uca durmadan çek.",
+   "Sabunlu suya batırdığın parmakla üstünden bir kez geçip düzelt.",
+   "Bantları hemen yavaşça çek ve 24 saat o bölgeyi ıslatma."
+  ],
+  "ustaya_git": [
+   "Tezgahın arkası şişmiş veya yumuşamışsa",
+   "Tezgah duvardan ayrılmış, aralık 1 cm'den genişse",
+   "Tezgahın altında, dolap içinde su izi varsa"
+  ],
+  "kontrol": "Tezgah boyunca boşluksuz, düz bir silikon var. 24 saat sonra silince aralığa su kaçmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK005",
+  "kategori": "silikon_fayans",
+  "ad": "Silikonda küf ve kararma temizliği",
+  "foto_ipuclari": [
+   "Silikonun üstünde siyah veya gri noktalar",
+   "Silikon sağlam ama rengi kararmış",
+   "Lavabo, küvet veya duş kenarında lekeli silikon"
+  ],
+  "benzer_arizalar": [
+   "SLK001",
+   "SLK002",
+   "SLK006"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Çamaşır suyu veya küf sökücü sprey",
+    "miktar": "1 şişe",
+    "not": "Tek bir ürün kullan, başka temizleyiciyle karıştırma",
+    "arama": "küf sökücü sprey"
+   },
+   {
+    "ad": "Kağıt havlu",
+    "miktar": "1 rulo",
+    "not": "Silikonun üstünde bekletmek için",
+    "arama": "kağıt havlu"
+   }
+  ],
+  "aletler": [
+   "Lastik eldiven",
+   "Koruyucu gözlük",
+   "Eski diş fırçası",
+   "Maske"
+  ],
+  "uyarilar": [
+   "Çamaşır suyunu asla kireç sökücü, tuz ruhu, sirke veya amonyaklı temizleyiciyle karıştırma; zehirli gaz çıkar.",
+   "Pencereyi aç veya aspiratörü çalıştır.",
+   "Eldiven ve gözlük tak."
+  ],
+  "adimlar": [
+   "Pencereyi aç veya aspiratörü çalıştır.",
+   "Eldiveni, gözlüğü ve maskeyi tak.",
+   "Silikonu sabunlu suyla sil ve kurula.",
+   "Kağıt havluyu ince şeritler hâlinde kes.",
+   "Şeritleri çamaşır suyuna batır ve silikonun üstüne yapıştır. Küf sökücü kullanıyorsan doğrudan sık.",
+   "Ürünün kutusunda yazan süre kadar bekle. Çamaşır suyunda birkaç saat yeterli.",
+   "Kağıtları çöpe at ve silikonu eski diş fırçasıyla hafifçe fırçala.",
+   "Bol suyla durula ve kurula.",
+   "Bundan sonra her duştan sonra kenarı kuru bir bezle sil."
+  ],
+  "ustaya_git": [
+   "Silikonun arkasında hep ıslaklık varsa",
+   "Küf duvara ve tavana da yayılmışsa (SLK011'e bak)",
+   "Silikonun yanındaki fayanslar boşta veya kabarıksa"
+  ],
+  "kontrol": "Silikon açık renkte ve siyah nokta yok. Lekeler gitmediyse küf silikonun içine işlemiştir; silikonu yenile (SLK001-SLK003).",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK006",
+  "kategori": "silikon_fayans",
+  "ad": "Fayans derzi kararmış (derz temizliği)",
+  "foto_ipuclari": [
+   "Fayansların arasındaki çizgiler gri veya siyah",
+   "Derzler sağlam ama kirli görünüyor",
+   "Duş içinde veya yerde koyulaşmış derz çizgileri"
+  ],
+  "benzer_arizalar": [
+   "SLK007",
+   "SLK005",
+   "SLK011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Karbonat",
+    "miktar": "1 paket",
+    "not": "Su ile macun yapılır",
+    "arama": "yemek karbonatı"
+   },
+   {
+    "ad": "Derz temizleyici",
+    "miktar": "1 şişe",
+    "not": "İsteğe bağlı; asitsiz olanı seç",
+    "arama": "derz temizleyici"
+   },
+   {
+    "ad": "Çamaşır suyu",
+    "miktar": "1 şişe",
+    "not": "Sadece beyaz derzde; renkli derzin rengini açar",
+    "arama": "çamaşır suyu"
+   }
+  ],
+  "aletler": [
+   "Derz fırçası veya eski diş fırçası",
+   "Lastik eldiven",
+   "Koruyucu gözlük",
+   "Sünger"
+  ],
+  "uyarilar": [
+   "Çamaşır suyunu asla kireç sökücü, tuz ruhu, sirke veya amonyaklı temizleyiciyle karıştırma.",
+   "Tuz ruhu gibi asitler derzi eritir; kullanma.",
+   "Pencereyi aç, eldiven ve gözlük tak."
+  ],
+  "adimlar": [
+   "Pencereyi aç, eldiveni ve gözlüğü tak.",
+   "Karbonatı biraz suyla karıştır ve diş macunu kıvamında macun yap.",
+   "Macunu fırçayla derzlerin üstüne sür.",
+   "10 dakika bekle.",
+   "Derzleri fırçayla boyuna fırçala.",
+   "Islak süngerle sil ve bol suyla durula.",
+   "Beyaz derzde leke kaldıysa sulandırılmış çamaşır suyunu fırçayla sür, 10 dakika bekle, bol suyla durula.",
+   "Yüzeyi kuru bezle kurula."
+  ],
+  "ustaya_git": [
+   "Derzler ufalanıyor veya boşalmışsa (SLK007'ye bak)",
+   "Fayanslar boşta ve basınca ses veriyorsa",
+   "Derzlerden sürekli nem geliyorsa"
+  ],
+  "kontrol": "Derzler açık ve eşit renkte. Fırçalayınca kara kir çıkmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK007",
+  "kategori": "silikon_fayans",
+  "ad": "Fayans derzi dökülmüş (derz yenileme)",
+  "foto_ipuclari": [
+   "Fayansların arasındaki dolgu yer yer boşalmış",
+   "Derzde çukurlar ve ufalanan parçalar",
+   "Fayans kenarları arasında karanlık açıklık"
+  ],
+  "benzer_arizalar": [
+   "SLK006",
+   "SLK008"
+  ],
+  "zorluk": 2,
+  "sure_dk": 120,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Derz dolgu (su itici)",
+    "miktar": "1 paket",
+    "not": "Eski derzin rengine yakın olanı seç",
+    "arama": "derz dolgu su itici"
+   },
+   {
+    "ad": "Sünger",
+    "miktar": "2 adet",
+    "not": "Fazla derzi silmek için",
+    "arama": "fayans süngeri"
+   }
+  ],
+  "aletler": [
+   "Derz kazıma aleti",
+   "Lastik derz malası",
+   "Kova",
+   "Koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Derzi kazırken gözlük tak; toz ve parça sıçrar.",
+   "Fayansın kenarını kırmamak için aleti zorlamadan, düz çek.",
+   "Yeni derz 24 saat ıslanmasın."
+  ],
+  "adimlar": [
+   "Gözlüğü tak.",
+   "Derz kazıma aletiyle gevşek derzi kazı. 2-3 mm derinlikte temiz bir oluk kalsın.",
+   "Tozu fırçayla al, sonra nemli süngerle sil.",
+   "Derz dolguyu paketindeki kadar suyla kovada karıştır. Krem kıvamında olsun.",
+   "5 dakika dinlendir ve bir kez daha karıştır.",
+   "Lastik malayla derzi oluklara çapraz hareketle bastırarak doldur.",
+   "Fazlasını mala ile sıyır ve 10-20 dakika bekle.",
+   "Hafif nemli süngerle fayansları dairesel hareketle sil. Süngeri sık sık durula.",
+   "Kuruyunca fayansların üstündeki puslu tabakayı kuru bezle sil.",
+   "24 saat o bölgeyi ıslatma."
+  ],
+  "ustaya_git": [
+   "Derzin altındaki fayanslar da boşta veya kırıksa",
+   "Derzler ıslak ve hiç kurumuyorsa (sızıntı olabilir)",
+   "Geniş bir alanda derz dökülüyorsa"
+  ],
+  "kontrol": "Oluklar düz ve tam dolu. Kuruduktan sonra parmakla sürtünce derz dökülmüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK008",
+  "kategori": "silikon_fayans",
+  "ad": "Boşta kalan fayansı yeniden yapıştırma",
+  "foto_ipuclari": [
+   "Tek bir fayans yerinden oynuyor veya biraz dışarı çıkmış",
+   "Fayansın çevresindeki derz kırık",
+   "Fayans kırık değil ama duvardan ayrılmış"
+  ],
+  "benzer_arizalar": [
+   "SLK009",
+   "SLK007"
+  ],
+  "zorluk": 2,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Hazır fayans yapıştırıcısı",
+    "miktar": "1 küçük kova",
+    "not": "Islak alanda kullanılabilen olsun",
+    "arama": "hazır fayans yapıştırıcısı"
+   },
+   {
+    "ad": "Derz dolgu",
+    "miktar": "1 küçük paket",
+    "not": "Eski derzin rengine yakın",
+    "arama": "derz dolgu"
+   },
+   {
+    "ad": "Fayans artısı",
+    "miktar": "1 paket",
+    "not": "Aralıkların eşit kalması için",
+    "arama": "fayans artısı"
+   }
+  ],
+  "aletler": [
+   "Derz kazıma aleti",
+   "Dişli spatula",
+   "Koruyucu gözlük",
+   "Kalın iş eldiveni"
+  ],
+  "uyarilar": [
+   "Gözlük ve kalın eldiven tak; fayans kenarları keskindir.",
+   "Fayansı düşürmemek için bir elinle hep tut.",
+   "Arkadaki duvar ıslaksa yapıştırma; önce sebebi bulunmalı."
+  ],
+  "adimlar": [
+   "Gözlüğü ve eldiveni tak.",
+   "Fayansın çevresindeki derzi derz kazıma aletiyle kazı.",
+   "Fayansı nazikçe tutup yerinden çıkar. Zorlama; kırılırsa SLK009'a bak.",
+   "Fayansın arkasındaki ve duvardaki eski yapıştırıcıyı kazı. Yüzeyler düz olsun.",
+   "Tozu sil ve yüzeylerin kuru olduğundan emin ol.",
+   "Fayansın arkasına dişli spatulayla yapıştırıcı sür.",
+   "Fayansı yerine bastır. Yanındaki fayanslarla aynı hizada olsun.",
+   "Aralıklara fayans artısı koy ve taşan yapıştırıcıyı hemen sil.",
+   "Fayansı maskeleme bandıyla komşu fayanslara sabitle ve 24 saat bekle.",
+   "Artıları çıkar ve derzi doldur (SLK007'deki gibi)."
+  ],
+  "ustaya_git": [
+   "Arkadaki duvar ıslak, ufalanıyor veya sıva dökülüyorsa",
+   "Birden çok fayans boşta ve tıklatınca boş ses geliyorsa",
+   "Fayans tavanda veya yüksekteyse"
+  ],
+  "kontrol": "Fayans oynamıyor ve komşularıyla aynı hizada. Tıklatınca boş ses gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK009",
+  "kategori": "silikon_fayans",
+  "ad": "Çatlak tek fayans değişimi",
+  "foto_ipuclari": [
+   "Tek bir fayansın üstünde çizgi gibi çatlak",
+   "Fayansın bir köşesi kırılmış",
+   "Diğer fayanslar sağlam, sadece biri hasarlı"
+  ],
+  "benzer_arizalar": [
+   "SLK010",
+   "SLK008"
+  ],
+  "zorluk": 3,
+  "sure_dk": 150,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Yedek fayans",
+    "miktar": "1 adet",
+    "not": "Evde artan varsa onu kullan; yoksa kırık parçayı götürüp aynısını ara",
+    "arama": "duvar fayansı"
+   },
+   {
+    "ad": "Hazır fayans yapıştırıcısı",
+    "miktar": "1 küçük kova",
+    "not": "Islak alanda kullanılabilen olsun",
+    "arama": "hazır fayans yapıştırıcısı"
+   },
+   {
+    "ad": "Derz dolgu",
+    "miktar": "1 küçük paket",
+    "not": "Eski derzin rengine yakın",
+    "arama": "derz dolgu"
+   },
+   {
+    "ad": "Fayans artısı",
+    "miktar": "1 paket",
+    "not": "Aralıklar eşit kalsın",
+    "arama": "fayans artısı"
+   }
+  ],
+  "aletler": [
+   "Derz kazıma aleti",
+   "Sivri keski ve çekiç",
+   "Dişli spatula",
+   "Koruyucu gözlük ve kalın iş eldiveni"
+  ],
+  "uyarilar": [
+   "Gözlük ve kalın eldiven tak; kırık fayans parçaları keskindir ve sıçrar.",
+   "Keskiyi duvara derin vurma; duvarın içinde boru veya kablo olabilir.",
+   "Küvet ve gideri karton veya bezle ört; parça düşmesin."
+  ],
+  "adimlar": [
+   "Gözlüğü ve eldiveni tak. Küveti, lavaboyu ve gideri karton ya da kalın bezle ört.",
+   "Çatlak fayansın çevresindeki derzi derz kazıma aletiyle tamamen kazı.",
+   "Fayansın ortasına keskiyi koy ve çekiçle hafifçe vur. Fayans ortadan çatlar.",
+   "Parçaları ortadan kenarlara doğru keskiyle teker teker kaldır. Komşu fayanslara vurma.",
+   "Duvardaki eski yapıştırıcıyı kazı ve yüzeyi düzleştir. Tozu sil.",
+   "Yeni fayansı önce kuru olarak yerine tut; sığdığını gör.",
+   "Fayansın arkasına dişli spatulayla yapıştırıcı sür.",
+   "Fayansı yerine bastır ve komşularıyla aynı hizaya getir. Aralıklara fayans artısı koy.",
+   "Taşan yapıştırıcıyı hemen sil ve 24 saat bekle.",
+   "Artıları çıkar ve derzi doldur (SLK007'deki gibi)."
+  ],
+  "ustaya_git": [
+   "Fayansın arkasındaki duvar ıslak veya sıva dökülüyorsa",
+   "Çatlak birden çok fayansa yayılıyor veya duvar çatlağının devamı gibi görünüyorsa",
+   "Aynı fayanstan bulamıyorsan"
+  ],
+  "kontrol": "Yeni fayans oynamıyor, komşularıyla aynı hizada ve derzler tam dolu.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK010",
+  "kategori": "silikon_fayans",
+  "ad": "Fayansta küçük çentik veya delik kapatma",
+  "foto_ipuclari": [
+   "Fayans yüzeyinde küçük çukur veya kopmuş parça",
+   "Eski vida veya dübel deliği",
+   "Fayans sağlam, sadece küçük bir kusur var"
+  ],
+  "benzer_arizalar": [
+   "SLK009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Seramik onarım macunu veya epoksi macun",
+    "miktar": "1 adet",
+    "not": "Fayans rengine yakın olanı seç",
+    "arama": "seramik onarım macunu"
+   },
+   {
+    "ad": "İnce zımpara kağıdı (400 numara)",
+    "miktar": "1 yaprak",
+    "not": "Kuruyan macunu düzeltmek için",
+    "arama": "su zımparası 400"
+   },
+   {
+    "ad": "Seramik rötuş boyası",
+    "miktar": "1 adet",
+    "not": "İsteğe bağlı; renk tutmazsa",
+    "arama": "seramik rötuş boyası"
+   }
+  ],
+  "aletler": [
+   "Küçük plastik spatula",
+   "Lastik eldiven",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Epoksi macunla çalışırken eldiven tak.",
+   "Macunu kutusundaki süre dolmadan ıslatma."
+  ],
+  "adimlar": [
+   "Deliğin içini ve çevresini temizle. Toz kalmasın.",
+   "İspirtolu bezle sil ve kurumasını bekle.",
+   "Eldiveni tak ve macunu kutusundaki gibi hazırla. İki parçalıysa iyice karıştır.",
+   "Macunu spatulayla deliğe bastırarak doldur. Biraz fazla koy.",
+   "Spatulayı yüzeyde kaydırıp fazlasını sıyır.",
+   "Kutusunda yazan süre kadar kurumasını bekle.",
+   "Islattığın zımparayla yüzeyi hafifçe düzelt.",
+   "Renk tutmadıysa ince fırçayla rötuş boyası sür."
+  ],
+  "ustaya_git": [
+   "Delik veya çentikten çatlak yayılıyorsa (SLK009'a bak)",
+   "Fayans oynuyor veya boş ses veriyorsa",
+   "Delikten nem veya su geliyorsa"
+  ],
+  "kontrol": "Delik dolu ve yüzey düz. Parmağını gezdirince takılmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK011",
+  "kategori": "silikon_fayans",
+  "ad": "Banyo tavanında ve köşelerde küf",
+  "foto_ipuclari": [
+   "Tavanda veya köşelerde siyah benekler",
+   "Duş üstündeki tavanda grileşmiş boya",
+   "Pencere veya dış duvar köşesinde küf lekesi"
+  ],
+  "benzer_arizalar": [
+   "SLK005",
+   "SLK006",
+   "DGR006",
+   "DGR003"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Küf sökücü sprey veya çamaşır suyu",
+    "miktar": "1 şişe",
+    "not": "Tek bir ürün kullan, başka temizleyiciyle karıştırma",
+    "arama": "küf sökücü sprey"
+   },
+   {
+    "ad": "Sünger",
+    "miktar": "2 adet",
+    "not": "Silmek için",
+    "arama": "bulaşık süngeri"
+   },
+   {
+    "ad": "Küf önleyici banyo boyası",
+    "miktar": "1 küçük kutu",
+    "not": "İsteğe bağlı; temizlikten sonra",
+    "arama": "küf önleyici boya"
+   }
+  ],
+  "aletler": [
+   "FFP2 maske",
+   "Lastik eldiven",
+   "Koruyucu gözlük",
+   "İki basamaklı sağlam merdiven"
+  ],
+  "uyarilar": [
+   "Çamaşır suyunu asla kireç sökücü, tuz ruhu, sirke veya amonyaklı temizleyiciyle karıştırma; zehirli gaz çıkar.",
+   "Tavan çalışmasında gözlük şart; damla gözüne kaçabilir.",
+   "Pencereyi aç, maske ve eldiven tak.",
+   "Tabure değil, sağlam iki basamaklı merdiven kullan."
+  ],
+  "adimlar": [
+   "Pencereyi aç ve aspiratörü çalıştır.",
+   "Maskeyi, gözlüğü ve eldiveni tak.",
+   "Çamaşır suyu kullanıyorsan 1 ölçü çamaşır suyunu 4 ölçü suyla karıştır.",
+   "Merdivene çık. Süngeri ıslat, iyice sık ve küflü yere sür. Yüzünü lekenin tam altına tutma.",
+   "Küf sökücü sprey kullanıyorsan kısa sık ve kutusundaki süre kadar bekle.",
+   "Temiz ıslak süngerle sil.",
+   "Yüzeyi kuru bezle kurula ve tamamen kurumasını bekle.",
+   "İstersen kuruyan yüzeye küf önleyici banyo boyası sür.",
+   "Bundan sonra her duştan sonra 15-20 dakika aspiratörü çalıştır veya pencereyi aç."
+  ],
+  "ustaya_git": [
+   "Tavanda sarı-kahve su lekesi büyüyorsa veya ıslaksa (üst kattan sızıntı olabilir)",
+   "Tavan boyası kabarıp dökülüyorsa veya tavan sarkıyorsa",
+   "Küf 1 metrekareden geniş bir alana yayılmışsa",
+   "Temizledikten kısa süre sonra hep geri geliyorsa"
+  ],
+  "kontrol": "Siyah benekler gitti, yüzey kuru. Birkaç hafta havalandırınca küf geri gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK012",
+  "kategori": "silikon_fayans",
+  "ad": "Pencere iç kenarı silikon yenileme",
+  "foto_ipuclari": [
+   "Pencere doğraması ile duvar veya denizlik arasında kararmış silikon",
+   "Silikon çatlamış, aradan ince bir boşluk görünüyor",
+   "Pencere köşelerinde küf veya nem izi"
+  ],
+  "benzer_arizalar": [
+   "SLK005",
+   "SLK011",
+   "DGR006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz silikon",
+    "miktar": "1 tüp",
+    "not": "Duvar sonra boyanacaksa 'boyanabilir akrilik mastik' al",
+    "arama": "beyaz silikon"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Düz bir çizgi için",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "İzopropil alkol veya ispirto",
+    "miktar": "1 küçük şişe",
+    "not": "Yüzeyi temizlemek için",
+    "arama": "izopropil alkol"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Maket bıçağı",
+   "Plastik silikon sıyırıcı",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Pencereden dışarı sarkma; sadece içeriden çalış.",
+   "Maket bıçağını kendinden uzağa çek; doğramayı çizme.",
+   "Pencere camı kırık veya çatlaksa bu işi yapma."
+  ],
+  "adimlar": [
+   "Maket bıçağıyla eski silikonun iki kenarını kes ve silikonu çekerek sök.",
+   "Kalan parçaları plastik sıyırıcıyla kazı.",
+   "Aralığı ispirtolu bezle sil.",
+   "Aralığın tamamen kurumasını bekle. Pencerede buğu varsa önce sil ve odayı havalandır.",
+   "Maskeleme bandını aralığın iki yanına yapıştır.",
+   "Silikon tüpünü aç, memenin ucunu çapraz kes ve tabancaya tak.",
+   "Silikonu her kenarda bir köşeden öbür köşeye durmadan çek.",
+   "Sabunlu suya batırdığın parmakla üstünden bir kez geçip düzelt.",
+   "Bantları silikon kurumadan hemen çek.",
+   "24 saat pencereyi açıp kapatırken silikona dokunma."
+  ],
+  "ustaya_git": [
+   "Silikonu sökünce arkada büyük boşluk varsa ve dışarıdan rüzgâr geliyorsa",
+   "Yağmurda pencere çevresinden su giriyorsa (dış taraf yapılmalı)",
+   "Cam kırık, çatlak veya çift camın arası buğulanmışsa"
+  ],
+  "kontrol": "Pencere çevresinde boşluksuz, düz bir silikon var. Elini kenara tutunca hava gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK013",
+  "kategori": "silikon_fayans",
+  "ad": "Laminat tezgahta eviye kenarı şişmesini önleme",
+  "foto_ipuclari": [
+   "Eviyenin metal kenarı ile tezgah arasında kararmış veya kopmuş silikon",
+   "Eviye çevresinde tezgah yüzeyi hafif kabarmış",
+   "Eviye kenarında su birikintisi ve lekeler"
+  ],
+  "benzer_arizalar": [
+   "SLK004",
+   "SLK005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Antibakteriyel silikon (şeffaf)",
+    "miktar": "1 tüp",
+    "not": "Mutfak için olanı al",
+    "arama": "antibakteriyel silikon şeffaf"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Düz bir çizgi için",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Yağ çözücü mutfak temizleyici",
+    "miktar": "1 adet",
+    "not": "Yüzeyi temizlemek için",
+    "arama": "yağ çözücü sprey"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Maket bıçağı",
+   "Plastik silikon sıyırıcı",
+   "Saç kurutma makinesi"
+  ],
+  "uyarilar": [
+   "Maket bıçağını kendinden uzağa çek; tezgahın üst katmanını kesme.",
+   "Tezgah ıslakken silikon çekme; önce iyice kurut.",
+   "Şişmiş tezgah eski hâline dönmez; bu iş sadece daha fazla şişmeyi önler."
+  ],
+  "adimlar": [
+   "Eviyenin çevresindeki eski silikonu maket bıçağıyla kes ve çekerek sök.",
+   "Kalanları plastik sıyırıcıyla kazı.",
+   "Eviye kenarını ve tezgahı yağ çözücüyle sil, temiz bezle durula.",
+   "Saç kurutma makinesini ılık ayarda tutup aralığı 10 dakika kurut. Sonra bir gece bekle.",
+   "Maskeleme bandını eviyenin kenarına ve tezgaha, aralığın iki yanına yapıştır.",
+   "Silikonu eviyenin çevresinde tek seferde, durmadan çek. Köşelerde boşluk kalmasın.",
+   "Sabunlu suya batırdığın parmakla üstünden geçip düzelt.",
+   "Bantları hemen çek ve 24 saat eviyeyi kullanma.",
+   "Bundan sonra eviye çevresinde biriken suyu her kullanımdan sonra sil."
+  ],
+  "ustaya_git": [
+   "Tezgah çok şişmiş, yumuşamış veya ufalanıyorsa (tezgah değişmeli)",
+   "Eviye yerinden oynuyor veya altındaki dolapta su varsa",
+   "Eviyenin altındaki sifon veya bağlantılar damlatıyorsa"
+  ],
+  "kontrol": "Eviye çevresinde boşluksuz silikon var. Kenara su dökünce tezgahın içine kaçmıyor, üstte kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "SLK014",
+  "kategori": "silikon_fayans",
+  "ad": "Ayna gevşemiş; duvara yeniden sabitleme",
+  "foto_ipuclari": [
+   "Ayna duvardan ayrılmış, bir kenarı öne eğilmiş",
+   "Ayna tutucu klipslerden biri kırık veya eksik",
+   "Aynanın arkasındaki yapıştırıcı kopmuş"
+  ],
+  "benzer_arizalar": [
+   "SLK008"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ayna tutucu klips (dübel ve vidalı)",
+    "miktar": "4 adet",
+    "not": "Aynanın kalınlığına uygun olanı seç",
+    "arama": "ayna tutucu klips"
+   },
+   {
+    "ad": "Ayna yapıştırıcısı",
+    "miktar": "1 tüp",
+    "not": "İsteğe bağlı; normal silikon aynanın arkasını bozar, sadece 'ayna yapıştırıcısı' yazanı kullan",
+    "arama": "ayna yapıştırıcısı"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Delik yerini işaretlemek ve fayansın kaymasını önlemek için",
+    "arama": "maskeleme bandı"
+   }
+  ],
+  "aletler": [
+   "Matkap ve 6 mm seramik/beton ucu",
+   "Yıldız tornavida",
+   "Su terazisi",
+   "Kalın iş eldiveni ve koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Aynayı tek başına indirme; iki kişi çalışın.",
+   "Eldiven ve gözlük tak; ayna kırılırsa çok keskin olur.",
+   "Prizin, anahtarın ve musluğun tam üstünü veya altını delme; duvarın içinde kablo ve boru olabilir.",
+   "Kiradaysan delik açmadan önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Eldiveni ve gözlüğü tak. Bir yardımcı çağır.",
+   "Aynayı ikiniz birlikte dikkatle duvardan indir ve yumuşak bir örtünün üstüne dik yasla.",
+   "Duvardaki eski yapıştırıcıyı ve kırık klipsleri temizle.",
+   "Aynayı duvara tut ve su terazisiyle düz olduğunu gör. Kenarlarını kurşun kalemle işaretle.",
+   "Klips yerlerini işaretle: altta iki, üstte iki. Delik yerlerine maskeleme bandı yapıştır.",
+   "Fayansı darbesiz ayarda, yavaş delmeye başla. Fayans delinince normal ayarda devam et.",
+   "Deliklere dübel çak ve alttaki iki klipsi vidala.",
+   "Aynayı ikiniz birlikte alttaki klipslerin üstüne oturt.",
+   "Üstteki klipsleri vidala. Vidaları aynayı sıkıştıracak kadar sıkma; ayna çatlayabilir.",
+   "Aynayı hafifçe tut ve oynamadığını kontrol et."
+  ],
+  "ustaya_git": [
+   "Ayna çatlak veya kırıksa",
+   "Ayna çok büyük ve ağırsa veya kesilmesi gerekiyorsa",
+   "Duvar alçıpan veya sıva ufalanıyorsa",
+   "Deldiğin yerde kablo veya boru gördüysen hemen dur"
+  ],
+  "kontrol": "Ayna dört klipste düz duruyor ve hafifçe itince oynamıyor.",
+  "riskli_yonlendirme": null
+ }
+]

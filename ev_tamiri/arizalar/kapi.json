@@ -1,0 +1,962 @@
+[
+ {
+  "id": "KPI001",
+  "kategori": "kapi",
+  "ad": "Kapı gıcırdıyor (menteşe yağlama)",
+  "foto_ipuclari": [
+   "Menteşe pimi çevresinde kararma veya pas",
+   "Menteşe pimi yukarı doğru biraz çıkmış",
+   "Videoda kapı açılırken gıcırtı sesi"
+  ],
+  "benzer_arizalar": [
+   "KPI002"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Silikonlu yağlayıcı sprey",
+    "miktar": "1 kutu",
+    "not": "Hafif makine yağı da olur",
+    "arama": "silikon sprey yağlayıcı"
+   },
+   {
+    "ad": "Kâğıt havlu veya bez",
+    "miktar": "birkaç parça",
+    "not": "Taşan yağı silmek için",
+    "arama": "temizlik bezi"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Küçük çekiç"
+  ],
+  "uyarilar": [
+   "Yağı yere damlatma; laminat ve halı kayar, leke yapar.",
+   "Pimi çıkarırken kapıyı açık tut; kapı yerinden oynamasın."
+  ],
+  "adimlar": [
+   "Kapıyı yarıya kadar aç.",
+   "Kapının altına, menteşenin hizasına bir bez ser.",
+   "Hangi menteşenin ses yaptığını bulmak için kapıyı yavaşça aç kapa.",
+   "Menteşe piminin üstüne ve iki parçanın birleştiği çizgiye yağ sık.",
+   "Kapıyı 10 kez açıp kapa; yağ içeri yayılsın.",
+   "Ses geçmediyse tornavidanın ucunu pimin altına daya, çekiçle hafifçe vurarak pimi yarısına kadar yukarı çıkar.",
+   "Görünen pime yağ sür, pimi çekiçle geri yerine indir.",
+   "Taşan yağı bezle sil."
+  ],
+  "ustaya_git": [
+   "Menteşe çatlamış veya kırılmışsa",
+   "Yağladığın halde kapı sürtüyorsa (sarkma olabilir)"
+  ],
+  "kontrol": "Kapı açılıp kapanırken hiç ses çıkmıyor ve menteşede yağ damlası kalmamış.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI002",
+  "kategori": "kapi",
+  "ad": "Kapı sarkmış; kasaya sürtüyor",
+  "foto_ipuclari": [
+   "Kapının üst köşesi ile kasa arasındaki boşluk bir tarafta geniş, diğer tarafta yok",
+   "Kasada veya kapı kenarında sürtme izi, boya aşınması",
+   "Menteşe vidaları dışarı çıkmış veya yerinde dönüyor"
+  ],
+  "benzer_arizalar": [
+   "KPI011",
+   "KPI005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ahşap vidası 4 x 50 mm",
+    "miktar": "4-6 adet",
+    "not": "Eski vidadan daha uzun olsun, kalınlığı aynı olsun",
+    "arama": "ahşap vidası 4x50"
+   },
+   {
+    "ad": "Ahşap tutkalı ve kürdan",
+    "miktar": "1 küçük şişe, bir avuç kürdan",
+    "not": "Boşalmış vida deliklerini doldurmak için",
+    "arama": "ahşap tutkalı"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Maket bıçağı"
+  ],
+  "uyarilar": [
+   "Vidaları tek tek sök; aynı anda hepsini sökersen kapı düşer.",
+   "Akülü tornavidayı yavaş devirde kullan; vida başını yalama yapma."
+  ],
+  "adimlar": [
+   "Kapıyı kapat ve nereye sürttüğüne bak: genelde kilit tarafının üst köşesi sürter.",
+   "Kapıyı aç ve menteşelerin bütün vidalarını saat yönünde (sağa) sıkıştır.",
+   "Kapıyı kapatıp dene; sürtme geçtiyse iş bitti.",
+   "Yerinde boş dönen bir vida varsa onu sök.",
+   "Deliğe tutkala batırılmış 2-3 kürdan sok, taşan kısmı bıçakla kes.",
+   "Aynı deliğe daha uzun vidayı tak ve sık; en çok üst menteşenin kasa tarafındaki vidalar işe yarar.",
+   "Menteşede plastik kapaklı ayar vidaları varsa (ayarlı menteşe) kapağı çıkar.",
+   "Alyan anahtarla yan ayar vidasını çeyrek tur çevir, kapıyı kapatıp dene; kötüleşirse ters yöne çevir.",
+   "Kapı her yerde eşit boşlukla kapanınca tutkalın kuruması için bir saat kapıyı zorlama."
+  ],
+  "ustaya_git": [
+   "Menteşenin vidalandığı kasa ahşabı çürümüş veya yarılmışsa",
+   "Kasanın kendisi duvardan oynuyorsa",
+   "Kapı rendelenmesi gerekecek kadar sürtüyorsa"
+  ],
+  "kontrol": "Kapı hiçbir yere sürtmeden kapanıyor, üstte ve yanda boşluk her yerde yaklaşık aynı.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI003",
+  "kategori": "kapi",
+  "ad": "Kapı kolu gevşek veya sarkık",
+  "foto_ipuclari": [
+   "Kol aşağı düşmüş, yatay durmuyor",
+   "Rozet ile kapı arasında boşluk",
+   "Kolun boyun kısmında küçük bir vida deliği"
+  ],
+  "benzer_arizalar": [
+   "KPI004",
+   "KPI006"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı kolu tespit vidası (yedek)",
+    "miktar": "2 adet",
+    "not": "Eski vida kaybolduysa; vidayı mağazaya götür",
+    "arama": "kapı kolu vidası"
+   },
+   {
+    "ad": "Kapı kolu yayı",
+    "miktar": "1 takım",
+    "not": "Kol sarkıyorsa gerekir; bazen yeni kol almak daha kolay",
+    "arama": "kapı kolu yayı"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti (2,5-3 mm)",
+   "Yıldız tornavida",
+   "Düz tornavida"
+  ],
+  "uyarilar": [
+   "Kol çıkınca kare mili içeri itme; öbür taraftaki kol düşebilir."
+  ],
+  "adimlar": [
+   "Kolun alt tarafındaki boyun kısmına bak; orada küçük bir vida vardır.",
+   "Bu vidayı uygun alyanla saat yönünde (sağa) sıkıştır.",
+   "Kapının öbür yüzündeki kolda da aynısını yap.",
+   "Kol hâlâ oynuyorsa rozetin kapağını düz tornavidayla hafifçe kaldırarak çıkar.",
+   "Altta çıkan iki vidayı yıldız tornavidayla sıkıştır, kapağı geri bastır.",
+   "Kol bıraktığında yatay konuma dönmüyorsa yay bitmiştir; yeni yay veya yaylı rozetli yeni kol tak (Kapı kolu değişimi rehberi)."
+  ],
+  "ustaya_git": [
+   "Kol sıkıldığı halde dil hiç hareket etmiyorsa (kilit içi kırık olabilir)",
+   "Vida yuvası kapıda dağılmışsa"
+  ],
+  "kontrol": "Kol oynamıyor, bırakınca kendiliğinden yatay konuma dönüyor ve dil rahat içeri giriyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI004",
+  "kategori": "kapi",
+  "ad": "Kapı kolu değişimi",
+  "foto_ipuclari": [
+   "Kırık, çatlak veya kaplaması dökülmüş kol",
+   "Rozetli veya aynalı (uzun plakalı) kol tipi",
+   "Kare milin göründüğü boş kol yuvası"
+  ],
+  "benzer_arizalar": [
+   "KPI003",
+   "KPI007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı kolu rozetli",
+    "miktar": "1 takım",
+    "not": "Aynalı (uzun plakalı) kol varsa delik aralığını ölç; anahtar deliği olan model mi bak",
+    "arama": "kapı kolu rozetli"
+   },
+   {
+    "ad": "Kare mil 8 mm",
+    "miktar": "1 adet",
+    "not": "Genelde kolla gelir; kapı kalınlığına göre boyu yetmeli",
+    "arama": "kapı kolu kare mil"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Düz tornavida",
+   "Metre"
+  ],
+  "uyarilar": [
+   "Almadan önce kapı kalınlığını ve kare mili ölç.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Kapı kalınlığını metreyle ölç ve not al.",
+   "Kolun boynundaki küçük vidayı alyanla saat yönünün tersine (sola) gevşet.",
+   "Kolu kendine doğru çekip çıkar.",
+   "Rozetin kapağını düz tornavidayla kaldır, altındaki vidaları sök ve rozeti çıkar.",
+   "Kapının öbür yüzünde de aynısını yap; kare mili çek.",
+   "Yeni rozetleri vidalarla yerine sabitle; çok sıkma, kol sıkışır.",
+   "Kare mili kilidin deliğinden geçir.",
+   "İki kolu da mile tak, boyun vidalarını sıkıştır.",
+   "Kolu birkaç kez indirip kaldır; dil rahatça giriyor mu bak."
+  ],
+  "ustaya_git": [
+   "Kol değiştiği halde dil hareket etmiyorsa (kilit kırık)",
+   "Kare mil yeni kolun deliğine uymuyorsa ve uygun mil bulamadıysan"
+  ],
+  "kontrol": "İki taraftaki kol da sallanmıyor, kol inince dil tamamen içeri giriyor, bırakınca dışarı çıkıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI005",
+  "kategori": "kapi",
+  "ad": "Kapı kapanınca dil yerine oturmuyor (karşılık sacı ayarı)",
+  "foto_ipuclari": [
+   "Kasadaki metal karşılık sacının deliği ile kapı dili hizalı değil",
+   "Karşılık sacının çevresinde çarpma izi",
+   "Kapı itince açılıyor, kilitlenmiyor"
+  ],
+  "benzer_arizalar": [
+   "KPI002",
+   "KPI006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Tebeşir veya ruj",
+    "miktar": "1 adet",
+    "not": "Dilin kasaya değdiği yeri işaretlemek için",
+    "arama": "tebeşir beyaz"
+   },
+   {
+    "ad": "Ahşap vidası 3,5 x 25 mm",
+    "miktar": "2 adet",
+    "not": "Eski vida delikleri boşalırsa",
+    "arama": "ahşap vidası 3,5x25"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Yassı eğe",
+   "Kalem"
+  ],
+  "uyarilar": [
+   "Önce kapı sarkık mı bak; sarkıksa önce onu düzelt.",
+   "Eğe kullanırken eldiven giy."
+  ],
+  "adimlar": [
+   "Kapı dilinin ucuna tebeşir veya ruj sür.",
+   "Kapıyı birkaç kez kapat.",
+   "Kasadaki karşılık sacına bak; işaret deliğin üstünde mi, altında mı, yanında mı gör.",
+   "İşaret delikten 2-3 mm uzaktaysa karşılık sacının vidalarını sola çevirip gevşet.",
+   "Sacı işaretin olduğu yöne kaydır ve vidaları sağa çevirerek sık.",
+   "Kapıyı kapatıp dene.",
+   "Sac kaymıyorsa sacın deliğinin kenarını eğeyle işarete doğru biraz genişlet.",
+   "Kapı kapalıyken sallanıyorsa, sacın içindeki küçük dili (varsa) tornavidayla biraz içeri bük."
+  ],
+  "ustaya_git": [
+   "Fark 5 mm'den fazlaysa",
+   "Kasa ahşabı karşılık sacının arkasında kırılmışsa"
+  ],
+  "kontrol": "Kapı hafifçe itilince tık diye kilitleniyor ve çekince açılmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI006",
+  "kategori": "kapi",
+  "ad": "Kapı dili sıkışıyor",
+  "foto_ipuclari": [
+   "Dil yarıya kadar dışarıda kalmış",
+   "Kol indirildiği halde dil içeri girmiyor",
+   "Kilit aynasında boya veya kir birikintisi"
+  ],
+  "benzer_arizalar": [
+   "KPI005",
+   "KPI007",
+   "KPI003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kuru yağlayıcı sprey (PTFE veya grafitli)",
+    "miktar": "1 kutu",
+    "not": "Toz tutmayan çeşit al",
+    "arama": "kuru yağlayıcı sprey"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Kapı kapalıyken dil sıkıştıysa kapıyı zorlayarak açma; menteşe tarafından ustaya danış."
+  ],
+  "adimlar": [
+   "Kapıyı aç ve açık bırak.",
+   "Dilin çevresindeki kiri ve boyayı diş fırçasıyla temizle.",
+   "Dile ve kilit aynasındaki boşluğa kısa kısa yağlayıcı sık.",
+   "Kolu 15-20 kez indirip kaldır.",
+   "Kilit aynasındaki iki vidayı kontrol et; dışarı çıkmışsa sağa çevirerek sık.",
+   "Dil hâlâ takılıyorsa yayı kırılmıştır; kilidi değiştir (Gömme kilit değişimi rehberi)."
+  ],
+  "ustaya_git": [
+   "Kapı kapalıyken dil sıkışmış ve kapı açılmıyorsa",
+   "Kilit içinden kırık parça sesi geliyorsa"
+  ],
+  "kontrol": "Kol inince dil sonuna kadar içeri giriyor, bırakınca hızlıca dışarı çıkıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI007",
+  "kategori": "kapi",
+  "ad": "Oda kapısı gömme kilit değişimi",
+  "foto_ipuclari": [
+   "Kapı kenarında metal kilit aynası ve iki vida",
+   "Dil veya kilit dili kırık, yerinden çıkmış",
+   "Kol ve anahtar deliği aynı plakada veya ayrı rozetlerde"
+  ],
+  "benzer_arizalar": [
+   "KPI006",
+   "KPI017",
+   "KPI008"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Gömme kilit 45 mm (oda kapısı)",
+    "miktar": "1 adet",
+    "not": "Eski kilidi çıkarıp mağazaya götür; ölçüler aynı olmalı",
+    "arama": "oda kapısı gömme kilit"
+   },
+   {
+    "ad": "Kare mil 8 mm",
+    "miktar": "1 adet",
+    "not": "Eski mil kısa veya aşınmışsa",
+    "arama": "kapı kolu kare mil"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Metre",
+   "Düz tornavida"
+  ],
+  "uyarilar": [
+   "Kilidin ölçüsünü almadan yenisini alma; boy farkı olursa kapıya oymak gerekir.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Kapıyı aç ve bir takozla açık sabitle.",
+   "İki taraftaki kolu sök (kol boynundaki vidayı alyanla sola çevir, kolu çek).",
+   "Kare mili ve varsa bareli çıkar.",
+   "Kapı kenarındaki kilit aynasının üst ve alt vidasını sök.",
+   "Kilidi aynasından tutup kendine doğru çekerek çıkar; sıkıysa kare mil deliğinden tornavidayla hafifçe it.",
+   "Ölç: kilit aynasından kol deliğinin ortasına olan mesafe (genelde 45 mm), kol deliği ile anahtar deliği arası ve ayna boyu.",
+   "Aynı ölçüde kilidi al; dil yönü kapının açıldığı yöne baksın, gerekirse dili ters çevir (kilidin kutusunda anlatılır).",
+   "Yeni kilidi yuvaya it, aynayı iki vidayla sabitle.",
+   "Kare mili, kolları ve varsa bareli geri tak.",
+   "Kapı açıkken kolu ve anahtarı birkaç kez dene, sonra kapıyı kapatıp dene."
+  ],
+  "ustaya_git": [
+   "Yeni kilit yuvaya sığmıyorsa ve oyma gerekiyorsa",
+   "Kapı kenarı kilit çevresinde yarılmışsa",
+   "Çelik kapı veya dış kapı kilidiyse"
+  ],
+  "kontrol": "Kapı açıkken kol ve anahtar rahat çalışıyor; kapı kapanınca dil yerine oturuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI008",
+  "kategori": "kapi",
+  "ad": "Kapı bareli (silindir) değişimi",
+  "foto_ipuclari": [
+   "Kapı yüzünde anahtar deliği olan pirinç veya nikel silindir",
+   "Barel kapı yüzünden dışarı taşıyor",
+   "Kilit aynasında bareli tutan uzun vida"
+  ],
+  "benzer_arizalar": [
+   "KPI009",
+   "KPI007"
+  ],
+  "zorluk": 2,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Barel 68 mm (30/38)",
+    "miktar": "1 adet",
+    "not": "Bu bir örnektir; kendi kapını ölç: ortadaki vida deliğinden dış uca ve iç uca ayrı ayrı",
+    "arama": "kapı bareli 68 mm"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Metre veya kumpas"
+  ],
+  "uyarilar": [
+   "İşi kapı açıkken yap; kapıyı denemeden kapatma.",
+   "Dışarıda kilitli kaldıysan bu rehber değil: çilingir çağır.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Kapıyı aç ve açık tut.",
+   "Kapının yan kenarındaki metal aynada, barelin hizasındaki uzun vidayı bul.",
+   "Bu vidayı sola çevirerek tamamen sök.",
+   "Anahtarı barele tak ve biraz sağa veya sola çevir; barel gevşeyip kayınca o noktada dur.",
+   "Anahtardan tutarak bareli dışarı çek.",
+   "Bareli ölç: ortadaki vida deliğinin ortasından dış uca bir ölçü, iç uca bir ölçü al (örnek 30 ve 38 mm, toplam 68 mm).",
+   "Aynı ölçüde yeni barel al; barel kapı yüzünden en fazla 2-3 mm taşmalı.",
+   "Yeni barele anahtarı tak, eski barelin çıktığı konumda tutarak deliğe it.",
+   "Uzun vidayı geri tak ve sağa çevirerek sık.",
+   "Kapı açıkken anahtarı iki taraftan da tam tur çevirip dene, sonra kapıyı kapatıp dene."
+  ],
+  "ustaya_git": [
+   "Barel kırılmış ve içinde anahtar kalmışsa",
+   "Vida çıkmıyorsa veya barel hiç kaymıyorsa",
+   "Çelik kapıda zırhlı barel takılacaksa"
+  ],
+  "kontrol": "Anahtar iki taraftan da takılmadan dönüyor, kilit dilleri tam çıkıyor ve barel kapıdan fazla taşmıyor.",
+  "riskli_yonlendirme": "RSK018"
+ },
+ {
+  "id": "KPI009",
+  "kategori": "kapi",
+  "ad": "Anahtar kilitte zor dönüyor",
+  "foto_ipuclari": [
+   "Barel deliğinde kir veya toz",
+   "Aşınmış, dişleri yuvarlanmış anahtar",
+   "Kapı kapalıyken kilit dili kasaya sürtüyor"
+  ],
+  "benzer_arizalar": [
+   "KPI008",
+   "KPI005"
+  ],
+  "zorluk": 1,
+  "sure_dk": 10,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kilit spreyi veya grafit tozu",
+    "miktar": "1 adet",
+    "not": "Sıvı yağ kullanma; toz tutar",
+    "arama": "kilit spreyi grafit"
+   }
+  ],
+  "aletler": [
+   "Bez"
+  ],
+  "uyarilar": [
+   "Anahtarı zorla çevirme; kırılırsa içeride kalır.",
+   "Dışarıda kilitli kaldıysan bu rehber değil: çilingir çağır."
+  ],
+  "adimlar": [
+   "Kapıyı aç; işi kapı açıkken yap.",
+   "Kilit spreyinin ince borusunu anahtar deliğine tut ve bir kez kısa sık.",
+   "Anahtarı tak, çıkar; bunu 5-6 kez yap.",
+   "Anahtarı iki yöne birkaç tam tur çevir.",
+   "Anahtarın üstündeki kirli yağı bezle sil.",
+   "Kapı açıkken rahat, kapalıyken zor dönüyorsa sorun barelde değil; dil kasaya sürtüyordur (Karşılık sacı ayarı rehberi).",
+   "Yedek anahtarla da dene; yedek rahat dönüyorsa eski anahtar aşınmıştır, yedekten yeni kopya yaptır."
+  ],
+  "ustaya_git": [
+   "Spreyden sonra da anahtar dönmüyorsa",
+   "Anahtar kilitte kırıldıysa",
+   "Kapının dışında kaldıysan"
+  ],
+  "kontrol": "Anahtar kapı açıkken de kapalıyken de zorlanmadan dönüyor.",
+  "riskli_yonlendirme": "RSK018"
+ },
+ {
+  "id": "KPI010",
+  "kategori": "kapi",
+  "ad": "Kapı stoperi takma",
+  "foto_ipuclari": [
+   "Duvarda kapı kolunun çarptığı yerde çukur veya iz",
+   "Kapı arkasında boş duvar veya süpürgelik",
+   "Eski kırık stoper parçası"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı stoperi (duvar veya yer tipi)",
+    "miktar": "1 adet",
+    "not": "Delmek istemiyorsan yapışkanlı model al",
+    "arama": "kapı stoperi"
+   },
+   {
+    "ad": "Plastik dübel 6 mm ve vida",
+    "miktar": "1 takım",
+    "not": "Genelde stoperle gelir",
+    "arama": "dübel 6 mm"
+   }
+  ],
+  "aletler": [
+   "Darbeli matkap ve 6 mm uç",
+   "Kablo ve boru dedektörü",
+   "Yıldız tornavida",
+   "Kalem"
+  ],
+  "uyarilar": [
+   "Delmeden önce dedektörle kablo ve boru ara.",
+   "Prizin ve anahtarın tam üstünü ve altını delme; kablolar oradan geçer.",
+   "Yerden ısıtma varsa yere delik açma; yapışkanlı stoper kullan.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Kapıyı yavaşça sonuna kadar aç; kolun duvara değeceği yeri kalemle işaretle.",
+   "Stoperi bu işaretin biraz önüne koyacağını düşün; kapı duvara değmeden dursun.",
+   "Dedektörü işaretin üstünde gezdir; ötüyorsa başka bir yer seç.",
+   "Yapışkanlı modelse yüzeyi sil, bandı soy, stoperi 30 saniye bastırarak yapıştır.",
+   "Vidalı modelse işarete matkapla 6 mm delik aç.",
+   "Deliğe dübeli it; gerekirse tornavidanın arkasıyla hafifçe vur.",
+   "Stoperin vidasını dübele tak ve sağa çevirerek sık; lastik başlığı tak.",
+   "Kapıyı açıp stopere değdiğinde kolun duvara değmediğini kontrol et."
+  ],
+  "ustaya_git": [
+   "Dedektör her yerde ötüyorsa",
+   "Delerken toz yerine su veya bakır parçası çıkarsa (hemen dur)"
+  ],
+  "kontrol": "Kapı sonuna kadar açıldığında stopere değip duruyor, kol duvara değmiyor ve stoper oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI011",
+  "kategori": "kapi",
+  "ad": "Kapı alttan yere veya halıya sürtüyor",
+  "foto_ipuclari": [
+   "Yerde veya halıda kapının açılış yayı şeklinde iz",
+   "Kapı altında boşluk yok",
+   "Yeni serilmiş kalın halı veya laminat"
+  ],
+  "benzer_arizalar": [
+   "KPI002",
+   "ZMN005"
+  ],
+  "zorluk": 3,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kâğıt maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Kesilecek çizgiye yapıştır, kenar kıymıklanmaz",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Zımpara kâğıdı 120 kum",
+    "miktar": "2 yaprak",
+    "not": "Kesik kenarı düzeltmek için",
+    "arama": "zımpara kağıdı 120"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Daire testere veya dekupaj testere",
+   "Metre",
+   "Kalem",
+   "Koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Kapıyı menteşeden iki kişi indirin; tek başına taşıma.",
+   "Hazır oda kapılarının altından en fazla 1 cm kes; fazlasında içi boş kısma ulaşırsın.",
+   "Testere kullanırken gözlük tak, kabloyu bıçaktan uzak tut.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Önce menteşe vidalarını sık; kapı sarkıksa yükselir ve sorun geçebilir.",
+   "Hâlâ sürtüyorsa kapıyı kapat; halının en yüksek yerinden kapıya 5 mm yukarıda kalemle çizgi çek.",
+   "Kapıyı aç; bir kişi kapıyı tutarken öbürü menteşe vidalarını üstten başlayarak sök.",
+   "Kapıyı iki kişi kaldırıp iki sandalye veya sehpa üstüne yatır.",
+   "Çizginin üstüne maskeleme bandı yapıştır, çizgiyi bandın üstüne yeniden çiz.",
+   "Kapıyı sıkıca sabitle ve çizgi boyunca yavaşça kes.",
+   "Kesik kenarı zımparala, bandı sök.",
+   "Kapıyı iki kişi kaldırıp menteşelere oturt, vidaları alttan başlayarak tak.",
+   "Kapıyı açıp kapatarak dene."
+  ],
+  "ustaya_git": [
+   "1 cm'den fazla kesmek gerekiyorsa",
+   "Kapı masif veya camlıysa",
+   "Testere kullanmakta kendini rahat hissetmiyorsan"
+  ],
+  "kontrol": "Kapı halıya veya yere sürtmeden açılıp kapanıyor, kesik kenar düz ve kıymıksız.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI012",
+  "kategori": "kapi",
+  "ad": "Kapı altından rüzgar giriyor (kapı altı fitili)",
+  "foto_ipuclari": [
+   "Kapı altında ışık sızan boşluk",
+   "Eskimiş, yırtık kapı altı fırçası veya lastiği",
+   "Kapının altında boşluk varken yerde eşik yok"
+  ],
+  "benzer_arizalar": [
+   "KPI013",
+   "ZMN005"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı altı fitili (fırçalı veya lastikli)",
+    "miktar": "1 adet",
+    "not": "Kapı genişliğini ölç; vidalı alüminyum olan daha uzun dayanır",
+    "arama": "kapı altı fitili"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Demir testeresi",
+   "Yıldız tornavida",
+   "Kalem"
+  ],
+  "uyarilar": [
+   "Fitil yere çok basarsa kapı zor kapanır; 1-2 mm temas yeter."
+  ],
+  "adimlar": [
+   "Kapı genişliğini metreyle ölç.",
+   "Fitili bu ölçüden 5 mm kısa olacak şekilde işaretle.",
+   "Alüminyum kısmı demir testeresiyle, fırçayı veya lastiği makasla kes.",
+   "Kapının içeri bakan yüzünün altını nemli bezle sil, kurusun.",
+   "Fitili kapıya, fırçası yere hafifçe değecek şekilde tut.",
+   "Yapışkanlıysa bandı soyup bastır; vidalıysa delikleri işaretle ve vidala.",
+   "Kapıyı kapatıp aç; zor kapanıyorsa fitili biraz yukarı al."
+  ],
+  "ustaya_git": [
+   "Kapı altındaki boşluk 2 cm'den büyükse",
+   "Çelik kapıda vida tutmuyorsa"
+  ],
+  "kontrol": "Kapı rahat kapanıyor ve kapalıyken altından ışık ya da rüzgar gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI013",
+  "kategori": "kapi",
+  "ad": "Kapı kasası fitili değişimi",
+  "foto_ipuclari": [
+   "Kasadaki kanalın içinde kopmuş, sertleşmiş veya eksik lastik fitil",
+   "Kapı kapanırken çarpma sesi",
+   "Kasa kenarında boş kanal"
+  ],
+  "benzer_arizalar": [
+   "KPI012"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı kasa fitili",
+    "miktar": "kasanın çevresi kadar + 20 cm",
+    "not": "Eski fitilden bir parça kesip mağazaya götür; kanal genişliği aynı olsun",
+    "arama": "kapı kasa fitili"
+   }
+  ],
+  "aletler": [
+   "Makas veya maket bıçağı",
+   "Metre",
+   "Düz tornavida"
+  ],
+  "uyarilar": [
+   "Fitili takarken gerdirme; sonra çekilip kısalır ve köşede boşluk kalır."
+  ],
+  "adimlar": [
+   "Kasanın iki yanını ve üstünü ölç, topla.",
+   "Eski fitili bir ucundan tut ve yavaşça çekip çıkar.",
+   "Kanalın içindeki tozu düz tornavidanın ucuyla temizle.",
+   "Yeni fitili menteşe tarafının üst köşesinden başlat.",
+   "Fitilin ayağını kanala parmağınla bastırarak sok; gerdirme.",
+   "Köşelerde fitili kesme, kıvırarak dön.",
+   "Başladığın yere gelince fitili 2-3 mm fazla bırakıp makasla kes ve uca bastır.",
+   "Kapıyı kapatıp dene."
+  ],
+  "ustaya_git": [
+   "Kasada fitil kanalı yoksa veya kanal kırıksa",
+   "Yeni fitille kapı hiç kapanmıyorsa (fitil kalın olabilir)"
+  ],
+  "kontrol": "Fitil her yerde kanala oturmuş, kapı yumuşak ve sessiz kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI014",
+  "kategori": "kapi",
+  "ad": "Kapı hidroliği (kapı yayı) ayarı",
+  "foto_ipuclari": [
+   "Kapının üstünde kollu, metal gövdeli kapı kapatıcı",
+   "Gövde yanında küçük ayar vidaları",
+   "Gövde altında yağ izi"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı hidroliği (gerekirse)",
+    "miktar": "1 adet",
+    "not": "Yağ akıtıyorsa ayar işe yaramaz; kapı ağırlığına uygun olanı al",
+    "arama": "kapı hidroliği"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Yıldız tornavida",
+   "Sağlam iki basamaklı merdiven"
+  ],
+  "uyarilar": [
+   "Ayar vidasını bir turdan fazla açma; yağ fışkırıp hidrolik bozulabilir.",
+   "Merdiveni kapının açılmayacağı tarafa koy."
+  ],
+  "adimlar": [
+   "Kapıyı açıp nasıl kapandığını izle: hızlı mı, yavaş mı, son anda mı çarpıyor?",
+   "Merdiveni kur, hidroliğin gövdesine bak; yan tarafta genelde 1 ve 2 yazan iki vida vardır.",
+   "1 numara kapının çoğunu ne hızla kapattığını, 2 numara son 10-15 cm'yi ayarlar.",
+   "Kapı çok hızlı kapanıyorsa ilgili vidayı saat yönünde (sağa) çeyrek tur çevir.",
+   "Kapı çok yavaş kapanıyorsa vidayı saat yönünün tersine (sola) çeyrek tur çevir.",
+   "Her çeyrek turdan sonra kapıyı açıp kapanışı izle.",
+   "Kapı dili yerine oturmuyorsa 2 numarayı sola çeyrek tur açarak son kapanışı biraz hızlandır."
+  ],
+  "ustaya_git": [
+   "Gövdeden yağ akıyorsa",
+   "Kol veya gövde kapıdan sökülüyorsa",
+   "Apartman giriş kapısıysa (bina yönetimine haber ver)"
+  ],
+  "kontrol": "Kapı sakin kapanıyor, çarpmıyor ve dil yerine oturuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI015",
+  "kategori": "kapi",
+  "ad": "Ahşap kapıda çökme ve delik",
+  "foto_ipuclari": [
+   "Kapı yüzeyinde çukur, yumruk veya çarpma izi",
+   "İçi boş, petek görünen delik",
+   "Kenarı kalkmış kaplama veya folyo"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 3,
+  "sure_dk": 120,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Çift bileşenli dolgu macunu (polyester)",
+    "miktar": "1 kutu",
+    "not": "Sertleştiricisiyle gelir; küçük çukurlar için ahşap macunu da olur",
+    "arama": "polyester macun"
+   },
+   {
+    "ad": "Zımpara kâğıdı 80 ve 180 kum",
+    "miktar": "2'şer yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı"
+   },
+   {
+    "ad": "Kapı rengine uygun boya veya kaplama folyosu",
+    "miktar": "1 küçük kutu",
+    "not": "Kapının bir parçasının fotoğrafıyla renk seç",
+    "arama": "ahşap boya"
+   }
+  ],
+  "aletler": [
+   "Maket bıçağı",
+   "Plastik macun spatulası",
+   "Eldiven",
+   "Toz maskesi"
+  ],
+  "uyarilar": [
+   "Macunla çalışırken pencereyi aç ve eldiven giy.",
+   "Zımparalarken toz maskesi tak.",
+   "Ev 2000'den eskiyse ve kapı eski boyalıysa zımparalamadan önce ustaya danış."
+  ],
+  "adimlar": [
+   "Deliğin kenarındaki kalkık parçaları maket bıçağıyla kes.",
+   "Delik büyükse içine buruşturulmuş kâğıt sıkıştır; macun içine düşmesin.",
+   "Macunu kutudaki orana göre sertleştiriciyle karıştır; çabuk donar, az hazırla.",
+   "Macunu spatulayla deliğe bastırarak doldur; yüzeyden biraz kabarık kalsın.",
+   "20-30 dakika sertleşmesini bekle.",
+   "Önce 80, sonra 180 zımparayla yüzey düzleşene kadar zımparala.",
+   "Eksik kalan çukur varsa ince bir kat daha macun sür ve tekrar zımparala.",
+   "Tozu sil, boyayı ince iki kat sür veya folyoyu yapıştır."
+  ],
+  "ustaya_git": [
+   "Delik avuç içinden büyükse",
+   "Kapı kasadan çıkmış veya yarılmışsa",
+   "Kapı masif ahşap ve vernikliyse (renk tutturmak zor)"
+  ],
+  "kontrol": "Elle dokununca çukur hissedilmiyor ve onarılan yer uzaktan fark edilmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI016",
+  "kategori": "kapi",
+  "ad": "Kapı dürbünü değişimi",
+  "foto_ipuclari": [
+   "Kapının göz hizasında küçük yuvarlak mercek",
+   "Buğulu, çizik veya kırık mercek",
+   "Dürbün yerinde boş delik"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kapı dürbünü",
+    "miktar": "1 adet",
+    "not": "Kapı kalınlığına uygun boyda ve aynı delik çapında al (çoğu 14 mm)",
+    "arama": "kapı dürbünü"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Geniş düz tornavida veya madeni para"
+  ],
+  "uyarilar": [
+   "Eski dürbünü sökerken dış parça düşebilir; biri dışarıdan tutsun."
+  ],
+  "adimlar": [
+   "Kapı kalınlığını ölç.",
+   "İçeri bakan taraftaki dürbün parçasını saat yönünün tersine (sola) çevir; sıkıysa yarığına para veya tornavida sok.",
+   "Dış parçayı dışarıdan çekip çıkar.",
+   "Eski dürbünü mağazaya götür, aynı çapta ve kapı kalınlığına uyan boyda yenisini al.",
+   "Yeni dürbünün dış parçasını kapının dışından deliğe it.",
+   "İç parçayı içeriden tak ve saat yönünde (sağa) çevirerek sık.",
+   "Dürbünden bak; görüntü net değilse dış parçayı düz tutarak biraz daha sık."
+  ],
+  "ustaya_git": [
+   "Delik çapı yeni dürbüne uymuyorsa",
+   "Çelik kapının içinde dürbün yuvası kırıksa"
+  ],
+  "kontrol": "Dürbün sallanmıyor ve içeriden bakınca dışarısı net görünüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI017",
+  "kategori": "kapi",
+  "ad": "Banyo kapısı WC kilidi değişimi",
+  "foto_ipuclari": [
+   "Banyo kapısında anahtar yerine çevirmeli mandal",
+   "Dış yüzde kırmızı-beyaz gösterge veya madeni para yarığı",
+   "Mandal dönüyor ama kilitlemiyor"
+  ],
+  "benzer_arizalar": [
+   "KPI007",
+   "KPI006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "WC kilidi (banyo kapısı gömme kilit)",
+    "miktar": "1 adet",
+    "not": "Eski kilidi çıkarıp mağazaya götür; ölçüler aynı olmalı",
+    "arama": "wc kapı kilidi"
+   },
+   {
+    "ad": "WC mandal rozeti",
+    "miktar": "1 takım",
+    "not": "Eskisi bozuksa; kilidin mandal mili deliğine uymalı",
+    "arama": "wc rozet mandal"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Metre"
+  ],
+  "uyarilar": [
+   "İş bitene kadar kapıyı kapatma; içeride kilitli kalabilirsin.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Kapıyı aç ve takozla açık sabitle.",
+   "İki taraftaki kolu sök (kol boynundaki vidayı alyanla sola çevir).",
+   "Mandalı ve dıştaki gösterge rozetini sök; rozet vidaları içeriden sökülür.",
+   "Kapı kenarındaki kilit aynasının vidalarını sök ve kilidi çekip çıkar.",
+   "Ölç: aynadan kol deliğinin ortasına mesafe, kol deliği ile mandal deliği arası; aynısını al.",
+   "Yeni kilidi yuvaya it ve aynayı vidala.",
+   "Kare mili ve kolları tak.",
+   "Mandal rozetini içeriye, gösterge rozetini dışarıya tak; mandal milinin kilit deliğine oturduğunu gör.",
+   "Kapı açıkken mandalı çevir, dışarıdan madeni parayla açılabildiğini dene."
+  ],
+  "ustaya_git": [
+   "Kapı kapalıyken içeride biri kilitli kaldıysa ve dışarıdan açılmıyorsa",
+   "Yeni kilit yuvaya sığmıyorsa"
+  ],
+  "kontrol": "Mandal kilitleyip açıyor, dış gösterge rengi değişiyor ve dışarıdan madeni parayla açılabiliyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KPI018",
+  "kategori": "kapi",
+  "ad": "Sürgülü kapı raydan çıktı",
+  "foto_ipuclari": [
+   "Kapı eğik duruyor, bir köşesi aşağı düşmüş",
+   "Üst veya alt rayda boş kalmış tekerlek",
+   "Dolap veya oda sürgülü kapısında ray profili"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Sürgülü kapı tekerleği",
+    "miktar": "1-2 adet",
+    "not": "Yalnız tekerlek kırıksa; eskisini mağazaya götür",
+    "arama": "sürgülü kapı tekerleği"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Elektrik süpürgesi"
+  ],
+  "uyarilar": [
+   "Kapıyı iki kişi kaldırın; aynalı ve camlı kapılar ağırdır.",
+   "Cam veya ayna kırıksa kapıya dokunma, camcı çağır."
+  ],
+  "adimlar": [
+   "Kapının önünü boşalt, rayın içindeki tozu ve kırık parçaları süpürgeyle temizle.",
+   "Tekerleklerin sağlam olduğuna bak; kırık tekerlek varsa yenisini al.",
+   "Kapıyı iki kişi iki yanından tutun.",
+   "Üstten asılan kapıda: kapıyı biraz kaldırıp üst tekerlekleri raya sokun, sonra alt kılavuzu alttaki kanala oturtun.",
+   "Alttan yürüyen kapıda: kapının üstünü önce üst kanala sokun, sonra altı kaldırıp tekerlekleri alt raya oturtun.",
+   "Kapıyı yavaşça bırakın ve bir uçtan öbür uca kaydırın.",
+   "Kapı eğik duruyorsa tekerlek üstündeki ayar vidasını çeyrek tur çevirip tekrar deneyin."
+  ],
+  "ustaya_git": [
+   "Ray eğilmiş veya duvardan sökülmüşse",
+   "Kapı cam veya aynası çatlaksa",
+   "Kapı iki kişiyle de kaldırılamayacak kadar ağırsa"
+  ],
+  "kontrol": "Kapı baştan sona takılmadan kayıyor, eğik durmuyor ve raydan çıkmıyor.",
+  "riskli_yonlendirme": null
+ }
+]

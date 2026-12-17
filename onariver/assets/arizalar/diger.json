@@ -1,0 +1,366 @@
+[
+ {
+  "id": "DGR001",
+  "kategori": "diger",
+  "ad": "Radyatörün üstü soğuk (radyatör havası alma)",
+  "foto_ipuclari": [
+   "Radyatörün alt kısmı sıcak, üst kısmı soğuk",
+   "Radyatörün üst köşesinde küçük hava alma vidası (purjör)",
+   "Radyatörden fokurdama veya su sesi geliyor"
+  ],
+  "benzer_arizalar": [
+   "DGR002"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Radyatör hava alma anahtarı",
+    "miktar": "1 adet",
+    "not": "Bazı purjörler düz tornavidayla da açılır",
+    "arama": "radyatör hava anahtarı"
+   },
+   {
+    "ad": "Eski havlu",
+    "miktar": "1 adet",
+    "not": "Damlayan suyu tutmak için",
+    "arama": "temizlik bezi"
+   }
+  ],
+  "aletler": [
+   "Radyatör hava alma anahtarı veya düz tornavida",
+   "Küçük kap",
+   "Havlu"
+  ],
+  "uyarilar": [
+   "Radyatör sıcakken açma; sıcak su yakar.",
+   "Kombinin kapağını açma.",
+   "Purjör vidasını tamamen sökme; sadece çeyrek tur aç."
+  ],
+  "adimlar": [
+   "Kombiyi kendi açma-kapama düğmesinden kapat.",
+   "Radyatörlerin soğumasını bekle. Bu 30-60 dakika sürebilir.",
+   "Soğuk radyatörün üst köşesindeki küçük vidayı bul.",
+   "Vidanın altına havlu ser ve küçük kabı tut.",
+   "Anahtarı vidaya tak ve saat yönünün tersine çeyrek tur çevir.",
+   "'Tıss' sesiyle hava çıkar. Bekle.",
+   "Hava bitip su damlamaya başlayınca vidayı saat yönünde çevirerek kapat. Elle sıkı, ama zorlamadan.",
+   "Başka soğuk radyatör varsa aynısını yap.",
+   "Kombinin ön yüzündeki basınç göstergesine bak. Soğukken genelde 1-1,5 bar olmalı.",
+   "Basınç 1 barın altındaysa kombinin kullanım kılavuzundaki su doldurma adımlarını izle. Emin değilsen yetkili servisi ara.",
+   "Kombiyi aç ve 1 saat sonra radyatörün üstünün ısındığını kontrol et."
+  ],
+  "ustaya_git": [
+   "Kombi basıncı hava aldıktan sonra sık sık düşüyorsa (yetkili servis)",
+   "Purjör vidası dönmüyor, kırık veya su sızdırıyorsa",
+   "Hava alındığı hâlde radyatörün altı veya ortası soğuksa",
+   "Radyatörün kendisinden veya vanasından su sızıyorsa"
+  ],
+  "kontrol": "Kombi çalışınca radyatörün üstü de altı kadar ısınıyor, fokurdama yok ve basınç göstergesi normal aralıkta.",
+  "riskli_yonlendirme": "RSK002"
+ },
+ {
+  "id": "DGR002",
+  "kategori": "diger",
+  "ad": "Radyatör vanası veya termostatik başlık sıkışmış",
+  "foto_ipuclari": [
+   "Radyatör vanasındaki numaralı (1-5) termostatik başlık",
+   "Başlık en yüksekte ama radyatör hiç ısınmıyor",
+   "Diğer radyatörler sıcak, sadece biri soğuk"
+  ],
+  "benzer_arizalar": [
+   "DGR001"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Termostatik radyatör başlığı",
+    "miktar": "1 adet",
+    "not": "Sadece başlık kırıksa; eskisini mağazaya götür, aynı bağlantı tipini al",
+    "arama": "termostatik radyatör başlığı"
+   }
+  ],
+  "aletler": [
+   "Kombinasyon pense",
+   "Kalın iş eldiveni",
+   "Kuru bez"
+  ],
+  "uyarilar": [
+   "Vana gövdesini anahtarla zorlama; kırılırsa su basar.",
+   "Altta kalan pimi çekip sökme; sadece oynat.",
+   "Radyatör sıcaksa kalın eldiven giy."
+  ],
+  "adimlar": [
+   "Termostatik başlığı en yüksek numaraya (5) çevir.",
+   "Başlığı tutan halkayı elinle saat yönünün tersine çevirerek sök. Bazı başlıklarda yandaki klipse basman gerekir.",
+   "Başlığı çıkar. Vananın ortasında küçük metal bir pim göreceksin.",
+   "Pime parmağınla bas. Yaylanıp geri çıkıyorsa pim sağlamdır.",
+   "Pim içeride sıkışık kalıyorsa pensenin ucuyla nazikçe tut ve birkaç kez yukarı aşağı oynat.",
+   "Pim yaylanmaya başlayınca çevresini kuru bezle sil.",
+   "Başlığı 5'te yerine oturt ve halkayı elinle sık.",
+   "Kombi çalışırken 30 dakika bekle ve radyatörün ısındığını kontrol et.",
+   "Isındıysa başlığı istediğin numaraya getir."
+  ],
+  "ustaya_git": [
+   "Vanadan veya başlığın altından su sızıyorsa",
+   "Pim hiç hareket etmiyorsa",
+   "Elle açılan eski tip vana dönmüyorsa (zorlarsan kırılabilir)",
+   "Pim oynadığı hâlde radyatör ısınmıyorsa (DGR001'i de dene)"
+  ],
+  "kontrol": "Başlık 5'teyken radyatör ısınıyor, düşük numaraya çevirince ılıklaşıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DGR003",
+  "kategori": "diger",
+  "ad": "Banyo havalandırma ızgarası tozlu ve çekmiyor",
+  "foto_ipuclari": [
+   "Banyo duvarında veya tavanında tozla kaplı plastik ızgara",
+   "Aspiratör çalışıyor ama buhar odadan çıkmıyor",
+   "Izgaranın aralıkları gri tozla tıkanmış"
+  ],
+  "benzer_arizalar": [
+   "SLK011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Bulaşık deterjanı",
+    "miktar": "Birkaç damla",
+    "not": "Izgarayı yıkamak için",
+    "arama": "bulaşık deterjanı"
+   },
+   {
+    "ad": "Temizlik bezi",
+    "miktar": "2 adet",
+    "not": "Silmek ve kurulamak için",
+    "arama": "mikrofiber bez"
+   }
+  ],
+  "aletler": [
+   "Tornavida",
+   "Yumuşak fırça",
+   "Elektrik süpürgesi",
+   "İki basamaklı sağlam merdiven"
+  ],
+  "uyarilar": [
+   "Işıkla birlikte çalışan aspiratörde önce banyonun sigortasını indir.",
+   "Sadece çıkarılabilen ızgarayı temizle; aspiratörün gövdesini ve motorunu açma.",
+   "Motoru ve kabloları ıslatma."
+  ],
+  "adimlar": [
+   "Sigorta kutusunda banyonun sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere sigortaya dokunmamalarını söyle.",
+   "Merdivene çık. Izgaranın kenarından tutup çek; vidalıysa vidalarını sök.",
+   "Izgarayı ılık, deterjanlı suda yıka ve fırçayla aralıklarını temizle.",
+   "Durula ve tamamen kurumasını bekle.",
+   "Bu arada açıklıkta görünen tozu kuru fırçayla veya süpürgenin fırça ucuyla al. İçeri bir şey itme.",
+   "Kuru ızgarayı yerine tak.",
+   "Sigortayı kaldır ve aspiratörü çalıştır.",
+   "Izgaraya bir peçete tut. Peçete ızgaraya yapışıyorsa iyi çekiyor."
+  ],
+  "ustaya_git": [
+   "Aspiratör hiç dönmüyor, çok ses yapıyor veya yanık kokuyorsa (elektrikçi)",
+   "Izgara temiz ama hava hiç çekmiyorsa (bina şaftı tıkalı olabilir, yönetime haber ver)",
+   "Aspiratörün içinde su veya kararma varsa"
+  ],
+  "kontrol": "Izgara temiz ve aspiratör çalışınca peçeteyi kendine çekiyor. Duştan sonra buhar daha çabuk gidiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DGR004",
+  "kategori": "diger",
+  "ad": "Klima iç ünite filtresi temizliği",
+  "foto_ipuclari": [
+   "Duvardaki klima iç ünitesi, ön kapağı kalkık",
+   "Filtrelerin üstünde gri toz tabakası",
+   "Klima zayıf üflüyor veya kötü kokuyor"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 40,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Yumuşak fırça",
+    "miktar": "1 adet",
+    "not": "Filtreyi temizlemek için",
+    "arama": "yumuşak temizlik fırçası"
+   },
+   {
+    "ad": "Sıvı sabun",
+    "miktar": "Birkaç damla",
+    "not": "Yağlı filtrede; sert deterjan kullanma",
+    "arama": "sıvı sabun"
+   }
+  ],
+  "aletler": [
+   "Elektrik süpürgesi",
+   "İki basamaklı sağlam merdiven",
+   "Kullanım kılavuzu"
+  ],
+  "uyarilar": [
+   "Önce klimayı kumandadan kapat, sonra fişini çek veya klimanın sigortasını indir.",
+   "Sadece kılavuzda gösterilen yıkanabilir filtreyi çıkar; iç üniteyi sökme.",
+   "Peteklere (ince metal kanatçıklar) dokunma; keskindir ve kolay ezilir.",
+   "Filtreyi sıcak suda yıkama, güneşte veya saç kurutma makinesiyle kurutma."
+  ],
+  "adimlar": [
+   "Klimayı kumandayla kapat.",
+   "Klimanın fişini çek. Fiş yoksa klimanın sigortasını indir.",
+   "Merdivene çık ve kılavuzdaki gibi ön kapağı iki yanından tutup yukarı kaldır.",
+   "Filtreleri tırnağından tutup aşağı ve dışarı kaydırarak çıkar.",
+   "Filtrelerin tozlu yüzünü süpürgeyle hafifçe çek.",
+   "Filtreleri ılık suyla yıka. Yağlıysa biraz sıvı sabun kullan ve yumuşak fırçayla fırçala.",
+   "Durula ve gölgede tamamen kurumaya bırak.",
+   "Kuru filtreleri aynı şekilde yerlerine kaydır.",
+   "Ön kapağı kapat ve tık sesiyle oturduğunu gör.",
+   "Fişi tak veya sigortayı kaldır, klimayı çalıştır.",
+   "Yoğun kullanımda bu işi 2 haftada bir yap."
+  ],
+  "ustaya_git": [
+   "İç üniteden su damlıyorsa",
+   "Filtre temizlendiği hâlde kötü koku veya zayıf hava sürüyorsa (içi servis tarafından temizlenmeli)",
+   "Peteklerde buzlanma varsa veya klima soğutmuyorsa (gaz veya arıza olabilir)",
+   "Filtre yırtık veya kırıksa (yenisi servisten)"
+  ],
+  "kontrol": "Filtreler temiz ve kuru, kapak kapalı. Klima daha güçlü üflüyor ve koku azalmış.",
+  "riskli_yonlendirme": "RSK015"
+ },
+ {
+  "id": "DGR005",
+  "kategori": "diger",
+  "ad": "Balkon veya teras yer süzgeci tıkalı",
+  "foto_ipuclari": [
+   "Balkon yerinde su birikintisi",
+   "Yer süzgecinin ızgarası yaprak, toprak veya tüyle kaplı",
+   "Süzgecin çevresinde çamur izi"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik gider açma çubuğu",
+    "miktar": "1 adet",
+    "not": "Dişli, esnek plastik çubuk",
+    "arama": "gider açma çubuğu"
+   },
+   {
+    "ad": "Çöp torbası",
+    "miktar": "1 adet",
+    "not": "Çıkan kiri koymak için",
+    "arama": "çöp torbası"
+   }
+  ],
+  "aletler": [
+   "Lastik eldiven",
+   "Düz tornavida",
+   "Kova",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Kimyasal tıkanıklık açıcı dökme; balkon gideri bunlara uygun değildir.",
+   "Korkuluktan dışarı sarkma.",
+   "Çatı veya çatı terası süzgecine çıkma; usta çağır."
+  ],
+  "adimlar": [
+   "Eldiveni tak.",
+   "Süzgecin ızgarasını parmağınla veya düz tornavidayla kaldır.",
+   "Izgaranın üstündeki ve altındaki yaprakları, toprağı elinle alıp torbaya koy.",
+   "İçinde koku önleyici plastik bir kap varsa çıkar, içini boşalt ve diş fırçasıyla temizle.",
+   "Ağzındaki kiri elinle al. Kiri gidere itme.",
+   "Kovayla yavaşça su dök ve suyun gidip gitmediğine bak.",
+   "Su gitmiyorsa plastik çubuğu gidere yavaşça sok, çevir ve çekerek kiri dışarı al.",
+   "Tekrar su dök. Su gidince plastik kabı ve ızgarayı yerine tak.",
+   "Bundan sonra süzgecin çevresini ayda bir temizle; saksı toprağını yakınında yıkama."
+  ],
+  "ustaya_git": [
+   "Çubukla da açılmıyorsa",
+   "Komşuların balkon veya gider sularında da taşma varsa (ana hat tıkalı olabilir, yönetime haber ver)",
+   "Alt kata su sızıyorsa",
+   "Süzgeç çatıda veya yüksekte ise"
+  ],
+  "kontrol": "Kovayla dökülen su birikmeden hızla gidiyor ve balkonda su kalmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DGR006",
+  "kategori": "diger",
+  "ad": "Dolap arkasında rutubet ve küf önleme",
+  "foto_ipuclari": [
+   "Dolap veya kanepe çekilince duvarda siyah küf lekeleri",
+   "Dış duvara dayalı mobilyanın arkasında nem ve rutubet kokusu",
+   "Dolabın arka tahtasında beyaz-yeşil küf"
+  ],
+  "benzer_arizalar": [
+   "SLK011"
+  ],
+  "zorluk": 2,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Küf sökücü sprey veya çamaşır suyu",
+    "miktar": "1 şişe",
+    "not": "Tek bir ürün kullan, başka temizleyiciyle karıştırma",
+    "arama": "küf sökücü sprey"
+   },
+   {
+    "ad": "Keçe veya plastik mesafe takozu",
+    "miktar": "4 adet",
+    "not": "Mobilya ile duvar arasında boşluk bırakmak için",
+    "arama": "mobilya mesafe takozu"
+   },
+   {
+    "ad": "Nem alıcı kutu",
+    "miktar": "1-2 adet",
+    "not": "Dolabın içine",
+    "arama": "nem alıcı kutu"
+   },
+   {
+    "ad": "Nem ölçer (higrometre)",
+    "miktar": "1 adet",
+    "not": "İsteğe bağlı; odadaki nemi görmek için",
+    "arama": "nem ölçer"
+   }
+  ],
+  "aletler": [
+   "FFP2 maske",
+   "Lastik eldiven",
+   "Koruyucu gözlük",
+   "Sünger"
+  ],
+  "uyarilar": [
+   "Çamaşır suyunu asla kireç sökücü, tuz ruhu, sirke veya amonyaklı temizleyiciyle karıştırma.",
+   "Pencereyi aç, maske, gözlük ve eldiven tak.",
+   "Uzun dolabı çekmeden önce içini boşalt ve bir yardımcı çağır; devrilebilir."
+  ],
+  "adimlar": [
+   "Dolabın içini boşalt ve bir yardımcıyla duvardan çek.",
+   "Pencereyi aç. Maskeyi, gözlüğü ve eldiveni tak.",
+   "Çamaşır suyu kullanıyorsan 1 ölçü çamaşır suyunu 4 ölçü suyla karıştır.",
+   "Süngeri ıslat, sık ve küflü duvara sür. Küf sökücü kullanıyorsan kısa sık.",
+   "Kutusunda yazan süre kadar bekle, sonra temiz ıslak süngerle sil.",
+   "Dolabın arka tahtasındaki küfü de aynı şekilde sil.",
+   "Duvarın ve dolabın tamamen kurumasını bekle. Bir gün pencereyi açık tut.",
+   "Dolabın arkasına mesafe takozlarını yapıştır ve dolabı duvardan en az 5-10 cm uzakta yerleştir.",
+   "Dolabın içine nem alıcı kutu koy.",
+   "Odayı günde 2-3 kez, 10 dakika karşılıklı pencere açarak havalandır. Çamaşırı bu odada kurutma."
+  ],
+  "ustaya_git": [
+   "Duvar elle dokununca ıslaksa veya su lekesi büyüyorsa (sızıntı olabilir)",
+   "Sıva kabarıyor veya dökülüyorsa",
+   "Küf 1 metrekareden geniş bir alana yayılmışsa",
+   "Evde astım veya solunum sorunu olan biri varsa uzman yardımı al"
+  ],
+  "kontrol": "Duvar ve dolap kuru, küf lekesi yok. Birkaç hafta sonra dolabı çekince küf geri gelmemiş.",
+  "riskli_yonlendirme": null
+ }
+]

@@ -1,0 +1,201 @@
+id,kategori,ad
+MSL001,musluk,Tek kollu lavabo bataryası damlatıyor (kartuş değişimi)
+MSL002,musluk,Eski tip iki kollu musluk damlatıyor (conta/klape değişimi)
+MSL003,musluk,Musluktan zayıf su akıyor (perlatör kireçlenmiş)
+MSL004,musluk,Perlatör kırık veya kayıp; su sıçratıyor
+MSL005,musluk,Musluk kolunun dibinden su sızıyor (gövde o-ring)
+MSL006,musluk,Musluk kolu gevşek ve oynuyor
+MSL007,musluk,Musluk kolu kırıldı (kol değişimi)
+MSL008,musluk,Batarya tezgahta gevşek ve dönüyor (alt somun sıkma)
+MSL009,musluk,Batarya spiral (flex) hortumu sızdırıyor
+MSL010,musluk,Lavabo altı ara musluk sızdırıyor veya dönmüyor
+MSL011,musluk,Eviye bataryasının döner ağzının dibinden sızıntı
+MSL012,musluk,Eviye bataryası komple değişimi (tezgah üstü)
+MSL013,musluk,Lavabo bataryası komple değişimi
+MSL014,musluk,Duvar tipi banyo bataryası eksantrik bağlantısından sızıntı
+MSL015,musluk,Duvar tipi banyo bataryası damlatıyor (kartuş)
+MSL016,musluk,Sıcak ve soğuk su ters bağlanmış (flex hortum yer değişimi)
+MSL017,musluk,Musluktan kesik kesik ve havalı su geliyor
+MSL018,musluk,Balkon veya bahçe musluğu damlatıyor
+MSL019,musluk,Çamaşır makinesi musluğu sızdırıyor
+MSL020,musluk,Musluk ve batarya üzerinde kireç (kireç sökme)
+GDR001,gider,Lavabo gideri yavaş akıyor (saç ve sabun tıkanıklığı)
+GDR002,gider,Lavabo gideri tamamen tıkalı
+GDR003,gider,Lavabo sifonunun altından sızıntı (conta veya somun)
+GDR004,gider,Lavabo sifonu çatlak; sifon değişimi
+GDR005,gider,Lavabo tıpası (pop-up) açılıp kapanmıyor
+GDR006,gider,Eviye gideri tıkalı (yağ ve yemek artığı)
+GDR007,gider,Eviye sifonu sızdırıyor
+GDR008,gider,Eviye süzgecinin kenarından sızıntı
+GDR009,gider,Giderden kötü koku geliyor
+GDR010,gider,Duş teknesi veya küvet gideri yavaş akıyor
+GDR011,gider,Banyo yer süzgeci tıkalı veya kokuyor
+GDR012,gider,Çamaşır makinesi tahliye hortumu bağlantısından sızıntı
+GDR013,gider,Bulaşık makinesi tahliye hortumunun sifon bağlantısından sızıntı
+GDR014,gider,Lavabo taşma deliğinden koku geliyor
+GDR015,gider,Eviye sifonuna bulaşık makinesi girişi ekleme (çift girişli sifon)
+GDR016,gider,Gider süzgeci veya kapağı kayıp ya da kırık
+KLZ001,klozet,Rezervuar sürekli klozete su kaçırıyor (alt conta/klape)
+KLZ002,klozet,Rezervuar taşma borusundan su akıyor (flatör ayarı)
+KLZ003,klozet,Rezervuar hiç dolmuyor (doldurma ventili tıkalı)
+KLZ004,klozet,Rezervuar çok yavaş doluyor
+KLZ005,klozet,Rezervuar basma butonu takılıyor veya geri gelmiyor
+KLZ006,klozet,Rezervuar basma butonu kırık (buton değişimi)
+KLZ007,klozet,Dıştan rezervuar iç takımı komple değişimi
+KLZ008,klozet,Rezervuar ile klozet birleşiminden sızıntı
+KLZ009,klozet,Rezervuar besleme hortumu sızdırıyor
+KLZ010,klozet,Klozet kapağı gevşek ve oynuyor
+KLZ011,klozet,Klozet kapağı değişimi
+KLZ012,klozet,Klozet tıkalı (pompa ile açma)
+KLZ013,klozet,Klozet zemin vidaları gevşek; klozet oynuyor
+KLZ014,klozet,Klozet dibindeki silikon kararmış (yenileme)
+KLZ015,klozet,Taharet musluğu sızdırıyor veya çalışmıyor
+KLZ016,klozet,Taharet borusu kireçlenmiş; az su geliyor
+KLZ017,klozet,Gömme rezervuar kumanda paneli (buton) takılıyor
+KLZ018,klozet,Sifon çekince az su geliyor (rezervuar su seviyesi ayarı)
+DUS001,dus,Duş başlığı kireçlenmiş; az su geliyor
+DUS002,dus,Duş hortumu sızdırıyor (hortum değişimi)
+DUS003,dus,Duş başlığı askı aparatı kırık
+DUS004,dus,El duşu sürgülü barı gevşek
+DUS005,dus,Duş kabini kapı tekerleği (makara) kırık
+DUS006,dus,Duş kabini kapı fitili yıpranmış; dışarı su kaçıyor
+DUS007,dus,Duş kabini menteşesi gevşek
+DUS008,dus,Küvet tıpası veya küvet sifonu çalışmıyor
+DUS009,dus,Duş perdesi çubuğu düşüyor
+DUS010,dus,Küvet veya duş teknesinde çizik ve küçük çatlak
+DUS011,dus,Banyo bataryasının yön değiştiricisi (divertör) takılıyor
+DUS012,dus,Tepe duşu (yağmurlama) kireçlenmiş
+DUS013,dus,Duş kabini cam kapağı kaymış; tam kapanmıyor
+DUS014,dus,Havluluk veya sabunluk düştü (fayansa yeniden montaj)
+TSS001,tesisat,Çamaşır makinesi su giriş hortumu sızdırıyor
+TSS002,tesisat,Bulaşık makinesi su giriş hortumu sızdırıyor
+TSS003,tesisat,Görünür boru rakorunda damlama (rakor sıkma ve teflon)
+TSS004,tesisat,Evin ana su vanasını bulma ve kapatma (acil durum)
+TSS005,tesisat,Tezgah altı su arıtma cihazı filtre değişimi
+TSS006,tesisat,Kış öncesi balkon ve dış musluk donma önlemi
+TSS007,tesisat,Donmuş görünür boruyu güvenle çözme
+TSS008,tesisat,Borulardan tıkırtı ve su darbesi sesi (kelepçe sabitleme)
+TSS009,tesisat,Makine için ara musluğa T bağlantı ekleme
+TSS010,tesisat,Tezgah altında su kaçağının yerini bulma
+SLK001,silikon_fayans,Lavabo ile duvar arası silikon yenileme
+SLK002,silikon_fayans,Küvet kenarı silikon yenileme
+SLK003,silikon_fayans,Duş teknesi kenarı silikon yenileme
+SLK004,silikon_fayans,Mutfak tezgahı ile duvar arası silikon yenileme
+SLK005,silikon_fayans,Silikonda küf ve kararma temizliği
+SLK006,silikon_fayans,Fayans derzi kararmış (derz temizliği)
+SLK007,silikon_fayans,Fayans derzi dökülmüş (derz yenileme)
+SLK008,silikon_fayans,Boşta kalan fayansı yeniden yapıştırma
+SLK009,silikon_fayans,Çatlak tek fayans değişimi
+SLK010,silikon_fayans,Fayansta küçük çentik veya delik kapatma
+SLK011,silikon_fayans,Banyo tavanında ve köşelerde küf
+SLK012,silikon_fayans,Pencere iç kenarı silikon yenileme
+SLK013,silikon_fayans,Laminat tezgahta eviye kenarı şişmesini önleme
+SLK014,silikon_fayans,Ayna gevşemiş; duvara yeniden sabitleme
+ELK001,elektrik,Yanmış ampul değişimi
+ELK002,elektrik,Sarkıt lambanın duyu değişimi
+ELK003,elektrik,Priz ön kapağı kırık veya çatlak
+ELK004,elektrik,Priz gevşek; duvardan dışarı çıkıyor
+ELK005,elektrik,Priz değişimi (aynı tip; mevcut kablolar)
+ELK006,elektrik,Tekli lamba anahtarı değişimi
+ELK007,elektrik,Lamba anahtarının kapağı kırık
+ELK008,elektrik,Tavan lambası veya avize takma (mevcut kablo ucuna)
+ELK009,elektrik,Floresan veya LED armatür değişimi
+ELK010,elektrik,Cihaz kablosundaki fişin değişimi
+ELK011,elektrik,Uzatma kablosu veya grup priz hasarlı
+ELK012,elektrik,Kablosuz kapı zili takma
+ELK013,elektrik,Spot lamba ampulü (GU10) değişimi
+ELK014,elektrik,Duman dedektörü takma ve pil değişimi
+ELK015,elektrik,Açıktaki kabloları yapışkanlı kablo kanalıyla toplama
+ELK016,elektrik,Sigorta attı (sadece şalteri kaldırma ve sebebi bulma)
+KPI001,kapi,Kapı gıcırdıyor (menteşe yağlama)
+KPI002,kapi,Kapı sarkmış; kasaya sürtüyor
+KPI003,kapi,Kapı kolu gevşek veya sarkık
+KPI004,kapi,Kapı kolu değişimi
+KPI005,kapi,Kapı kapanınca dil yerine oturmuyor (karşılık sacı ayarı)
+KPI006,kapi,Kapı dili sıkışıyor
+KPI007,kapi,Oda kapısı gömme kilit değişimi
+KPI008,kapi,Kapı bareli (silindir) değişimi
+KPI009,kapi,Anahtar kilitte zor dönüyor
+KPI010,kapi,Kapı stoperi takma
+KPI011,kapi,Kapı alttan yere veya halıya sürtüyor
+KPI012,kapi,Kapı altından rüzgar giriyor (kapı altı fitili)
+KPI013,kapi,Kapı kasası fitili değişimi
+KPI014,kapi,Kapı hidroliği (kapı yayı) ayarı
+KPI015,kapi,Ahşap kapıda çökme ve delik
+KPI016,kapi,Kapı dürbünü değişimi
+KPI017,kapi,Banyo kapısı WC kilidi değişimi
+KPI018,kapi,Sürgülü kapı raydan çıktı
+PNC001,pencere_perde,PVC pencere zor kapanıyor (kanat ayarı)
+PNC002,pencere_perde,PVC pencere kolu değişimi
+PNC003,pencere_perde,PVC pencere fitili değişimi
+PNC004,pencere_perde,Kapalı pencereden hava geliyor
+PNC005,pencere_perde,Pencere menteşesi gıcırdıyor veya sert
+PNC006,pencere_perde,Sineklik takma
+PNC007,pencere_perde,Sineklik tülü yırtık (tül değişimi)
+PNC008,pencere_perde,Stor perde mekanizması çalışmıyor veya zinciri koptu
+PNC009,pencere_perde,Korniş veya perde rayı düştü
+PNC010,pencere_perde,Perde rayı makarası veya kancası kırık
+PNC011,pencere_perde,Jaluzi veya zebra perde takma
+PNC012,pencere_perde,Manuel panjur kayışı koptu (kayış değişimi)
+PNC013,pencere_perde,Pencere camında buğu ve yoğuşma
+PNC014,pencere_perde,PVC pencerenin su tahliye delikleri tıkalı
+PNC015,pencere_perde,Ahşap pencere kanadı şişmiş ve sıkışıyor
+PNC016,pencere_perde,PVC balkon kapısı alttan sürtüyor veya kapanmıyor
+MOB001,mobilya,Dolap kapağı sarkmış (menteşe ayarı)
+MOB002,mobilya,Dolap menteşesinin vida yuvası boşalmış
+MOB003,mobilya,Dolap menteşesi değişimi
+MOB004,mobilya,Çekmece rayı bozuk; çekmece düşüyor
+MOB005,mobilya,Çekmece ön kapağı gevşek
+MOB006,mobilya,Çekmece tabanı düştü
+MOB007,mobilya,Dolap kulpu gevşek veya değişecek
+MOB008,mobilya,Raf pimi kayıp; raf düşüyor
+MOB009,mobilya,Ahşap sandalye sallanıyor
+MOB010,mobilya,Masa ayağı sallanıyor
+MOB011,mobilya,Mobilya ayağına keçe takma (zemini çizmesin)
+MOB012,mobilya,Mobilya yüzeyinde çizik
+MOB013,mobilya,Ahşap masada beyaz su halkası
+MOB014,mobilya,Koltuk ayağı gevşek veya kırık
+MOB015,mobilya,Gardırop veya kitaplığı duvara sabitleme (devrilme önleme)
+MOB016,mobilya,Karyola veya baza gıcırdıyor
+MOB017,mobilya,Mutfak dolabı baza bandı düştü
+MOB018,mobilya,Mobilya kenar bandı kalktı
+MOB019,mobilya,Ofis sandalyesi tekerleği değişimi
+MOB020,mobilya,Duvara raf takma
+DVR001,duvar,Duvarda küçük çivi veya vida deliği
+DVR002,duvar,Duvarda dübel yuvası büyümüş delik
+DVR003,duvar,Alçıpan duvarda delik (yama)
+DVR004,duvar,Duvarda ince yüzeysel çatlak
+DVR005,duvar,Duvarda boya kabarması ve dökülme
+DVR006,duvar,Duvarda küf lekesi
+DVR007,duvar,Küçük alanda boya rötuşu
+DVR008,duvar,Bir odanın duvarlarını boyama
+DVR009,duvar,Duvara tablo veya ayna asma
+DVR010,duvar,Duvara televizyon askı aparatı takma
+DVR011,duvar,Duvar kağıdının kenarı kalkmış
+DVR012,duvar,Duvarda kalem ve leke izi
+DVR013,duvar,Süpürgelik ile duvar arasında boşluk
+DVR014,duvar,Tavanda kurumuş su lekesini boyama
+ZMN001,zemin,Laminat parke gıcırdıyor
+ZMN002,zemin,Laminat parkede çizik
+ZMN003,zemin,Laminat parke birleşim yeri açıldı
+ZMN004,zemin,Süpürgelik gevşek veya düştü
+ZMN005,zemin,Kapı eşiği (geçiş profili) gevşek veya değişecek
+ZMN006,zemin,Zemin seramiğinde küçük kırık
+ZMN007,zemin,Halı veya kilim kayıyor
+ZMN008,zemin,Su ile şişen tek laminat paneli değiştirme
+BYZ001,beyaz_esya,Çamaşır makinesi suyu boşaltmıyor (pompa filtresi temizliği)
+BYZ002,beyaz_esya,Çamaşır makinesi deterjan çekmecesi küflü
+BYZ003,beyaz_esya,Çamaşır makinesi kapak lastiği küflü ve kokulu
+BYZ004,beyaz_esya,Çamaşır makinesi sıkmada titriyor ve yürüyor
+BYZ005,beyaz_esya,Bulaşık makinesi filtresi temizliği
+BYZ006,beyaz_esya,Bulaşık makinesi pervane delikleri tıkalı
+BYZ007,beyaz_esya,Buzdolabı kapı contası soğuk kaçırıyor
+BYZ008,beyaz_esya,Buzdolabının içinde su birikiyor (tahliye kanalı tıkalı)
+BYZ009,beyaz_esya,Aspiratör yağ filtresi temizliği
+BYZ010,beyaz_esya,Kurutma makinesi tüy filtresi ve su haznesi temizliği
+DGR001,diger,Radyatörün üstü soğuk (radyatör havası alma)
+DGR002,diger,Radyatör vanası veya termostatik başlık sıkışmış
+DGR003,diger,Banyo havalandırma ızgarası tozlu ve çekmiyor
+DGR004,diger,Klima iç ünite filtresi temizliği
+DGR005,diger,Balkon veya teras yer süzgeci tıkalı
+DGR006,diger,Dolap arkasında rutubet ve küf önleme

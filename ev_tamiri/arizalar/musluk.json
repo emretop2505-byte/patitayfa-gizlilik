@@ -1,0 +1,1246 @@
+[
+ {
+  "id": "MSL001",
+  "kategori": "musluk",
+  "ad": "Tek kollu lavabo bataryası damlatıyor (kartuş değişimi)",
+  "foto_ipuclari": [
+   "Tek kollu bataryanın ağzından kapalıyken damla düşüyor",
+   "Ağzın altında veya lavaboda kireç izi ya da damla lekesi var",
+   "Kol sert dönüyor veya tam kapanmıyor"
+  ],
+  "benzer_arizalar": [
+   "MSL005",
+   "MSL015",
+   "MSL003"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya kartuşu (35 mm veya 40 mm)",
+    "miktar": "1 adet",
+    "not": "Eskisini sök, mağazaya götür, aynı çapta ve aynı yükseklikte olanı al",
+    "arama": "batarya kartuşu 35 mm"
+   },
+   {
+    "ad": "Silikon musluk gresi",
+    "miktar": "1 küçük tüp",
+    "not": "Yeni kartuşun contalarına ince sür",
+    "arama": "musluk silikon gresi"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Alyan anahtar seti",
+   "İngiliz anahtarı",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "Suyu kapatmadan kartuş somununu gevşetme.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir.",
+   "Batarya duvarın içindeyse (sadece kol dışarıda) bu rehberi kullanma."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki ara musluğu saat yönünde sonuna kadar çevir. Böylece su kapanır. İki ara musluk varsa ikisini de kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Altına bir kova ve kuru bez koy. Gider deliğini bir bezle tıka, küçük parçalar düşmesin.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Kolun üstündeki ya da önündeki kırmızı-mavi küçük kapağı düz tornavidayla yavaşça kaldır.",
+   "Altındaki vidayı alyan anahtarla saat yönünün tersine çevir (gevşet). Kolu yukarı çekip çıkar.",
+   "Kartuşun üstündeki süs kapağını elinle saat yönünün tersine çevirip çıkar.",
+   "Kartuşu tutan büyük somunu İngiliz anahtarıyla saat yönünün tersine çevirip çıkar.",
+   "Eski kartuşu yukarı çekip çıkar. Altındaki yuvayı bezle temizle.",
+   "Yeni kartuşu, alttaki küçük çıkıntıları yuvadaki deliklere oturacak şekilde yerleştir.",
+   "Somunu önce elle, sonra anahtarla saat yönünde sıkıca ama zorlamadan sık. Kapağı ve kolu geri tak.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Kartuş somunu dönmüyor veya batarya gövdesi de dönmeye başlıyor",
+   "Yeni kartuşla da damlama sürüyor",
+   "Batarya duvarın içinde (ankastre)",
+   "Ara musluk ve ana vana suyu tam kesmiyor"
+  ],
+  "kontrol": "Kol kapalıyken 10 dakika boyunca ağızdan damla düşmüyor, sıcak ve soğuk su doğru tarafta açılıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL002",
+  "kategori": "musluk",
+  "ad": "Eski tip iki kollu musluk damlatıyor (conta/klape değişimi)",
+  "foto_ipuclari": [
+   "İki ayrı açma-kapama kolu (sıcak ve soğuk) olan eski musluk",
+   "Kollar sonuna kadar kapalıyken ağızdan damla düşüyor",
+   "Kolu kapatmak için çok sıkmak gerekiyor"
+  ],
+  "benzer_arizalar": [
+   "MSL018",
+   "MSL005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Musluk klape contası seti",
+    "miktar": "1 paket",
+    "not": "Farklı boyları vardır, eski contayı götür",
+    "arama": "musluk klape contası"
+   },
+   {
+    "ad": "Musluk taç 1/2 (yedek kafa)",
+    "miktar": "1-2 adet",
+    "not": "Conta sorunu çözmezse tacı komple değiştir; eskisini götür",
+    "arama": "musluk taç 1/2"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Yıldız tornavida",
+   "İngiliz anahtarı",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "Suyu kapatmadan tacı sökme, su fışkırır.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki ara musluğu saat yönünde sonuna kadar çevirip kapat. Ara musluk yoksa ana vanayı kapat.",
+   "Musluğun iki kolunu da aç. Kalan su aksın.",
+   "Altına bir kova ve kuru bez koy. Gider deliğini bir bezle tıka, küçük parçalar düşmesin.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Damlatan taraftaki kolun üstündeki küçük kapağı tornavidayla kaldır. Altındaki vidayı saat yönünün tersine çevirip kolu çıkar.",
+   "Gövdeyi çizmemek için bez sar. Tacı İngiliz anahtarıyla saat yönünün tersine çevirip çıkar.",
+   "Tacın en altındaki lastik contayı (klape contası) çıkar. Yerine aynı boyda yenisini tak.",
+   "Conta değişmiyorsa veya taç seramik tipse, yeni taç kullan.",
+   "Tacı önce elle, sonra anahtarla saat yönünde sık. Zorlama.",
+   "Kolu ve vidasını geri tak. Küçük kapağı bastırarak yerine oturt.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Taç dönmüyor veya musluk gövdesi duvarda dönmeye başlıyor",
+   "Musluk duvardan çıkan boruya bağlı ve bağlantıdan su geliyor",
+   "Yeni conta ve taçla da damlama sürüyor"
+  ],
+  "kontrol": "Kollar hafifçe kapatıldığında su tamamen kesiliyor, 10 dakika boyunca damla yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL003",
+  "kategori": "musluk",
+  "ad": "Musluktan zayıf su akıyor (perlatör kireçlenmiş)",
+  "foto_ipuclari": [
+   "Su ağızdan ince, dağınık veya yana doğru akıyor",
+   "Ağzın ucundaki süzgeçte beyaz kireç veya tortu görülüyor",
+   "Sadece bu musluk zayıf, diğerleri normal"
+  ],
+  "benzer_arizalar": [
+   "MSL004",
+   "MSL017",
+   "MSL020"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 su bardağı",
+    "not": "Kireci yumuşatır",
+    "arama": "beyaz sirke"
+   },
+   {
+    "ad": "Perlatör M24",
+    "miktar": "1 adet",
+    "not": "Temizlik yetmezse yenisini al; eskisini götür (erkek dişli M24 veya dişi M22)",
+    "arama": "perlatör M24"
+   }
+  ],
+  "aletler": [
+   "Perlatör anahtarı veya pense",
+   "Yumuşak bez",
+   "Eski diş fırçası",
+   "Küçük kase"
+  ],
+  "uyarilar": [
+   "Penseyi doğrudan kromlu yüzeye değdirme, bez sar.",
+   "Kireç sökücüyü çamaşır suyuyla asla karıştırma."
+  ],
+  "adimlar": [
+   "Musluğu kapat. Gider deliğini bezle tıka, küçük parçalar düşmesin.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Ağzın ucundaki perlatörü elinle saat yönünün tersine çevir (gevşet). Dönmezse bez sarıp pense veya perlatör anahtarıyla çevir.",
+   "İçindeki süzgeç parçalarını ve contayı sırasını bozmadan çıkar.",
+   "Parçaları bir kasede sirkeye yatır. 1 saat bekle.",
+   "Eski diş fırçasıyla delikleri fırçala. Bol suyla durula.",
+   "Perlatör çıkmışken musluğu birkaç saniye aç. Borudaki tortu aksın.",
+   "Parçaları aynı sırayla geri yerleştir. Contayı unutma.",
+   "Perlatörü elle saat yönünde sık. Anahtarı sadece son çeyrek tur için kullan."
+  ],
+  "ustaya_git": [
+   "Perlatör çıkmışken de su zayıf akıyor (sorun bataryada veya boruda)",
+   "Evdeki bütün musluklar zayıf akıyor",
+   "Perlatör ağza kaynamış gibi dönmüyor ve ağız eğiliyor"
+  ],
+  "kontrol": "Su tek ve düzgün bir hüzme hâlinde, eskisinden güçlü akıyor; perlatör kenarından su sızmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL004",
+  "kategori": "musluk",
+  "ad": "Perlatör kırık veya kayıp; su sıçratıyor",
+  "foto_ipuclari": [
+   "Ağzın ucunda süzgeç yok, açık bir delik veya diş görülüyor",
+   "Su lavaboya çarpıp etrafa sıçrıyor",
+   "Perlatör çatlak veya yamuk duruyor"
+  ],
+  "benzer_arizalar": [
+   "MSL003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Perlatör M24 veya M22",
+    "miktar": "1 adet",
+    "not": "Ağzın ucunda dişler dışarıdaysa dişi perlatör (M22), içerideyse erkek perlatör (M24) al; eskisini veya fotoğrafını götür",
+    "arama": "perlatör M24"
+   },
+   {
+    "ad": "Perlatör contası",
+    "miktar": "1 adet",
+    "not": "Genelde yeni perlatörün içinde gelir",
+    "arama": "perlatör contası"
+   }
+  ],
+  "aletler": [
+   "Perlatör anahtarı veya pense",
+   "Yumuşak bez",
+   "Cetvel"
+  ],
+  "uyarilar": [
+   "Kromlu yüzeye bez sarmadan pense değdirme."
+  ],
+  "adimlar": [
+   "Musluğu kapat. Gider deliğini bezle tıka.",
+   "Kırık perlatör varsa elinle saat yönünün tersine çevirip çıkar. Dönmezse bez sarıp penseyle çevir.",
+   "Ağzın ucuna bak: dişler dışarıda mı, içeride mi? Fotoğraf çek.",
+   "Ağzın dış çapını cetvelle ölç.",
+   "Mağazadan aynı tip ve ölçüde perlatör al.",
+   "Dişleri bezle sil, eski conta parçası kaldıysa çıkar.",
+   "Contayı perlatörün içine yerleştir.",
+   "Perlatörü elle saat yönünde sık. Gerekirse anahtarla sadece çeyrek tur daha çevir.",
+   "Musluğu aç ve sıçrama olup olmadığına bak."
+  ],
+  "ustaya_git": [
+   "Ağzın ucundaki dişler ezilmiş, perlatör tutmuyor",
+   "Ağız gövdeden çatlamış"
+  ],
+  "kontrol": "Su sıçratmadan düzgün akıyor, perlatörün kenarından damla gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL005",
+  "kategori": "musluk",
+  "ad": "Musluk kolunun dibinden su sızıyor (gövde o-ring)",
+  "foto_ipuclari": [
+   "Musluk açıkken kolun altından veya süs kapağının kenarından su çıkıyor",
+   "Bataryanın gövdesinde ve tezgahta su birikintisi var",
+   "Ağızdan damlama yok, sızıntı kolun dibinde"
+  ],
+  "benzer_arizalar": [
+   "MSL001",
+   "MSL011",
+   "MSL008"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya kartuş alt contası seti",
+    "miktar": "1 paket",
+    "not": "Kartuşun altındaki küçük contaların aynısı; kartuşu götür",
+    "arama": "kartuş alt contası"
+   },
+   {
+    "ad": "Batarya kartuşu (35 mm veya 40 mm)",
+    "miktar": "1 adet",
+    "not": "Kartuşun gövdesi çatlaksa conta yetmez, kartuşu değiştir",
+    "arama": "batarya kartuşu 35 mm"
+   },
+   {
+    "ad": "Silikon musluk gresi",
+    "miktar": "1 küçük tüp",
+    "not": "Contalara ince sür",
+    "arama": "musluk silikon gresi"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Alyan anahtar seti",
+   "İngiliz anahtarı",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "Suyu kapatmadan kartuş somununu gevşetme.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki ara musluğu saat yönünde sonuna kadar çevir. Böylece su kapanır. İki ara musluk varsa ikisini de kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Altına bir kova ve kuru bez koy. Gider deliğini bir bezle tıka, küçük parçalar düşmesin.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Kolun üstündeki küçük kapağı kaldır. Vidayı alyanla saat yönünün tersine çevirip kolu çıkar.",
+   "Süs kapağını elle, kartuş somununu anahtarla saat yönünün tersine çevirip çıkar.",
+   "Kartuşu yukarı çek. Altındaki contalara ve kartuşun gövdesine bak.",
+   "Contalar ezik veya sertleşmişse yenileriyle değiştir. Gresi ince sür.",
+   "Kartuşun plastik gövdesinde çatlak varsa yeni kartuş kullan.",
+   "Kartuşu çıkıntıları deliklere oturacak şekilde geri koy. Somunu saat yönünde sık, zorlama.",
+   "Süs kapağını ve kolu geri tak.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Somun sıkılıyken bile su gövdenin kendisinden çıkıyor (gövde çatlak)",
+   "Kartuş somunu dönmüyor",
+   "Sızıntı bataryanın altından tezgah içine gidiyor ve dolap tabanı ıslak"
+  ],
+  "kontrol": "Musluk açıkken kolun dibi 10 dakika boyunca kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL006",
+  "kategori": "musluk",
+  "ad": "Musluk kolu gevşek ve oynuyor",
+  "foto_ipuclari": [
+   "Kol elle sallandığında bataryadan ayrı oynuyor",
+   "Kolun üstündeki küçük kapak yerinde değil veya vida görünüyor",
+   "Kol açılıp kapanırken boşta dönüyor gibi"
+  ],
+  "benzer_arizalar": [
+   "MSL007",
+   "MSL008"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya kol vidası",
+    "miktar": "1 adet",
+    "not": "Vida kayıpsa veya yalama olduysa eskisini götür",
+    "arama": "batarya kol vidası"
+   },
+   {
+    "ad": "Batarya kol kapağı (kırmızı-mavi tapa)",
+    "miktar": "1 adet",
+    "not": "Kayıpsa al; kola göre çap değişir",
+    "arama": "batarya tapası"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Alyan anahtar seti",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Kartuş somununu gevşetmeden önce mutlaka suyu kapat.",
+   "Vidayı zorlayarak sıkma, yalama olur."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki ara musluğu saat yönünde sonuna kadar çevir. Böylece su kapanır. İki ara musluk varsa ikisini de kapat.",
+   "Gider deliğini bir bezle tıka, küçük vida düşmesin.",
+   "Kolun üstündeki veya önündeki kırmızı-mavi kapağı düz tornavidayla kaldır.",
+   "Altındaki vidayı alyanla veya tornavidayla saat yönünde çevirip sık.",
+   "Kol hâlâ oynuyorsa vidayı saat yönünün tersine çevirip kolu çıkar.",
+   "Altındaki süs kapağını elle saat yönünde sık.",
+   "Kartuş somunu da oynuyorsa anahtarla saat yönünde hafifçe sık.",
+   "Kolu geri tak, vidasını sık, kapağı yerine bastır.",
+   "Ara musluğu aç. Kolu birkaç kez açıp kapat."
+  ],
+  "ustaya_git": [
+   "Kolun içindeki dişler aşınmış, vida sıkılsa da kol boşta dönüyor (kol veya kartuş değişmeli)",
+   "Kartuşun mili kırık görünüyor"
+  ],
+  "kontrol": "Kol sallanmıyor, açıp kapatırken suyu düzgün açıyor ve kesiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL007",
+  "kategori": "musluk",
+  "ad": "Musluk kolu kırıldı (kol değişimi)",
+  "foto_ipuclari": [
+   "Kol ikiye ayrılmış veya bir parçası kopmuş",
+   "Kartuşun dişli mili açıkta görünüyor",
+   "Kolun içindeki plastik veya metal parça parçalanmış"
+  ],
+  "benzer_arizalar": [
+   "MSL006",
+   "MSL001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya kolu (kartuşa uygun)",
+    "miktar": "1 adet",
+    "not": "Kırık kolu ve kartuş ölçüsünü götür; mil dişi sayısı aynı olmalı",
+    "arama": "batarya kolu"
+   },
+   {
+    "ad": "Batarya kol vidası",
+    "miktar": "1 adet",
+    "not": "Yeni kolla gelmiyorsa al",
+    "arama": "batarya kol vidası"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Alyan anahtar seti",
+   "Pense",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "Kırık parçaların keskin kenarlarına dikkat et, eldiven giy.",
+   "Kartuşu pense ile zorlama, mili kırılabilir."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki ara musluğu saat yönünde sonuna kadar çevir. Böylece su kapanır. İki ara musluk varsa ikisini de kapat.",
+   "Gider deliğini bir bezle tıka.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Kolun kalan parçasındaki kapağı kaldır. Vidayı saat yönünün tersine çevirip çıkar.",
+   "Kırık kolu yukarı çekerek çıkar. Sıkışmışsa bez sarıp hafifçe salla.",
+   "Kartuşun milini ve dişlerini fotoğrafla. Fotoğrafı ve kırık kolu mağazaya götür.",
+   "Yeni kolu milin dişlerine tam oturt.",
+   "Vidayı saat yönünde sık. Kapağı yerine bastır.",
+   "Ara musluğu aç. Kolu sağa, sola, yukarı, aşağı oynatarak dene."
+  ],
+  "ustaya_git": [
+   "Uygun kol bulunamıyor (kartuş veya batarya değişmeli: MSL001, MSL013)",
+   "Kartuşun mili de kırılmış",
+   "Kol kırılınca su kapanmıyor ve ara musluk yok"
+  ],
+  "kontrol": "Yeni kol sallanmıyor; su açılıp tamamen kapanıyor, sıcak-soğuk ayarı çalışıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL008",
+  "kategori": "musluk",
+  "ad": "Batarya tezgahta gevşek ve dönüyor (alt somun sıkma)",
+  "foto_ipuclari": [
+   "Batarya elle itilince tezgah üstünde dönüyor veya yatıyor",
+   "Bataryanın tabanında aralık veya kayık conta görülüyor",
+   "Lavabo altında bataryanın saplaması ve somunu görünüyor"
+  ],
+  "benzer_arizalar": [
+   "MSL006",
+   "MSL009"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Batarya montaj seti (saplama, at, somun)",
+    "miktar": "1 set",
+    "not": "Somun veya at kayıpsa al; eski saplamanın çapını ölç",
+    "arama": "batarya montaj seti"
+   },
+   {
+    "ad": "Batarya taban contası",
+    "miktar": "1 adet",
+    "not": "Eski conta yırtık veya kaymışsa al",
+    "arama": "batarya taban contası"
+   }
+  ],
+  "aletler": [
+   "Lokma veya yıldız anahtar seti (10-13 mm)",
+   "Uzun batarya montaj anahtarı",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Spiral hortumları çekiştirme veya bükme.",
+   "Somunu aşırı sıkma: porselen lavabo çatlayabilir."
+  ],
+  "adimlar": [
+   "Lavabo altındaki dolabı boşalt. El fenerini yak.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Bataryanın altında, hortumların arasındaki uzun vidayı (saplama), at şeklindeki metal parçayı ve somunu bul.",
+   "Bir kişi bataryayı üstten düz ve doğru yönde tutsun.",
+   "Somunu anahtarla saat yönünde çevirerek sık (yukarıdan bakar gibi düşün).",
+   "Somun dönmüyor da saplama dönüyorsa, saplamanın ucundaki tornavida yuvasını tutarak somunu çevir.",
+   "Batarya artık dönmeyene kadar sık, sonra dur.",
+   "Spiral hortumların bükülmediğini ve gerilmediğini kontrol et.",
+   "Musluğu aç ve tabanda su sızıntısı var mı bak."
+  ],
+  "ustaya_git": [
+   "Saplamanın dişleri ezilmiş veya pas yüzünden somun sıkılamıyor",
+   "Lavabo veya tezgah delik çevresinden çatlamış",
+   "Hortumlardan biri sızdırmaya başladı ve ara musluk kapanmıyor"
+  ],
+  "kontrol": "Batarya elle itildiğinde dönmüyor, tabanı tezgaha düz oturuyor, alttan sızıntı yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL009",
+  "kategori": "musluk",
+  "ad": "Batarya spiral (flex) hortumu sızdırıyor",
+  "foto_ipuclari": [
+   "Lavabo altındaki örgülü metal hortumdan veya ucundaki somundan damla geliyor",
+   "Hortumun örgüsünde paslanma, şişme veya kopuk teller var",
+   "Dolap tabanı ıslak veya şişmiş"
+  ],
+  "benzer_arizalar": [
+   "MSL010",
+   "MSL016"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Spiral flex hortum 1/2",
+    "miktar": "1-2 adet",
+    "not": "Uzunluğu ölç (30, 40, 50, 60 cm); batarya ucu ve musluk ucu ölçüsü eskisiyle aynı olmalı",
+    "arama": "spiral flex hortum 1/2"
+   },
+   {
+    "ad": "Flex hortum contası 1/2",
+    "miktar": "2 adet",
+    "not": "Genelde hortumla gelir; sadece conta sorunu varsa yeter",
+    "arama": "flex hortum contası"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Metre",
+   "El feneri",
+   "Kova ve bez"
+  ],
+  "uyarilar": [
+   "Hortumun contalı ucuna teflon bant sarma, conta zaten sızdırmazlık yapar.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir.",
+   "Ara musluğun kendisi sızdırıyorsa ana vanayı kapat (MSL010)."
+  ],
+  "adimlar": [
+   "Sızdıran hortumun bağlı olduğu ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Altına kova ve kuru bez koy.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Hortumun alt somununu İngiliz anahtarıyla saat yönünün tersine çevirip ara musluktan ayır.",
+   "Hortumun üst ucunu bataryanın altından elle saat yönünün tersine çevirip çıkar.",
+   "Eski hortumun boyunu metreyle ölç ve aynı boyda yenisini al.",
+   "Yeni hortumun ince ucunu bataryaya elle saat yönünde sonuna kadar vidala.",
+   "Alt somununu ara musluğa önce elle, sonra anahtarla çeyrek tur sık.",
+   "Hortum gergin veya keskin bükülmüş olmasın.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Bataryanın altındaki dişli yuva bozulmuş, hortum tutmuyor",
+   "Ara musluk veya duvardaki bağlantı da sızdırıyor",
+   "Su duvarın içinden geliyor"
+  ],
+  "kontrol": "Hortumun iki ucu ve örgüsü 10 dakika boyunca kuru kalıyor; dolap tabanında yeni ıslaklık yok.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "MSL010",
+  "kategori": "musluk",
+  "ad": "Lavabo altı ara musluk sızdırıyor veya dönmüyor",
+  "foto_ipuclari": [
+   "Duvardan çıkan küçük vanadan veya kolunun dibinden su sızıyor",
+   "Ara musluğun kolu kireçten donmuş, çevrilemiyor",
+   "Duvarla musluk arasındaki dişli kısımda pas veya ıslaklık var"
+  ],
+  "benzer_arizalar": [
+   "MSL009",
+   "MSL019"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Ara musluk 1/2 x 1/2",
+    "miktar": "1 adet",
+    "not": "Eskisinin giriş ve çıkış ölçüsünü kontrol et (bazıları 1/2 x 3/8)",
+    "arama": "ara musluk 1/2"
+   },
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "Duvara giren dişe sarılır",
+    "arama": "teflon bant"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2",
+    "miktar": "1 adet",
+    "not": "Eski hortum yıpranmışsa bu fırsatta değiştir",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı (2 adet)",
+   "Tel fırça",
+   "Kova ve bez"
+  ],
+  "uyarilar": [
+   "Bu iş için ana vanayı kapatmak şart (ara musluk sökülecek).",
+   "Duvardaki bağlantı dönmeye başlarsa hemen dur: duvar içi boru zarar görebilir.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Evin ana su vanasını kapat (TSS004). Kolunu boruya dik getir veya saat yönünde sonuna kadar çevir.",
+   "Evdeki en alçak musluğu aç ve suyun kesildiğinden emin ol.",
+   "Altına kova ve kuru bez koy.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Spiral hortumun alt somununu saat yönünün tersine çevirip ara musluktan ayır.",
+   "Ara musluğu anahtarla saat yönünün tersine çevirerek duvardan çıkar. Duvardaki parça dönmesin diye gözünü ondan ayırma.",
+   "Duvardaki dişleri tel fırçayla temizle, eski teflonu sök.",
+   "Yeni ara musluğun dişlerine, dişin ucundan bakınca saat yönünde 8-10 tur teflon bant sar.",
+   "Ara musluğu elle saat yönünde vidala, sonra anahtarla çıkışı aşağı bakacak hâle gelene kadar çevir.",
+   "Spiral hortumu bağla, somunu çeyrek tur sık. Ara musluğu kapalı bırak.",
+   "Ana vanayı yavaşça aç. Sonra ara musluğu aç.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Ana vana suyu tam kesmiyor",
+   "Duvardaki bağlantı (nipel) dönüyor, çatlak veya paslı",
+   "Su duvarın veya fayansın arkasından geliyor",
+   "Ara musluk duvardan çıkmıyor"
+  ],
+  "kontrol": "Ara musluk açılıp kapanıyor, kapalıyken hortuma su gitmiyor; duvar dibi ve dişler 10 dakika boyunca kuru.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "MSL011",
+  "kategori": "musluk",
+  "ad": "Eviye bataryasının döner ağzının dibinden sızıntı",
+  "foto_ipuclari": [
+   "Mutfak bataryasının uzun, dönen ağzının gövdeye girdiği yerden su çıkıyor",
+   "Ağız çevrildikçe sızıntı artıyor",
+   "Ağzın dibinde kireç halkası veya ıslaklık var"
+  ],
+  "benzer_arizalar": [
+   "MSL005",
+   "MSL012"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya ağız o-ring seti",
+    "miktar": "1 paket",
+    "not": "Eski o-ringleri götürüp aynı kalınlık ve çapta al",
+    "arama": "batarya o-ring seti"
+   },
+   {
+    "ad": "Silikon musluk gresi",
+    "miktar": "1 küçük tüp",
+    "not": "O-ringlere ince sür, ağız rahat döner",
+    "arama": "musluk silikon gresi"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "İngiliz anahtarı",
+   "Kürdan veya plastik uçlu çubuk",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "O-ring yuvasını metal uçla kazıma, çizik sızıntı yapar.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir."
+  ],
+  "adimlar": [
+   "Eviyenin altındaki iki ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Altına bir kova ve kuru bez koy. Gider deliğini bir bezle tıka, küçük parçalar düşmesin.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Ağzın dibinde küçük bir vida varsa alyanla saat yönünün tersine çevirip gevşet. Halka şeklinde somun varsa bez sarıp anahtarla gevşet.",
+   "Ağzı yukarı çekerek gövdeden çıkar.",
+   "Gövdedeki eski o-ringleri kürdanla yuvalarından çıkar.",
+   "Yuvaları ve gövdeyi bezle temizle, kireci sil.",
+   "Yeni o-ringlere ince gres sür ve yuvalarına yerleştir. Bükülmesinler.",
+   "Ağzı düz bir şekilde aşağı bastırarak tak. Vidayı veya somunu saat yönünde sık.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Ağız gövdeden çıkmıyor",
+   "Gövdede çatlak veya aşınmış oyuk var",
+   "Yeni o-ringlerle de sızıntı sürüyor (batarya değişimi: MSL012)"
+  ],
+  "kontrol": "Ağız sağa sola çevrilirken ve su akarken dibinden damla gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL012",
+  "kategori": "musluk",
+  "ad": "Eviye bataryası komple değişimi (tezgah üstü)",
+  "foto_ipuclari": [
+   "Mutfak tezgahına monteli, eskimiş veya çok yerden sızdıran batarya",
+   "Gövdede kireç, pas veya çatlak görülüyor",
+   "Lavabo altında iki ara musluk ve spiral hortumlar var"
+  ],
+  "benzer_arizalar": [
+   "MSL013",
+   "MSL011"
+  ],
+  "zorluk": 3,
+  "sure_dk": 90,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Tezgah üstü eviye bataryası",
+    "miktar": "1 adet",
+    "not": "Tezgahtaki deliğin çapını ölç; hortumları ve montaj seti içinde gelir",
+    "arama": "eviye bataryası"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2",
+    "miktar": "2 adet",
+    "not": "Bataryayla gelen hortumlar kısa kalırsa uzun olanını al",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Uzun batarya montaj anahtarı",
+   "Lokma veya yıldız anahtar seti",
+   "Kova ve bez"
+  ],
+  "uyarilar": [
+   "Sıcak hortumu sola, soğuk hortumu sağa bağla.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Eviyenin altındaki iki ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Dolabı boşalt, altına kova ve bez koy. Hortumların hangi musluğa bağlı olduğunun fotoğrafını çek.",
+   "Hortumların alt somunlarını saat yönünün tersine çevirip ara musluklardan ayır.",
+   "Bataryanın altındaki montaj somununu saat yönünün tersine çevirip çıkar. Eski bataryayı yukarıdan çek.",
+   "Tezgahtaki deliğin çevresini temizle.",
+   "Yeni bataryanın hortumlarını gövdesine elle sonuna kadar vidala.",
+   "Taban contasını yerleştir, hortumları delikten geçirip bataryayı oturt.",
+   "Alttan atı ve somunu tak. Biri üstten düz tutarken somunu saat yönünde sık.",
+   "Hortumları ara musluklara bağla, somunları çeyrek tur sık. Perlatörü çıkar.",
+   "Ara muslukları açıp suyu 1 dakika akıt, tortu çıksın. Sonra perlatörü tak.",
+   "Suyu kapatıp açarak 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Ara musluklar suyu kesmiyor veya duvardan sızıyor",
+   "Tezgah deliği yeni bataryaya uymuyor (delme veya genişletme gerekiyor)",
+   "Granit veya mermer tezgahta çatlak var"
+  ],
+  "kontrol": "Batarya sallanmıyor, sıcak su solda soğuk su sağda, 10 dakika boyunca hiçbir bağlantı ıslanmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL013",
+  "kategori": "musluk",
+  "ad": "Lavabo bataryası komple değişimi",
+  "foto_ipuclari": [
+   "Banyo lavabosu üstünde eski, kireçli veya çatlak batarya",
+   "Birden çok yerden sızıntı veya kartuşu bulunamayan model",
+   "Lavabo altında iki ara musluk ve spiral hortumlar görülüyor"
+  ],
+  "benzer_arizalar": [
+   "MSL012",
+   "MSL001"
+  ],
+  "zorluk": 3,
+  "sure_dk": 90,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Lavabo bataryası",
+    "miktar": "1 adet",
+    "not": "Lavabodaki delik çapını ve tıpa (pop-up) çubuğu olup olmadığını kontrol et",
+    "arama": "lavabo bataryası"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2",
+    "miktar": "2 adet",
+    "not": "Bataryayla gelen hortumlar kısa kalırsa al",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Uzun batarya montaj anahtarı",
+   "Lokma veya yıldız anahtar seti",
+   "Kova ve bez"
+  ],
+  "uyarilar": [
+   "Sıcak hortumu sola, soğuk hortumu sağa bağla.",
+   "Porselen lavaboda somunu aşırı sıkma, çatlar.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki iki ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Altına kova ve bez koy.",
+   "Sökmeden önce hortumların ve tıpa çubuğunun fotoğrafını çek.",
+   "Tıpa çubuğu varsa, alttaki bağlantı vidasını gevşetip çubuğu ayır.",
+   "Hortumların alt somunlarını saat yönünün tersine çevirip ara musluklardan ayır.",
+   "Montaj somununu saat yönünün tersine çevirip çıkar. Eski bataryayı yukarı çek.",
+   "Yeni bataryanın hortumlarını gövdesine elle sonuna kadar vidala. Taban contasını yerleştir.",
+   "Bataryayı delikten geçir. Alttan atı ve somunu tak, biri üstten düz tutarken saat yönünde sık.",
+   "Hortumları ara musluklara bağla, somunları çeyrek tur sık. Tıpa çubuğunu bağla.",
+   "Perlatörü çıkarıp suyu 1 dakika akıt, sonra perlatörü tak.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Ara musluklar suyu kesmiyor",
+   "Lavabo veya tezgah çatlak",
+   "Batarya duvardan çıkan tipte veya duvar içinde (MSL014, ankastre ise usta)"
+  ],
+  "kontrol": "Batarya dönmüyor, sıcak-soğuk doğru tarafta, tıpa çalışıyor ve 10 dakika boyunca bağlantılar kuru.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL014",
+  "kategori": "musluk",
+  "ad": "Duvar tipi banyo bataryası eksantrik bağlantısından sızıntı",
+  "foto_ipuclari": [
+   "Duvardan çıkan iki S şeklindeki bağlantı ile batarya arasındaki somundan su damlıyor",
+   "Eksantriklerin duvara girdiği yerdeki süs kapağının altında ıslaklık var",
+   "Fayans üzerinde su izi veya kireç çizgisi"
+  ],
+  "benzer_arizalar": [
+   "MSL015"
+  ],
+  "zorluk": 3,
+  "sure_dk": 60,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya rakor contası 3/4",
+    "miktar": "2 adet",
+    "not": "Fiber veya lastik; eskisini götür",
+    "arama": "batarya rakor contası"
+   },
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "Eksantriğin duvara giren dişine sarılır",
+    "arama": "teflon bant"
+   },
+   {
+    "ad": "Batarya eksantriği 1/2 x 3/4",
+    "miktar": "2 adet",
+    "not": "Eski eksantrik paslı veya dişi bozuksa al",
+    "arama": "batarya eksantrik"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Bez",
+   "Tel fırça",
+   "Kova"
+  ],
+  "uyarilar": [
+   "Bu iş için ana vanayı kapatmak şart.",
+   "Eksantrik çıkarken duvardaki bağlantı dönüyorsa veya ufalanıyorsa dur.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir.",
+   "Su fayansın arkasından geliyorsa bu rehberi bırak, ustaya git."
+  ],
+  "adimlar": [
+   "Evin ana su vanasını kapat (TSS004).",
+   "Bataryayı aç, kalan suyu boşalt.",
+   "Altına kova ve bez koy.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Sızıntının nereden geldiğine bak: batarya somunundan mı, duvarın dibinden mi?",
+   "Bataryanın iki somununu bez sarıp anahtarla saat yönünün tersine çevir. Bataryayı çıkar.",
+   "Somunların içindeki eski contaları çıkar, yenilerini yerleştir.",
+   "Sızıntı duvarın dibindeyse süs kapağını geri kaydır. Eksantriği saat yönünün tersine çevirip duvardan çıkar.",
+   "Dişleri temizle. Eksantriğin dişine, uçtan bakınca saat yönünde 10-12 tur teflon sar.",
+   "Eksantriği saat yönünde vidala. İki eksantriğin ağzını aynı yükseklikte ve 15 cm arayla ayarla.",
+   "Bataryayı tak. Somunları önce elle, sonra anahtarla çeyrek tur sık.",
+   "Ana vanayı yavaşça aç. Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Duvardaki bağlantı dönüyor, çatlak veya içeri kaçmış",
+   "Su fayansın arkasından, derzlerden veya alt kattan geliyor",
+   "Ana vana suyu tam kesmiyor",
+   "Batarya duvarın içinde (sadece kol dışarıda)"
+  ],
+  "kontrol": "Batarya somunları ve eksantrik dipleri 10 dakika boyunca kuru, fayansta yeni ıslaklık yok.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "MSL015",
+  "kategori": "musluk",
+  "ad": "Duvar tipi banyo bataryası damlatıyor (kartuş)",
+  "foto_ipuclari": [
+   "Duvara monteli tek kollu banyo bataryasının ağzından veya duş başlığından damla geliyor",
+   "Kol tam kapalıyken de damlama sürüyor",
+   "Bataryanın iki yanında S şeklinde eksantrikler görünüyor"
+  ],
+  "benzer_arizalar": [
+   "MSL001",
+   "MSL014"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya kartuşu (35 mm veya 40 mm)",
+    "miktar": "1 adet",
+    "not": "Eskisini sök, mağazaya götür, aynısını al",
+    "arama": "batarya kartuşu 40 mm"
+   },
+   {
+    "ad": "Silikon musluk gresi",
+    "miktar": "1 küçük tüp",
+    "not": "Yeni kartuşun contalarına ince sür",
+    "arama": "musluk silikon gresi"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Alyan anahtar seti",
+   "İngiliz anahtarı",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "Bu bataryada genelde ara musluk yok, ana vanayı kapat.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir.",
+   "Batarya duvarın içindeyse (sadece kol ve kapak dışarıda) bu rehberi kullanma."
+  ],
+  "adimlar": [
+   "Evin ana su vanasını kapat (TSS004).",
+   "Bataryayı aç, kalan suyu boşalt.",
+   "Küvete veya duş teknesine bez ser, küçük parça kaybolmasın. Gideri tıka.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Kolun kapağını düz tornavidayla kaldır. Vidayı saat yönünün tersine çevirip kolu çıkar.",
+   "Süs kapağını elle saat yönünün tersine çevirip çıkar.",
+   "Kartuş somununu anahtarla saat yönünün tersine çevirip çıkar.",
+   "Eski kartuşu çek. Yuvayı bezle temizle.",
+   "Yeni kartuşu çıkıntıları deliklere oturacak şekilde koy.",
+   "Somunu saat yönünde sık, zorlama. Süs kapağını ve kolu tak.",
+   "Ana vanayı yavaşça aç. Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Batarya duvarın içinde (ankastre)",
+   "Kartuş somunu dönmüyor veya gövde dönüyor",
+   "Duş ile ağız arasındaki yönlendirici bozuk ve yedeği bulunmuyor"
+  ],
+  "kontrol": "Kol kapalıyken ağızdan ve duştan 10 dakika boyunca damla gelmiyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "MSL016",
+  "kategori": "musluk",
+  "ad": "Sıcak ve soğuk su ters bağlanmış (flex hortum yer değişimi)",
+  "foto_ipuclari": [
+   "Kol kırmızı (sol) tarafa çevrilince soğuk, mavi (sağ) tarafa çevrilince sıcak su geliyor",
+   "Lavabo altında spiral hortumlar çapraz değil düz iniyor veya karışık",
+   "Yeni takılmış bir batarya"
+  ],
+  "benzer_arizalar": [
+   "MSL009",
+   "MSL013"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Spiral flex hortum 1/2",
+    "miktar": "1-2 adet",
+    "not": "Hortumlar kısa kalıp gerilirse daha uzun al",
+    "arama": "spiral flex hortum 1/2"
+   },
+   {
+    "ad": "Flex hortum contası 1/2",
+    "miktar": "2 adet",
+    "not": "Eski contalar ezikse değiştir",
+    "arama": "flex hortum contası"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Kova ve bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Sıcak su ara musluğunu kapatmadan hortumu sökme, yanabilirsin.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir."
+  ],
+  "adimlar": [
+   "Lavabonun altındaki iki ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Musluğu aç. Kalan su aksın ve basınç bitsin.",
+   "Altına kova ve bez koy.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Hangi ara musluğun sıcak su olduğunu bul: kısa bir süre açınca borusu ısınan sıcaktır. Sonra yine kapat.",
+   "İki hortumun alt somununu saat yönünün tersine çevirip ara musluklardan ayır.",
+   "Bataryanın sol hortumunu sıcak su musluğuna, sağ hortumunu soğuk su musluğuna götür.",
+   "Hortumlar gerilmeden yetişmiyorsa daha uzun hortum tak.",
+   "Somunları elle, sonra anahtarla çeyrek tur sık.",
+   "Ara muslukları aç. Kolu sola ve sağa çevirerek sıcaklığı dene.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Ters bağlantı duvarın içinde (ara musluklar yer değiştirmiş, boru değişimi gerekiyor)",
+   "Duvar tipi bataryada ters (eksantriklerin içindeki boru tesisatı ters)"
+  ],
+  "kontrol": "Kol sola çevrilince sıcak, sağa çevrilince soğuk su geliyor; bağlantılar 10 dakika kuru.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL017",
+  "kategori": "musluk",
+  "ad": "Musluktan kesik kesik ve havalı su geliyor",
+  "foto_ipuclari": [
+   "Su musluktan fışkırarak, öksürür gibi kesik kesik geliyor",
+   "Akan suda hava kabarcıkları veya beyaz bulanıklık var",
+   "Su kesintisinden sonra başlamış"
+  ],
+  "benzer_arizalar": [
+   "MSL003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Perlatör M24",
+    "miktar": "1 adet",
+    "not": "Temizlemek yetmezse yenisini al; eskisini götür",
+    "arama": "perlatör M24"
+   },
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 su bardağı",
+    "not": "Perlatördeki kireci yumuşatır",
+    "arama": "beyaz sirke"
+   }
+  ],
+  "aletler": [
+   "Perlatör anahtarı veya pense",
+   "Yumuşak bez",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Musluğu açarken yüzünü ağza yaklaştırma, su sıçrayabilir.",
+   "Kombiyle ilgili ayara dokunma."
+  ],
+  "adimlar": [
+   "Evdeki diğer musluklarda da aynı durum var mı, bak.",
+   "Lavabonun altındaki ara muslukların sonuna kadar açık olduğunu kontrol et. Saat yönünün tersine çevirerek tam aç.",
+   "Evin bütün musluklarını önce soğuk, sonra sıcak tarafta açık bırak.",
+   "Su düzgün akana kadar 2-3 dakika bekle. Borulardaki hava çıkar.",
+   "Muslukları kapat.",
+   "Sorun tek bir muslukta sürüyorsa, perlatörü saat yönünün tersine çevirip çıkar.",
+   "Perlatörü sirkede 1 saat beklet, diş fırçasıyla temizle ve durula.",
+   "Perlatörü elle saat yönünde sıkarak geri tak."
+  ],
+  "ustaya_git": [
+   "Bütün binada uzun süredir kesik kesik su geliyor (bina yönetimi veya su idaresi)",
+   "Sadece sıcak su kesik geliyor ve kombi veya şofben kullanılıyor (yetkili servis)",
+   "Borularda vurma sesi veya titreme var"
+  ],
+  "kontrol": "Su birkaç saniye içinde düzgün ve kabarcıksız akıyor, kesilme olmuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MSL018",
+  "kategori": "musluk",
+  "ad": "Balkon veya bahçe musluğu damlatıyor",
+  "foto_ipuclari": [
+   "Balkon veya bahçe duvarından çıkan, hortum bağlanan tek musluk",
+   "Musluk kapalıyken ağzından damla geliyor",
+   "Gövdede pas, kireç veya kolu zor dönüyor"
+  ],
+  "benzer_arizalar": [
+   "MSL002",
+   "MSL019"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Bahçe musluğu 1/2",
+    "miktar": "1 adet",
+    "not": "Küresel tip uzun ömürlüdür; duvardaki dişin ölçüsünü kontrol et",
+    "arama": "bahçe musluğu 1/2"
+   },
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "Duvara giren dişe sarılır",
+    "arama": "teflon bant"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Tel fırça",
+   "Kova ve bez"
+  ],
+  "uyarilar": [
+   "Ana vanayı kapatmadan musluğu sökme.",
+   "Duvardaki bağlantı dönmeye başlarsa hemen dur.",
+   "Balkon korkuluğuna çıkma veya dışarı sarkma.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Balkon musluğunun içeride ayrı vanası varsa onu kapat. Yoksa evin ana vanasını kapat (TSS004).",
+   "Musluğu aç, kalan su aksın.",
+   "Altına kova koy.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Musluğu anahtarla saat yönünün tersine çevirerek duvardan çıkar. Duvardaki parçaya bak, dönmesin.",
+   "Duvardaki dişleri tel fırçayla temizle.",
+   "Yeni musluğun dişine, uçtan bakınca saat yönünde 8-10 tur teflon sar.",
+   "Musluğu elle saat yönünde vidala, sonra anahtarla ağzı aşağı bakana kadar çevir.",
+   "Musluğu kapat. Vanayı yavaşça aç.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam.",
+   "Kış geliyorsa balkon musluğunun içerideki vanasını kapat ve musluğu açık bırak, donmasın."
+  ],
+  "ustaya_git": [
+   "Duvardaki bağlantı dönüyor, çatlak veya paslı",
+   "Su duvarın içinden veya musluğun arkasından geliyor (don çatlağı olabilir)",
+   "Musluğa ulaşmak için dışarı sarkmak veya merdiven gerekiyor"
+  ],
+  "kontrol": "Musluk kapalıyken 10 dakika boyunca damla yok, duvar dibi kuru.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "MSL019",
+  "kategori": "musluk",
+  "ad": "Çamaşır makinesi musluğu sızdırıyor",
+  "foto_ipuclari": [
+   "Duvardan çıkan, makine hortumu takılı küçük musluktan su damlıyor",
+   "Hortum somununun etrafında ıslaklık veya kireç var",
+   "Makinenin arkasında yerde su birikintisi"
+  ],
+  "benzer_arizalar": [
+   "MSL010",
+   "GDR012"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Makine hortum contası 3/4",
+    "miktar": "2 adet",
+    "not": "Sızıntı hortum somunundaysa sadece conta yeter",
+    "arama": "makine hortum contası"
+   },
+   {
+    "ad": "Çamaşır makinesi musluğu 1/2 x 3/4",
+    "miktar": "1 adet",
+    "not": "Musluğun kendisi sızdırıyorsa al",
+    "arama": "çamaşır makinesi musluğu"
+   },
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "Duvara giren dişe sarılır",
+    "arama": "teflon bant"
+   }
+  ],
+  "aletler": [
+   "İngiliz anahtarı",
+   "Kova ve bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Önce makinenin fişini çek. Islak elle prize dokunma.",
+   "Su prize ulaştıysa dokunma, sigortayı kapat ve elektrikçi çağır.",
+   "Aşırı sıkma: plastik ve pirinç parçalar çatlayabilir."
+  ],
+  "adimlar": [
+   "Makinenin fişini prizden çek. Elin kuru olsun.",
+   "Makine musluğunu saat yönünde çevirip kapat. Altına kova ve bez koy.",
+   "Sökmeye başlamadan önce fotoğraf çek.",
+   "Hortumun musluğa bağlı somununu elle saat yönünün tersine çevirip çıkar.",
+   "Somunun içindeki eski contayı çıkar, yenisini düz şekilde yerleştir.",
+   "Hortumu elle saat yönünde sık. Anahtar kullanma. Musluğu açıp kontrol et.",
+   "Sızıntı musluğun gövdesinden veya duvar dibinden geliyorsa evin ana vanasını kapat (TSS004).",
+   "Musluğu anahtarla saat yönünün tersine çevirip duvardan çıkar. Duvardaki parça dönmesin.",
+   "Yeni musluğun dişine saat yönünde 8-10 tur teflon sar. Elle vidala, anahtarla ağzı aşağı gelene kadar çevir.",
+   "Hortumu tak. Ana vanayı ve musluğu yavaşça aç.",
+   "Suyu yavaşça aç. 10 dakika boyunca bağlantılara kuru peçete değdir. Peçete ıslanmıyorsa iş tamam."
+  ],
+  "ustaya_git": [
+   "Duvardaki bağlantı dönüyor veya su duvarın içinden geliyor",
+   "Su priz veya uzatma kablosuna ulaşmış",
+   "Sızıntı makinenin kendi içinden geliyor (yetkili servis)"
+  ],
+  "kontrol": "Musluk ve hortum somunu 10 dakika boyunca kuru, makine çalışırken de sızıntı yok.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "MSL020",
+  "kategori": "musluk",
+  "ad": "Musluk ve batarya üzerinde kireç (kireç sökme)",
+  "foto_ipuclari": [
+   "Batarya ve ağız çevresinde beyaz, sert lekeler ve tabaka",
+   "Perlatör ve kolun dibinde kireç birikintisi",
+   "Kromlu yüzey mat ve lekeli görünüyor"
+  ],
+  "benzer_arizalar": [
+   "MSL003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 şişe",
+    "not": "Doğal kireç çözücü",
+    "arama": "beyaz sirke"
+   },
+   {
+    "ad": "Limon tuzu",
+    "miktar": "1 paket",
+    "not": "1 yemek kaşığını 1 bardak ılık suda erit, sirke yerine kullanabilirsin",
+    "arama": "limon tuzu"
+   },
+   {
+    "ad": "Mikrofiber bez",
+    "miktar": "2 adet",
+    "not": "Çizmeden siler",
+    "arama": "mikrofiber bez"
+   }
+  ],
+  "aletler": [
+   "Eski diş fırçası",
+   "Küçük naylon poşet",
+   "Lastik bant",
+   "Lastik eldiven"
+  ],
+  "uyarilar": [
+   "Kireç sökücüyü çamaşır suyu veya başka temizlikle asla karıştırma, zehirli gaz çıkabilir.",
+   "Tel bulaşık teli kullanma, kromu çizer.",
+   "Altın, siyah veya mat bataryada önce görünmeyen küçük bir yerde dene.",
+   "Eldiven giy, odayı havalandır."
+  ],
+  "adimlar": [
+   "Eldiven giy ve pencereyi aç.",
+   "Bir bezi sirkeyle ıslat ve kireçli yerlere sar.",
+   "Ağzın ucu için poşete biraz sirke koy. Poşeti ağza geçirip lastik bantla bağla.",
+   "1 saat bekle. Siyah veya altın renkli bataryada 15 dakikadan fazla bekletme.",
+   "Bezi ve poşeti çıkar.",
+   "Yumuşamış kireci eski diş fırçasıyla nazikçe fırçala.",
+   "Bataryayı bol suyla durula.",
+   "Kuru mikrofiber bezle sil. Su lekesi kalmasın.",
+   "Kireç birikmesin diye her kullanımdan sonra bataryayı kuru bezle silmeyi alışkanlık edin."
+  ],
+  "ustaya_git": [
+   "Kireç temizlenince altında pas veya kaplama kalkması görülüyor ve sızıntı başladı",
+   "Kireç kolu veya ağzı tamamen kilitlemiş, zorlayınca kırılacak gibi"
+  ],
+  "kontrol": "Yüzey parlak, beyaz lekeler gitmiş; ağızdan su düzgün akıyor.",
+  "riskli_yonlendirme": null
+ }
+]

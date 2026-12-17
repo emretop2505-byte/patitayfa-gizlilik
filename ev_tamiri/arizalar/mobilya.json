@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "MOB001",
+  "kategori": "mobilya",
+  "ad": "Dolap kapağı sarkmış (menteşe ayarı)",
+  "foto_ipuclari": [
+   "Kapak yamuk duruyor, iki kapak arasındaki aralık bir yerde geniş bir yerde dar",
+   "Kapak tam kapanmıyor veya yandaki kapağa, dolabın kenarına sürtüyor",
+   "Kapağın içinde yuvarlak çanaklı gömme menteşe ve üzerinde ayar vidaları görünüyor"
+  ],
+  "benzer_arizalar": [
+   "MOB002",
+   "MOB003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Frenli dolap menteşesi 35 mm",
+    "miktar": "1 adet",
+    "not": "Sadece menteşe kırıksa veya ayar vidası dönmüyorsa gerekir. Eskisini mağazaya götür",
+    "arama": "frenli dolap menteşesi"
+   },
+   {
+    "ad": "Ahşap tutkalı",
+    "miktar": "1 küçük şişe",
+    "not": "Vida dönüyor ama sıkmıyorsa gerekir (MOB002)",
+    "arama": "ahşap tutkalı"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Vidaları sonuna kadar çıkarma, kapak düşebilir.",
+   "Akülü tornavida kullanma, vida yuvasını bozar. Elle çevir."
+  ],
+  "adimlar": [
+   "Kapağı aç ve menteşeye bak. Her menteşede birkaç vida göreceksin.",
+   "Önce bütün vidaları elle hafifçe sık. Gevşek vida kapağı sarkıtır.",
+   "Kapağı kapat ve nereye kaydığına bak: yana mı, aşağı mı, öne mi?",
+   "Kapak yana kaymışsa kapağa en yakın vidayı çevir. Bu vida kapağı sağa sola götürür.",
+   "Vidayı her seferinde çeyrek tur çevir, sonra kapağı kapatıp bak.",
+   "Kapak aşağı sarkmışsa dolaba vidalı plakanın iki vidasını biraz gevşet. Kapağı yukarı it ve vidaları tekrar sık.",
+   "Kapak tam kapanmıyor ve dışarı taşıyorsa en arkadaki vidayı çevir. Bu vida kapağı öne arkaya götürür.",
+   "Üst ve alt menteşedeki aynı vidayı aynı yöne, aynı miktar çevir.",
+   "Kapaklar arasında her yerde aynı ince aralık kalana kadar küçük ayarlarla devam et."
+  ],
+  "ustaya_git": [
+   "Menteşe kırık, çatlak veya ayar vidası hiç dönmüyorsa menteşeyi değiştir (MOB003).",
+   "Dolabın yan tahtası ıslanıp şişmiş veya ufalanıyorsa.",
+   "Kapağın menteşe çanağının oturduğu yuva kırılmışsa."
+  ],
+  "kontrol": "Kapak hiçbir yere sürtmeden kendi kendine kapanıyor ve kapaklar arasındaki aralık her yerde eşit.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB002",
+  "kategori": "mobilya",
+  "ad": "Dolap menteşesinin vida yuvası boşalmış",
+  "foto_ipuclari": [
+   "Menteşe vidası boşta dönüyor, sıkılmıyor",
+   "Vida deliğinin çevresi ufalanmış, sunta tozu dökülmüş",
+   "Kapak bir köşeden sarkıyor, menteşe plakası tahtadan ayrılmış"
+  ],
+  "benzer_arizalar": [
+   "MOB001",
+   "MOB003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ahşap tutkalı",
+    "miktar": "1 küçük şişe",
+    "not": "Beyaz, suyla temizlenen tutkal",
+    "arama": "ahşap tutkalı"
+   },
+   {
+    "ad": "Ahşap kürdan",
+    "miktar": "1 paket",
+    "not": "Delik büyükse ahşap kavela 6 mm kullan",
+    "arama": "ahşap kürdan"
+   },
+   {
+    "ad": "Ahşap kavela 6 mm",
+    "miktar": "2-4 adet",
+    "not": "Sadece delik kürdanla dolmayacak kadar büyükse",
+    "arama": "ahşap kavela 6 mm"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Maket bıçağı",
+   "Nemli bez"
+  ],
+  "uyarilar": [
+   "Büyük kapağı tek başına tutma, biri yardım etsin.",
+   "Maket bıçağını kendinden uzağa doğru kullan."
+  ],
+  "adimlar": [
+   "Biri kapağı tutsun ya da menteşedeki klipse basıp kapağı çıkar.",
+   "Gevşek menteşenin vidalarını sök ve bir kaba koy.",
+   "Boşalan deliğin içindeki tozu ve kırıntıyı bir kürdanla temizle.",
+   "Kürdanın ucunu ahşap tutkalına batır.",
+   "Kürdanları deliğe sıkıca dolana kadar it. Genelde 2 veya 3 kürdan yeter.",
+   "Dışarı taşan kürdanları maket bıçağıyla yüzeyle aynı hizada kes.",
+   "Taşan tutkalı nemli bezle hemen sil.",
+   "Tutkalın en az 1 saat kurumasını bekle. Bir gece beklemek en iyisi.",
+   "Vidayı aynı deliğe elle, yavaşça tak. Sık ama zorlama.",
+   "Kapağı tak ve gerekirse MOB001'deki gibi ayarla."
+  ],
+  "ustaya_git": [
+   "Delik çok büyüdü ve çevresindeki sunta parça parça kopuyor.",
+   "Dolap ıslanıp şişmiş, tahta yumuşamış.",
+   "Dolabın yan tahtası yarılmış veya kenarı kırılmış."
+  ],
+  "kontrol": "Vida sonuna kadar sıkılıyor, menteşe oynamıyor ve kapak sarkmadan açılıp kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB003",
+  "kategori": "mobilya",
+  "ad": "Dolap menteşesi değişimi",
+  "foto_ipuclari": [
+   "Menteşenin kolu kırık, çatlak veya yay kısmı kopmuş",
+   "Kapak bir menteşeden tamamen ayrılmış, menteşe yamulmuş",
+   "Frenli menteşe artık kapağı yavaşlatmıyor, kapak çarpıyor"
+  ],
+  "benzer_arizalar": [
+   "MOB001",
+   "MOB002"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Frenli dolap menteşesi 35 mm",
+    "miktar": "Kırık menteşe sayısı kadar",
+    "not": "Eskisini mağazaya götür. Tam bindirme, yarım bindirme veya içten tip olmasına dikkat et",
+    "arama": "frenli dolap menteşesi"
+   },
+   {
+    "ad": "Sunta vidası 3,5x16 mm",
+    "miktar": "1 paket",
+    "not": "Eski vidalar bozuksa",
+    "arama": "sunta vidası 16 mm"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Şerit metre"
+  ],
+  "uyarilar": [
+   "Büyük veya ağır kapağı tek başına sökme, biri tutsun.",
+   "Eski vida delikleri boşsa önce MOB002'deki gibi doldur."
+  ],
+  "adimlar": [
+   "Kapağın dolabın kenarını ne kadar örttüğüne bak. Yeni menteşe aynı tipte olmalı.",
+   "Biri kapağı tutsun. Menteşenin dolaba bağlı plakasının vidalarını sök ya da klipse basıp ayır.",
+   "Kapaktaki yuvarlak çanağın vidalarını sök ve eski menteşeyi çıkar.",
+   "Eski menteşeyi mağazaya götürüp aynısını al.",
+   "Yeni menteşenin çanağını kapaktaki 35 mm yuvaya oturt. Düz durmalı.",
+   "Çanağın vidalarını eski deliklere tak ve elle sık.",
+   "Yeni plakayı dolaba, eski deliklere vidala.",
+   "Kapağı plakaya tak. Klipsliyse çıt sesi gelene kadar bastır.",
+   "Kapağı MOB001'deki gibi ayar vidalarıyla düzelt."
+  ],
+  "ustaya_git": [
+   "Kapakta 35 mm yuva yok ya da yuva kırık (yeni yuva açmak özel uç ister).",
+   "Kapak cam ise.",
+   "Uygun tip menteşeyi bulamıyorsan."
+  ],
+  "kontrol": "Kapak frenli şekilde yavaşça ve sürtmeden kapanıyor, menteşe oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB004",
+  "kategori": "mobilya",
+  "ad": "Çekmece rayı bozuk; çekmece düşüyor",
+  "foto_ipuclari": [
+   "Çekmece eğik duruyor, bir tarafı aşağı düşmüş",
+   "Ray yamulmuş, vidası çıkmış veya bilyeleri dökülmüş",
+   "Çekmece sonuna kadar çekilince raydan çıkıp düşüyor"
+  ],
+  "benzer_arizalar": [
+   "MOB005",
+   "MOB006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Teleskopik çekmece rayı",
+    "miktar": "1 takım (sağ ve sol)",
+    "not": "Eski rayın boyunu ölç, aynı boyda al",
+    "arama": "teleskopik çekmece rayı"
+   },
+   {
+    "ad": "Sunta vidası 3,5x16 mm",
+    "miktar": "1 paket",
+    "not": "Vidalar raylarla gelmiyorsa",
+    "arama": "sunta vidası 16 mm"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Şerit metre",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Çekmeceyi boşaltmadan çıkarma, ağırdır, ayağına düşebilir.",
+   "Bilyeler dökülürse kaybolmasın diye altına bez ser."
+  ],
+  "adimlar": [
+   "Çekmeceyi boşalt.",
+   "Çekmeceyi sonuna kadar çek. İki yandaki küçük plastik tırnaklardan birini aşağı, diğerini yukarı bastır ve çekmeceyi çıkar.",
+   "Makaralı rayda tırnak yoktur. Çekmeceyi biraz kaldırıp kendine çek.",
+   "Rayları incele: vida mı gevşek, ray mı eğik, bilye mi dökülmüş?",
+   "Sadece vida gevşekse sık. Vida boşta dönüyorsa MOB002'deki gibi deliği doldur.",
+   "Ray bozuksa boyunu ölç ve eskisini mağazaya götür.",
+   "Eski rayları hem çekmeceden hem dolaptan sök.",
+   "Yeni rayları aynı deliklere vidala. Sağ ve sol ray aynı hizada olmalı.",
+   "Çekmeceyi raylara oturt ve çıt sesi gelene kadar içeri it.",
+   "Çekmeceyi birkaç kez açıp kapat."
+  ],
+  "ustaya_git": [
+   "Çekmecenin yan tahtası yarılmış veya köşeleri ayrılmış.",
+   "Dolabın yan tahtası şişmiş, vida tutmuyor.",
+   "Ray çekmecenin altında gizli ve frenli özel tipse, uygun parçayı bulamıyorsan."
+  ],
+  "kontrol": "Çekmece dolu hâlde düz kayıyor, sonuna kadar çekince düşmüyor ve tam kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB005",
+  "kategori": "mobilya",
+  "ad": "Çekmece ön kapağı gevşek",
+  "foto_ipuclari": [
+   "Çekmecenin ön kapağı kasadan ayrılmış, arada aralık var",
+   "Ön kapak sallanıyor veya yan çekmecelerle aynı hizada değil",
+   "Kulpla çekince ön kapak oynuyor"
+  ],
+  "benzer_arizalar": [
+   "MOB004",
+   "MOB007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ahşap tutkalı",
+    "miktar": "1 küçük şişe",
+    "not": "Vida boşta dönüyorsa",
+    "arama": "ahşap tutkalı"
+   },
+   {
+    "ad": "Ahşap kürdan",
+    "miktar": "1 paket",
+    "not": "Boşalan vida deliğini doldurmak için",
+    "arama": "ahşap kürdan"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Maket bıçağı"
+  ],
+  "uyarilar": [
+   "Vidayı zorlayarak sıkma, ön kapağı delip dışarı çıkabilir."
+  ],
+  "adimlar": [
+   "Çekmeceyi aç ve boşalt.",
+   "Çekmecenin içinde, ön tarafa bak. Ön kapağı tutan vidaları göreceksin.",
+   "Gevşek vidaları yıldız tornavidayla sık.",
+   "Bazı çekmecelerde yuvarlak ayar düğmeleri vardır. Bunları çevirerek kapağı hizala.",
+   "Vida dönüyor ama sıkmıyorsa vidayı çıkar. Deliği tutkallı kürdanla doldur (MOB002).",
+   "Tutkal kuruyunca vidayı tekrar tak.",
+   "Kulp vidası da ön kapaktan geçiyorsa onu da sık.",
+   "Çekmeceyi kapatıp yandakilerle hizasına bak."
+  ],
+  "ustaya_git": [
+   "Ön kapak çatlamış veya kırık.",
+   "Çekmecenin kasası dağılmış, köşeleri ayrılmış."
+  ],
+  "kontrol": "Ön kapak hiç oynamıyor ve yan çekmecelerle aynı hizada duruyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB006",
+  "kategori": "mobilya",
+  "ad": "Çekmece tabanı düştü",
+  "foto_ipuclari": [
+   "Çekmecenin altındaki ince levha yerinden çıkmış, sarkıyor",
+   "Taban ortadan bel vermiş veya kanalından kurtulmuş",
+   "Çekmece içindekiler alttan dolabın içine düşüyor"
+  ],
+  "benzer_arizalar": [
+   "MOB004"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ahşap tutkalı",
+    "miktar": "1 küçük şişe",
+    "not": "",
+    "arama": "ahşap tutkalı"
+   },
+   {
+    "ad": "Sunta vidası 3x12 mm",
+    "miktar": "1 paket",
+    "not": "Tabanı alttan tutturmak için. Kısa olmalı, içeri çıkmasın",
+    "arama": "sunta vidası 12 mm"
+   },
+   {
+    "ad": "MDF levha 4 mm",
+    "miktar": "Taban ölçüsünde 1 adet",
+    "not": "Sadece taban kırıksa. Yapı marketlerde ölçüye kestirebilirsin",
+    "arama": "MDF levha 4 mm"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Pense",
+   "Şerit metre",
+   "Nemli bez"
+  ],
+  "uyarilar": [
+   "Vida tabandan daha uzun olursa içeri çıkar, eşyaları çizer. Kısa vida kullan."
+  ],
+  "adimlar": [
+   "Çekmeceyi çıkar ve boşalt (MOB004).",
+   "Çekmeceyi ters çevirip bir masaya koy.",
+   "Tabanın kenarlarına bak. Yan tahtaların içinde ince bir kanal olur ya da taban alttan çivilidir.",
+   "Eski çivi ve zımbaları pense ile çıkar.",
+   "Tabanı kanalına ya da yerine geri it. Çekmece kare durmalı.",
+   "Tabanın değdiği kenarlara ince bir hat ahşap tutkalı sür.",
+   "Tabanı alttan, arka tahtaya 2 veya 3 kısa vidayla tuttur.",
+   "Taşan tutkalı nemli bezle sil.",
+   "Tutkal kuruyana kadar en az 1 saat çekmeceyi boş bırak.",
+   "Taban kırıksa eskisini ölç, aynı ölçüde 4 mm MDF kestir ve aynı şekilde tak."
+  ],
+  "ustaya_git": [
+   "Çekmecenin yan tahtaları da kırık veya kanal parçalanmış.",
+   "Çekmece ölçüsü özel ve levhayı düzgün kestiremiyorsan."
+  ],
+  "kontrol": "Taban düz ve sıkı duruyor, çekmece dolu hâlde açılıp kapanınca bel vermiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB007",
+  "kategori": "mobilya",
+  "ad": "Dolap kulpu gevşek veya değişecek",
+  "foto_ipuclari": [
+   "Kulp oynuyor, bir ucu kapaktan ayrılmış",
+   "Kulp kırık veya eskimiş",
+   "Kapağın içinde kulp vidalarının başları görünüyor"
+  ],
+  "benzer_arizalar": [
+   "MOB005"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Mobilya kulpu",
+    "miktar": "Gereken sayıda",
+    "not": "Eski kulbun iki deliği arasındaki mesafe aynı olmalı (96 mm, 128 mm gibi)",
+    "arama": "mobilya kulpu"
+   },
+   {
+    "ad": "Kulp vidası M4",
+    "miktar": "1 paket",
+    "not": "Kapak kalın ise uzun vida gerekir. Genelde 25 mm yeter",
+    "arama": "kulp vidası M4"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Şerit metre"
+  ],
+  "uyarilar": [
+   "Farklı delik aralığında kulp alırsan yeni delik gerekir ve eski delikler görünür kalır."
+  ],
+  "adimlar": [
+   "Kapağı veya çekmeceyi aç. İçeriden kulp vidalarını bul.",
+   "Kulp sadece gevşekse dışarıdan kulpu tut, içeriden vidayı sık.",
+   "Kulp değişecekse iki vidanın ortası arasındaki mesafeyi ölç.",
+   "Bu ölçüde yeni kulp al.",
+   "Eski vidaları sök ve eski kulpu çıkar.",
+   "Yeni kulpu dışarıdan deliklere tut.",
+   "İçeriden vidaları tak ve elle sık.",
+   "Vida kulba yetişmiyorsa daha uzun vida, kapaktan taşıyorsa daha kısa vida kullan."
+  ],
+  "ustaya_git": [
+   "Kapağın vida deliği parçalanmış ve kulp tutmuyor.",
+   "Kulp cam kapağa bağlı ve cam çatlak."
+  ],
+  "kontrol": "Kulp hiç oynamıyor, çekince kapak veya çekmece rahatça açılıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB008",
+  "kategori": "mobilya",
+  "ad": "Raf pimi kayıp; raf düşüyor",
+  "foto_ipuclari": [
+   "Raf bir köşeden eğik, bir tarafı aşağı düşmüş",
+   "Dolabın yan duvarında sıra sıra küçük delikler var, bir delikte pim yok",
+   "Raf üstündekiler bir yana kaymış"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 10,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Raf pimi 5 mm",
+    "miktar": "1 paket",
+    "not": "Kalan bir pimi mağazaya götür, aynı kalınlıkta al. Metal pim plastikten sağlamdır",
+    "arama": "raf pimi 5 mm"
+   }
+  ],
+  "aletler": [
+   "Şerit metre",
+   "Su terazisi"
+  ],
+  "uyarilar": [
+   "Cam raf çatlak veya kırıksa ona dokunma, eldivensiz tutma."
+  ],
+  "adimlar": [
+   "Raftaki eşyaları boşalt ve rafı çıkar.",
+   "Kalan pimlerden birini çıkarıp kalınlığına bak. Çoğu 5 mm'dir.",
+   "Aynı kalınlıkta yeni pim al.",
+   "Rafın dört köşesi için delikleri say. Dört pim de aynı sıradaki deliğe girmeli.",
+   "Yeni pimi deliğe parmağınla sonuna kadar it.",
+   "Delik genişleyip pim sallanıyorsa bir üst veya bir alt sıradaki delikleri kullan.",
+   "Rafı pimlerin üstüne yatır ve su terazisiyle düz olduğuna bak.",
+   "Ağır eşyaları rafın ortasına değil kenarlara yakın koy."
+  ],
+  "ustaya_git": [
+   "Delikler ufalanmış ve hiçbir pim tutmuyor.",
+   "Raf ortadan kırılmış veya çok eğilmiş.",
+   "Cam raf kırık veya çatlak."
+  ],
+  "kontrol": "Raf dört köşesinden düz duruyor, bastırınca oynamıyor ve düşmüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB009",
+  "kategori": "mobilya",
+  "ad": "Ahşap sandalye sallanıyor",
+  "foto_ipuclari": [
+   "Sandalye üstüne oturunca bir yana yatıyor veya gıcırdıyor",
+   "Ayak ile oturak arasında aralık açılmış, birleşim yeri ayrılmış",
+   "Alttaki köşe takozlarının vidaları gevşemiş"
+  ],
+  "benzer_arizalar": [
+   "MOB010",
+   "MOB011"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ahşap tutkalı",
+    "miktar": "1 küçük şişe",
+    "not": "Beyaz, suyla temizlenen tutkal",
+    "arama": "ahşap tutkalı"
+   },
+   {
+    "ad": "Keçe ayak pedi",
+    "miktar": "1 paket",
+    "not": "Ayaklardan biri kısa kalırsa",
+    "arama": "keçe ayak pedi"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "İşkence (2 adet) veya sıkı bir kemer",
+   "Lastik çekiç",
+   "Nemli bez"
+  ],
+  "uyarilar": [
+   "Çatlak veya kırık ayaklı sandalyeye oturma.",
+   "Çivi çakarak düzeltmeye çalışma, ahşabı yarar."
+  ],
+  "adimlar": [
+   "Sandalyeyi düz bir zemine koy ve hangi ayağın oynadığını bul.",
+   "Sandalyeyi ters çevir. Köşelerdeki takozların vidalarına bak ve gevşek olanı sık.",
+   "Ayakları tek tek elinle oynat. Ayrılan birleşim yerini bul.",
+   "Ayrılan yeri nazikçe biraz daha aç. Zorlama.",
+   "İçindeki eski kuru tutkal tozunu temizle.",
+   "İki yüzeye de ince bir kat ahşap tutkalı sür.",
+   "Parçaları lastik çekiçle hafifçe vurarak yerine oturt.",
+   "İşkenceyle veya sandalyeyi bir kemerle sıkıca bağlayarak birleşimi sık.",
+   "Taşan tutkalı nemli bezle hemen sil.",
+   "Oturmadan önce 24 saat bekle.",
+   "Bir ayak hâlâ kısaysa altına keçe yapıştır (MOB011)."
+  ],
+  "ustaya_git": [
+   "Ayak, oturak veya arkalık çatlamış ya da kırılmış.",
+   "Birçok birleşim yeri aynı anda gevşemiş, sandalyenin tamamen sökülmesi gerekiyor.",
+   "Sandalye antika veya değerli."
+  ],
+  "kontrol": "Sandalyeye oturup sağa sola kıpırdayınca sallanmıyor ve gıcırdamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB010",
+  "kategori": "mobilya",
+  "ad": "Masa ayağı sallanıyor",
+  "foto_ipuclari": [
+   "Masa yüzeyine dokununca masa sallanıyor",
+   "Ayağın masaya bağlandığı köşede aralık açılmış",
+   "Masanın altında alyan cıvatalar, somunlar veya köşe takozları görünüyor"
+  ],
+  "benzer_arizalar": [
+   "MOB009",
+   "MOB011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Keçe ayak pedi",
+    "miktar": "1 paket",
+    "not": "Zemin düz değilse kısa ayağın altına",
+    "arama": "keçe ayak pedi"
+   },
+   {
+    "ad": "Ahşap tutkalı",
+    "miktar": "1 küçük şişe",
+    "not": "Vida yuvası boşalmışsa kürdanla birlikte",
+    "arama": "ahşap tutkalı"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Yıldız tornavida",
+   "Açıkağız anahtar seti"
+  ],
+  "uyarilar": [
+   "Cam tablalı masayı ters çevirme, önce camı iki kişi kaldırsın.",
+   "Cıvatayı aşırı sıkma, dişi bozulur."
+  ],
+  "adimlar": [
+   "Masanın üstünü boşalt.",
+   "Yere battaniye ser. Masayı üstüne ters çevir. Büyük masada iki kişi olun.",
+   "Ayakların nasıl bağlandığına bak: alyan cıvata, somun ya da vida.",
+   "Gevşek cıvatayı uygun alyan veya anahtarla sık.",
+   "Ayak köşe takozuna bağlıysa takozun vidalarını da sık.",
+   "Vida boşta dönüyorsa MOB002'deki gibi deliği tutkallı kürdanla doldur.",
+   "Masayı iki kişi düz çevirin ve sallanıyor mu bakın.",
+   "Hâlâ bir ayak boşta kalıyorsa yer düz değildir. O ayağın altına keçe yapıştır."
+  ],
+  "ustaya_git": [
+   "Ayak veya tabla çatlak.",
+   "Metal ayakta kaynak yeri kopmuş.",
+   "Cam tabla çatlak veya kırık."
+  ],
+  "kontrol": "Masaya yaslanınca ve yüzeyini itince masa hiç oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB011",
+  "kategori": "mobilya",
+  "ad": "Mobilya ayağına keçe takma (zemini çizmesin)",
+  "foto_ipuclari": [
+   "Parke veya laminat zeminde sandalye, masa ayağı çevresinde çizikler",
+   "Mobilya ayağının altı çıplak ahşap, metal veya plastik",
+   "Sürüklenince zeminde iz kalıyor"
+  ],
+  "benzer_arizalar": [
+   "MOB009",
+   "MOB010"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Yapışkanlı keçe ayak pedi",
+    "miktar": "1 paket",
+    "not": "Ayak altından biraz küçük olanı seç. Yuvarlak veya kare",
+    "arama": "keçe ayak pedi"
+   },
+   {
+    "ad": "Temizlik alkolü",
+    "miktar": "Az miktar",
+    "not": "Ayak altındaki yağı ve tozu almak için",
+    "arama": "temizlik alkolü"
+   }
+  ],
+  "aletler": [
+   "Makas",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Ağır mobilyayı tek başına kaldırma, yana yatırma."
+  ],
+  "adimlar": [
+   "Mobilyanın ayak altını bezle silip tozunu al.",
+   "Bezi biraz temizlik alkolüyle nemlendir ve ayak altını sil.",
+   "Kuruması için 2 dakika bekle.",
+   "Keçeyi ayak altının ölçüsüne göre seç ya da makasla kes. Ayaktan biraz küçük olmalı.",
+   "Biri mobilyayı hafifçe kaldırsın ya da sandalyeyi yana yatır.",
+   "Keçenin arkasındaki kâğıdı soy.",
+   "Keçeyi ayağın ortasına yapıştır ve 30 saniye sıkıca bastır.",
+   "Bütün ayaklara aynı kalınlıkta keçe tak ki mobilya sallanmasın.",
+   "Yapışkan iyice tutsun diye birkaç saat mobilyayı sürükleme."
+  ],
+  "ustaya_git": [
+   "Gardırop veya piyano gibi çok ağır mobilyanın kaldırılması gerekiyorsa.",
+   "Ayak altı kırık veya çok pürüzlü ve keçe tutmuyorsa (çivili keçe gerekir)."
+  ],
+  "kontrol": "Mobilya hafifçe sürüklenince zeminde ses ve iz bırakmıyor, keçeler yerinden kaymıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB012",
+  "kategori": "mobilya",
+  "ad": "Mobilya yüzeyinde çizik",
+  "foto_ipuclari": [
+   "Ahşap veya ahşap görünümlü yüzeyde açık renkli çizgi",
+   "Çiziğin içinde kaplamanın altındaki açık renk sunta görünüyor",
+   "Kenarda küçük vuruk veya ezik"
+  ],
+  "benzer_arizalar": [
+   "MOB013",
+   "MOB018"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Mobilya rötuş kalemi",
+    "miktar": "1 adet",
+    "not": "Mobilyaya en yakın renk. Emin değilsen açık olanı al, gerekirse koyusunu üstüne sür",
+    "arama": "mobilya rötuş kalemi"
+   },
+   {
+    "ad": "Mobilya rötuş mumu",
+    "miktar": "1 adet",
+    "not": "Derin çizik ve vuruklar için",
+    "arama": "mobilya rötuş mumu"
+   }
+  ],
+  "aletler": [
+   "Yumuşak bez",
+   "Plastik kart"
+  ],
+  "uyarilar": [
+   "Zımpara kullanma, ince kaplamayı deler.",
+   "Önce görünmeyen bir yerde dene."
+  ],
+  "adimlar": [
+   "Çiziği nemli bezle temizle ve kurula.",
+   "Tırnağını çiziğin üstünden geçir. Takılmıyorsa ince, takılıyorsa derin çiziktir.",
+   "Rötuş kalemini mobilyanın arka tarafında dene ve rengine bak.",
+   "İnce çizikte kalemi sadece çiziğin içine, çizik boyunca sür.",
+   "Taşan boyayı hemen kuru bezle sil.",
+   "Derin çizikte rötuş mumunu çiziğe sürterek doldur.",
+   "Fazla mumu plastik kartla yüzeyden sıyır.",
+   "Mumun üstüne rötuş kalemiyle renk ver.",
+   "Kuruyunca yumuşak bezle hafifçe parlat."
+  ],
+  "ustaya_git": [
+   "Mobilya antika veya değerli.",
+   "Geniş alanda kaplama kalkmış veya cila tamamen gitmiş."
+  ],
+  "kontrol": "Bir adım geriden bakınca çizik neredeyse görünmüyor ve parmağı takılmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB013",
+  "kategori": "mobilya",
+  "ad": "Ahşap masada beyaz su halkası",
+  "foto_ipuclari": [
+   "Ahşap masada beyaz veya süt rengi yuvarlak halka",
+   "Bardak veya sıcak tencere izi şeklinde bulutlu leke",
+   "Leke cilanın üstünde, ahşabın rengi altında normal"
+  ],
+  "benzer_arizalar": [
+   "MOB012"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz diş macunu",
+    "miktar": "Bezelye kadar",
+    "not": "Jel olmayan, beyaz macun",
+    "arama": "beyaz diş macunu"
+   },
+   {
+    "ad": "Mobilya cilası",
+    "miktar": "1 adet",
+    "not": "Son parlatma için",
+    "arama": "mobilya cilası"
+   }
+  ],
+  "aletler": [
+   "Saç kurutma makinesi",
+   "Yumuşak pamuklu bez"
+  ],
+  "uyarilar": [
+   "Ütü veya sıcak hava tabancası kullanma, cila yanar ve kabarır.",
+   "Önce görünmeyen bir yerde dene.",
+   "Bastırarak ovma, parlaklık gider."
+  ],
+  "adimlar": [
+   "Masayı kuru bezle sil.",
+   "Saç kurutma makinesini en düşük ısıya ayarla.",
+   "Makineyi lekeden 15-20 cm uzakta tut ve sürekli gezdir. Bir yerde durma.",
+   "Birkaç dakika devam et. Beyazlık azalıyorsa sürdür. Yüzey çok ısınırsa dur.",
+   "Leke kalırsa yumuşak bezin ucuna bezelye kadar beyaz diş macunu koy.",
+   "Ahşabın damarları yönünde hafifçe 1-2 dakika ov.",
+   "Nemli bezle macunu sil ve hemen kurula.",
+   "Mobilya cilasıyla yüzeyi parlat."
+  ],
+  "ustaya_git": [
+   "Leke siyah veya gri ise su ahşabın içine işlemiştir. Zımpara ve yeniden cila gerekir.",
+   "Cila kabarmış veya soyulmuş.",
+   "Masa antika veya değerli."
+  ],
+  "kontrol": "Beyaz halka kayboldu ya da çok soldu, yüzeyin parlaklığı çevresiyle aynı.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB014",
+  "kategori": "mobilya",
+  "ad": "Koltuk ayağı gevşek veya kırık",
+  "foto_ipuclari": [
+   "Koltuk bir köşeden aşağı yatmış veya sallanıyor",
+   "Ayak yerinden çıkmış, vidası görünüyor ya da kırılmış",
+   "Ayak ile koltuk gövdesi arasında aralık var"
+  ],
+  "benzer_arizalar": [
+   "MOB010"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Koltuk ayağı",
+    "miktar": "Gereken sayıda",
+    "not": "Eski ayağı ve vida kalınlığını mağazaya götür. Çoğu M8 vidalıdır",
+    "arama": "koltuk ayağı"
+   },
+   {
+    "ad": "Mobilya ayak bağlantı plakası",
+    "miktar": "Ayak sayısı kadar",
+    "not": "Vida yuvası bozulmuşsa",
+    "arama": "mobilya ayak plakası"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Şerit metre",
+   "Eski battaniye"
+  ],
+  "uyarilar": [
+   "Kırık ayaklı koltuğa oturma.",
+   "Koltuğu tek başına çevirme, iki kişi olun.",
+   "Yataklı veya hareketli koltuğun mekanizmasına elini sokma."
+  ],
+  "adimlar": [
+   "Koltuğun minderlerini al.",
+   "Yere battaniye serin. İki kişi koltuğu arkası üstüne yatırın.",
+   "Ayağa bak: vidalı mı, plakaya mı bağlı?",
+   "Vidalı ayaksa ayağı saat yönünde elle çevirerek sık.",
+   "Plakalıysa plakanın vidalarını tornavidayla sık.",
+   "Ayak kırıksa saat yönünün tersine çevirerek çıkar.",
+   "Eski ayağı mağazaya götür, aynı vida kalınlığında ve boyda yenisini al.",
+   "Yeni ayağı aynı yere elle tak ve sık.",
+   "İki kişi koltuğu yavaşça kaldırıp yerine koyun."
+  ],
+  "ustaya_git": [
+   "Ayağın bağlandığı tahta iskelet kırık veya çatlak.",
+   "Yataklı koltuk mekanizması bozuk.",
+   "Kumaş veya deri altındaki yaylar kopmuş."
+  ],
+  "kontrol": "Koltuk dört ayağıyla yere basıyor, oturunca sallanmıyor ve eğilmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB015",
+  "kategori": "mobilya",
+  "ad": "Gardırop veya kitaplığı duvara sabitleme (devrilme önleme)",
+  "foto_ipuclari": [
+   "Uzun gardırop, kitaplık veya vitrin duvara bağlı değil",
+   "Mobilyanın üstü ile duvar arasında boşluk var",
+   "Mobilya öne doğru çekince sallanıyor"
+  ],
+  "benzer_arizalar": [
+   "MOB020",
+   "DVR009"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Mobilya devrilme önleme kiti",
+    "miktar": "Mobilya başına 2 adet",
+    "not": "Metal köşebent veya kayışlı tip",
+    "arama": "mobilya devrilme önleme"
+   },
+   {
+    "ad": "Plastik dübel 6 mm ve vida",
+    "miktar": "1 paket",
+    "not": "Beton ve tuğla duvar için",
+    "arama": "plastik dübel 6 mm"
+   },
+   {
+    "ad": "Gazbeton dübeli",
+    "miktar": "1 paket",
+    "not": "Duvar gazbeton ise",
+    "arama": "gazbeton dübeli"
+   },
+   {
+    "ad": "Alçıpan dübeli",
+    "miktar": "1 paket",
+    "not": "Duvar alçıpan ise. Metal kelebek tip daha sağlamdır",
+    "arama": "alçıpan dübeli"
+   }
+  ],
+  "aletler": [
+   "Darbeli matkap ve uç seti",
+   "Boru ve kablo dedektörü",
+   "Yıldız tornavida",
+   "İki basamaklı merdiven"
+  ],
+  "uyarilar": [
+   "Delmeden önce boru ve kablo dedektörü kullan. Priz, anahtar ve musluğun tam üstünde veya altında asla delme.",
+   "Gaz borusuna veya kalorifer borusuna hiçbir şey bağlama, destek olarak kullanma.",
+   "Delerken koruyucu gözlük tak.",
+   "Kiradaysan delmeden önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Mobilyanın arkasını duvara iyice yasla.",
+   "Mobilyanın tepesinden biraz aşağıda, iki yan tahtasına yakın iki nokta seç.",
+   "Duvarda bu noktaların karşısını kalemle işaretle.",
+   "Boru ve kablo dedektörünü işaretlerin üstünde gezdir. Öterse başka nokta seç.",
+   "Duvar tipini anla: tıklatınca boş ses gelirse alçıpan. Delerken kırmızı toz tuğla, gri sert toz beton, beyaz yumuşak toz gazbetondur.",
+   "Duvara uygun dübeli seç. Beton ve tuğlada matkabın darbe ayarını aç, gazbeton ve alçıpanda kapat.",
+   "Dübel boyunda delik aç ve deliğin tozunu al.",
+   "Dübeli deliğe tak, gerekirse çekiçle hafifçe vur.",
+   "Köşebentin bir ucunu duvara, öbür ucunu mobilyanın üst veya yan tahtasına vidala. İnce arka panele vidalama.",
+   "Mobilyayı öne doğru hafifçe çek ve oynamadığını kontrol et."
+  ],
+  "ustaya_git": [
+   "Dedektör her yerde ötüyor veya emin değilsin.",
+   "Delerken metal, su veya kablo çıkarsa hemen dur. Su geliyorsa ana vanayı kapat ve tesisatçı çağır.",
+   "Duvar ufalanıyor ve dübel tutmuyor.",
+   "Mobilyanın tepesine iki basamaklı merdivenle yetişemiyorsan."
+  ],
+  "kontrol": "Mobilyayı tepesinden öne doğru çekince yerinden oynamıyor, köşebentler ve dübeller sıkı.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB016",
+  "kategori": "mobilya",
+  "ad": "Karyola veya baza gıcırdıyor",
+  "foto_ipuclari": [
+   "Yatağın üstüne oturunca veya dönünce gıcırtı geliyor",
+   "Lata (tahta çıta) yerinden çıkmış veya kırılmış",
+   "Karyola köşelerinde cıvata başları, gevşek bağlantılar"
+  ],
+  "benzer_arizalar": [
+   "MOB009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Silikon sprey",
+    "miktar": "1 adet",
+    "not": "Metal bağlantılar için. Yağ kullanma",
+    "arama": "silikon sprey"
+   },
+   {
+    "ad": "Keçe ayak pedi",
+    "miktar": "1 paket",
+    "not": "Sürtünen tahtaların arasına ve ayak altına",
+    "arama": "keçe ayak pedi"
+   },
+   {
+    "ad": "Yatak latası",
+    "miktar": "Kırık lata sayısı kadar",
+    "not": "Eski latanın boyunu ve genişliğini ölç",
+    "arama": "yatak latası"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Yıldız tornavida",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Bazanın amortisörünü (pistonunu) sökme, basınçlıdır ve kapak kapanabilir.",
+   "Baza kapağı açıkken parmaklarını kenarlardan uzak tut."
+  ],
+  "adimlar": [
+   "Şilteyi kaldırıp kenara yasla.",
+   "Biri karyolanın üstüne otursun ve kıpırdasın. Gıcırtının nereden geldiğini dinle.",
+   "Bütün cıvata ve vidaları alyan veya tornavidayla sık.",
+   "Yuvasından çıkan latayı yerine tak. Kırık latayı yenisiyle değiştir.",
+   "Birbirine sürtünen tahtaların arasına ince keçe yapıştır.",
+   "Metal bağlantılara bir kez silikon sprey sık ve fazlasını sil.",
+   "Ayaklardan biri boşta kalıyorsa altına keçe koy.",
+   "Şilteyi yerine koy ve tekrar oturup dinle."
+  ],
+  "ustaya_git": [
+   "Karyola iskeleti çatlak veya kırık.",
+   "Baza pistonu kapağı tutmuyor ve kapak düşüyor.",
+   "Metal karyolada kaynak yeri kopmuş."
+  ],
+  "kontrol": "Yatağa oturunca ve yatıp dönünce gıcırtı gelmiyor, karyola sallanmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB017",
+  "kategori": "mobilya",
+  "ad": "Mutfak dolabı baza bandı düştü",
+  "foto_ipuclari": [
+   "Mutfak dolaplarının altındaki ön şerit yerinde değil, plastik ayaklar görünüyor",
+   "Baza bandı yere düşmüş veya bir ucu sarkıyor",
+   "Bandın arkasında kırık plastik klips"
+  ],
+  "benzer_arizalar": [
+   "MOB018"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Mutfak dolabı baza klipsi",
+    "miktar": "2-4 adet",
+    "not": "Kırık klips sayısı kadar. Dolap ayağının kalınlığına uygun olmalı",
+    "arama": "mutfak baza klipsi"
+   },
+   {
+    "ad": "Mutfak dolabı ayağı",
+    "miktar": "1 adet",
+    "not": "Sadece plastik ayak kırıksa",
+    "arama": "mutfak dolabı ayağı"
+   }
+  ],
+  "aletler": [
+   "Şerit metre",
+   "Kurşun kalem",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Bandı ayakla tekmeleyerek takma, klipsler kırılır."
+  ],
+  "adimlar": [
+   "Düşen baza bandını al ve arkasına bak.",
+   "Plastik klipslerin kırık olup olmadığına bak. Kırık olanı çıkar.",
+   "Yeni klipsi bandın arkasındaki rayına geçir.",
+   "Bandı dolapların önüne tut. Dolap ayaklarının yerini bandın arkasına kalemle işaretle.",
+   "Klipsleri işaretlere, yani ayakların hizasına kaydır.",
+   "Bandı ayaklara doğru tut ve klipsleri elinle bastırarak çıt diye ayaklara oturt.",
+   "Bandın alt kenarındaki lastik conta yerinden çıktıysa geri tak.",
+   "Bandın boyunca elinle bastır, her yerin oturduğundan emin ol."
+  ],
+  "ustaya_git": [
+   "Dolap ayağı kırılmış ve dolap çökmüş. Ayak değişimi için dolabın boşaltılıp kaldırılması gerekir.",
+   "Band su alıp şişmiş. Eviye veya bulaşık makinesi altında su kaçağı olabilir, önce onu kontrol ettir."
+  ],
+  "kontrol": "Baza bandı tüm boyunca dolapların altına oturuyor, elle hafifçe itince düşmüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB018",
+  "kategori": "mobilya",
+  "ad": "Mobilya kenar bandı kalktı",
+  "foto_ipuclari": [
+   "Mobilyanın kenarındaki ince plastik şerit kalkmış, aradan sunta görünüyor",
+   "Kenar bandı kıvrılmış veya bir ucu sarkıyor",
+   "Kenarda eski sarı yapıştırıcı izleri"
+  ],
+  "benzer_arizalar": [
+   "MOB012"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kontakt yapıştırıcı",
+    "miktar": "1 küçük tüp",
+    "not": "",
+    "arama": "kontakt yapıştırıcı"
+   },
+   {
+    "ad": "Tutkallı kenar bandı",
+    "miktar": "Kenar boyu kadar",
+    "not": "Sadece eski band kayıp veya kırıksa. Ütüyle yapışan tip",
+    "arama": "ütülü kenar bandı"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "",
+    "arama": "lastik eldiven"
+   }
+  ],
+  "aletler": [
+   "Maket bıçağı",
+   "Lastik çekiç",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Kontakt yapıştırıcı kokulu ve yanıcıdır. Pencereyi aç, ateşten uzak tut.",
+   "Eldiven tak, yapıştırıcı cilde yapışır."
+  ],
+  "adimlar": [
+   "Kalkan bandın altındaki tozu ve kırıntıyı temizle.",
+   "Bandı çok yukarı kaldırma, kırılabilir.",
+   "Kontakt yapıştırıcıyı hem bandın altına hem mobilyanın kenarına ince sür.",
+   "Tüpte yazan süre kadar bekle. Parmakla dokununca yapışmıyor olmalı.",
+   "Bandı yerine yatır ve tek seferde bastır. Sonra kaydıramazsın, dikkatli hizala.",
+   "Üstüne bez koy ve lastik çekiçle hafifçe vurarak bastır.",
+   "Taşan yapıştırıcıyı parmağınla ovarak temizle.",
+   "Band kenardan taşıyorsa maket bıçağıyla kendinden uzağa doğru temiz kes."
+  ],
+  "ustaya_git": [
+   "Altındaki sunta ıslanıp şişmiş veya dağılıyor.",
+   "Kenar uzun ve kavisli, düzgün bant çekmek makine istiyor."
+  ],
+  "kontrol": "Kenar bandı baştan sona düz yapışmış, tırnakla kaldırınca kalkmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB019",
+  "kategori": "mobilya",
+  "ad": "Ofis sandalyesi tekerleği değişimi",
+  "foto_ipuclari": [
+   "Tekerlek kırık, dönmüyor veya yerinden çıkmış",
+   "Sandalyenin yıldız şeklindeki ayağında bir tekerlek eksik",
+   "Tekerlek zeminde iz bırakıyor"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Ofis sandalyesi tekerleği",
+    "miktar": "5 adet takım",
+    "not": "Milinin kalınlığını ve boyunu ölç. Çoğu 11 mm kalınlık, 22 mm boydur. Parke için yumuşak tekerlek seç",
+    "arama": "ofis sandalyesi tekerleği"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Şerit metre",
+   "Eski battaniye"
+  ],
+  "uyarilar": [
+   "Sandalyenin gaz pistonunu sökme, basınçlıdır.",
+   "Tekerleğe çekiçle sert vurma, plastik ayak kırılabilir."
+  ],
+  "adimlar": [
+   "Yere battaniye ser ve sandalyeyi ters çevir.",
+   "Tekerleği sıkıca tut ve kendine doğru çek. Sağa sola oynatarak çekebilirsin.",
+   "Çıkmazsa tekerlek ile ayak arasına düz tornavida sok ve hafifçe kaldır.",
+   "Tekerleğin milini ölç: kalınlığı ve boyu.",
+   "Aynı ölçüde yeni tekerlek al. Parke için yumuşak, halı için sert tekerlek seç.",
+   "Yeni tekerleğin milini ayaktaki deliğe yerleştir.",
+   "Çıt sesi gelene kadar elle bastır.",
+   "Bütün tekerlekleri aynı tiple değiştir.",
+   "Sandalyeyi düz çevir ve üstüne otur. Tekerlekler tam yerine oturur."
+  ],
+  "ustaya_git": [
+   "Yıldız ayak çatlak veya kırık, sandalyeyi kullanma.",
+   "Sandalye kendi kendine alçalıyor (gaz pistonu arızası)."
+  ],
+  "kontrol": "Tüm tekerlekler yerinde, çekince çıkmıyor ve sandalye rahatça dönüp kayıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "MOB020",
+  "kategori": "mobilya",
+  "ad": "Duvara raf takma",
+  "foto_ipuclari": [
+   "Boş duvar, elde duvar rafı ve metal konsollar",
+   "Eski raf eğilmiş veya dübelleri yerinden çıkmış",
+   "Duvarda yan yana iki delik ve raf izi"
+  ],
+  "benzer_arizalar": [
+   "DVR009",
+   "MOB015"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Raf konsolu",
+    "miktar": "2 adet",
+    "not": "Rafın derinliğine uygun boyda",
+    "arama": "raf konsolu"
+   },
+   {
+    "ad": "Plastik dübel 6 mm ve vida",
+    "miktar": "1 paket",
+    "not": "Beton ve tuğla duvar için",
+    "arama": "plastik dübel 6 mm"
+   },
+   {
+    "ad": "Gazbeton dübeli",
+    "miktar": "1 paket",
+    "not": "Duvar gazbeton ise",
+    "arama": "gazbeton dübeli"
+   },
+   {
+    "ad": "Alçıpan dübeli",
+    "miktar": "1 paket",
+    "not": "Duvar alçıpan ise. Metal kelebek tip daha sağlamdır",
+    "arama": "alçıpan dübeli"
+   }
+  ],
+  "aletler": [
+   "Darbeli matkap ve uç seti",
+   "Boru ve kablo dedektörü",
+   "Su terazisi",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Delmeden önce boru ve kablo dedektörü kullan. Priz, anahtar ve musluğun tam üstünde veya altında asla delme.",
+   "Gaz borusuna veya kalorifer borusuna hiçbir şey bağlama, destek olarak kullanma.",
+   "Delerken koruyucu gözlük tak.",
+   "Kiradaysan delmeden önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Rafın yerini seç. Priz, anahtar veya musluğun tam üstü ya da altı olmasın.",
+   "Boru ve kablo dedektörünü duvarda gezdir. Öten yerlere delik açma.",
+   "Duvar tipini anla: tıklatınca boş ses gelirse alçıpan. Delerken kırmızı toz tuğla, gri sert toz beton, beyaz yumuşak toz gazbetondur.",
+   "İlk konsolu duvara tut ve delik yerlerini kalemle işaretle.",
+   "Rafı konsolların üstüne koyup su terazisiyle düz tut. İkinci konsolun yerini işaretle.",
+   "Dübele uygun uçla delik aç. Beton ve tuğlada darbe açık, gazbeton ve alçıpanda kapalı olsun.",
+   "Deliğin tozunu al ve dübeli tak.",
+   "Konsolları vidala ve su terazisiyle tekrar bak.",
+   "Rafı konsolların üstüne koy ve alttan kısa vidalarla tuttur.",
+   "Önce az eşya koy, sonra yavaş yavaş artır. Paketteki yük sınırını geçme."
+  ],
+  "ustaya_git": [
+   "Dedektör her yerde ötüyor veya emin değilsin.",
+   "Delerken metal, su veya kablo çıkarsa hemen dur. Su geliyorsa ana vanayı kapat ve tesisatçı çağır.",
+   "Duvar ufalanıyor ve dübel tutmuyor.",
+   "Raf çok ağır yük taşıyacak (kitaplık gibi) ve duvar alçıpan veya gazbeton."
+  ],
+  "kontrol": "Raf su terazisinde düz, üstüne bastırınca konsollar ve dübeller oynamıyor.",
+  "riskli_yonlendirme": null
+ }
+]

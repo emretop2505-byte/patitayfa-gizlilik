@@ -1,0 +1,949 @@
+[
+ {
+  "id": "DVR001",
+  "kategori": "duvar",
+  "ad": "Duvarda küçük çivi veya vida deliği",
+  "foto_ipuclari": [
+   "Boyalı duvarda kalem ucu kadar küçük delik",
+   "Deliğin çevresinde çatlamış veya kalkmış boya",
+   "Eski tablo yerinde yan yana birkaç küçük delik"
+  ],
+  "benzer_arizalar": [
+   "DVR002",
+   "DVR003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Alçı sıva macunu",
+    "miktar": "1 küçük kutu",
+    "not": "Hazır, kullanıma hazır macun",
+    "arama": "alçı sıva macunu"
+   },
+   {
+    "ad": "Zımpara kağıdı 180 numara",
+    "miktar": "1 yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı 180"
+   },
+   {
+    "ad": "Silikonlu iç cephe boyası",
+    "miktar": "Az miktar",
+    "not": "Duvarın renginde. Artan boya varsa onu kullan",
+    "arama": "silikonlu iç cephe boyası"
+   }
+  ],
+  "aletler": [
+   "Spatula",
+   "Zımpara takozu",
+   "Küçük fırça"
+  ],
+  "uyarilar": [
+   "Zımparalarken toz maskesi tak."
+  ],
+  "adimlar": [
+   "Delikte kalan çiviyi veya vidayı çıkar. İçinde dübel varsa DVR002'ye bak.",
+   "Deliğin çevresindeki kabarık boyayı spatulayla hafifçe kazı.",
+   "Deliğin tozunu kuru fırça veya bezle al.",
+   "Spatulanın ucuna biraz alçı sıva macunu al.",
+   "Macunu deliğe bastırarak doldur.",
+   "Spatulayı duvarda düz çekerek fazla macunu al.",
+   "Kuruması için kutuda yazan süre kadar bekle. İnce katta genelde 1-2 saat yeter.",
+   "Macun çöktüyse ikinci ince katı sür ve yine kurumasını bekle.",
+   "180 numara zımparayla yüzey düz olana kadar hafifçe zımparala.",
+   "Tozunu sil ve DVR007'deki gibi boya rötuşu yap."
+  ],
+  "ustaya_git": [
+   "Delik büyük ve çevresindeki sıva tıklatınca boş ses veriyor, dökülüyor.",
+   "Delikten su sızıyor veya duvar ıslak."
+  ],
+  "kontrol": "Elini duvarda gezdirince deliği hissetmiyorsun, boyadıktan sonra delik görünmüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR002",
+  "kategori": "duvar",
+  "ad": "Duvarda dübel yuvası büyümüş delik",
+  "foto_ipuclari": [
+   "Duvarda parmak ucu kadar büyük, kenarları ufalanmış delik",
+   "Delikten plastik dübel sarkıyor veya dübel dönüyor",
+   "Deliğin çevresinde kopmuş sıva parçaları"
+  ],
+  "benzer_arizalar": [
+   "DVR001",
+   "DVR003"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Dolgu macunu",
+    "miktar": "1 küçük kutu",
+    "not": "Derin delik doldurmak için kalın macun",
+    "arama": "dolgu macunu"
+   },
+   {
+    "ad": "Alçı sıva macunu",
+    "miktar": "1 küçük kutu",
+    "not": "Son ince kat için",
+    "arama": "alçı sıva macunu"
+   },
+   {
+    "ad": "Zımpara kağıdı 180 numara",
+    "miktar": "1 yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı 180"
+   }
+  ],
+  "aletler": [
+   "Spatula",
+   "Pense",
+   "Yıldız tornavida",
+   "Sünger"
+  ],
+  "uyarilar": [
+   "Zımparalarken toz maskesi tak.",
+   "Aynı yere yeniden delik açacaksan önce DVR009'daki gibi dedektörle bak."
+  ],
+  "adimlar": [
+   "Eski dübelin içine vidayı yarım tur tak ve pense ile çekerek dübeli çıkar.",
+   "Deliğin içindeki ufalanan parçaları kazı ve tozunu al.",
+   "Deliğin içini nemli süngerle hafifçe ıslat. Macun daha iyi tutar.",
+   "Dolgu macununu spatulayla deliğe bastırarak doldur.",
+   "Delik derinse önce yarısını doldur, kurusun, sonra kalanını doldur.",
+   "Yüzeyi spatulayla düzle.",
+   "Tamamen kuruyunca üstüne ince kat alçı sıva macunu sür.",
+   "Kuruyunca 180 numara zımparayla düzle ve tozunu al.",
+   "Boya rötuşu yap (DVR007).",
+   "Aynı yere yine bir şey asacaksan yeni deliği dolgunun en az 3-4 cm yanına aç."
+  ],
+  "ustaya_git": [
+   "Çevredeki sıva büyük parçalar hâlinde dökülüyor.",
+   "Delik 5 cm'den büyük.",
+   "Duvar nemli veya ıslak."
+  ],
+  "kontrol": "Dolgu sert ve duvarla aynı düzlemde, boyadıktan sonra delik belli olmuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR003",
+  "kategori": "duvar",
+  "ad": "Alçıpan duvarda delik (yama)",
+  "foto_ipuclari": [
+   "Duvarda kenarları kâğıt gibi yırtılmış, içi boş delik",
+   "Delikten içeride boşluk ve alçı parçaları görünüyor",
+   "Kapı kolu çarpması gibi yuvarlak çökme"
+  ],
+  "benzer_arizalar": [
+   "DVR001",
+   "DVR002"
+  ],
+  "zorluk": 2,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Alçıpan tamir yaması",
+    "miktar": "1 adet",
+    "not": "Fileli, yapışkanlı. Delikten her yönde en az 3 cm büyük olmalı",
+    "arama": "alçıpan tamir yaması"
+   },
+   {
+    "ad": "Alçı sıva macunu",
+    "miktar": "1 küçük kutu",
+    "not": "",
+    "arama": "alçı sıva macunu"
+   },
+   {
+    "ad": "Zımpara kağıdı 180 numara",
+    "miktar": "1-2 yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı 180"
+   },
+   {
+    "ad": "İç cephe astarı",
+    "miktar": "Az miktar",
+    "not": "Boyamadan önce macunlu yere",
+    "arama": "iç cephe astarı"
+   }
+  ],
+  "aletler": [
+   "Maket bıçağı",
+   "Geniş spatula",
+   "El feneri",
+   "Zımpara takozu"
+  ],
+  "uyarilar": [
+   "Deliği temizlerken bıçağı derine sokma, arkada kablo olabilir.",
+   "Zımparalarken maske ve gözlük tak."
+  ],
+  "adimlar": [
+   "Deliğin içine el feneriyle bak. Kablo veya boru varsa dokunma.",
+   "Deliğin kenarındaki yırtık kâğıdı ve ufalanan alçıyı maket bıçağıyla temizle.",
+   "Deliğin çevresini kuru bezle sil.",
+   "Yamanın arka kâğıdını soy ve deliğin üstüne ortalayarak bastır.",
+   "Geniş spatulayla yamanın üstüne ince bir kat alçı sıva macunu sür.",
+   "Macunu yamanın kenarlarından 5 cm taşır ve kenarlara doğru incelt.",
+   "Kuruması için kutuda yazan süre kadar bekle.",
+   "İkinci ince katı biraz daha geniş sür ve kurumasını bekle.",
+   "180 numara zımparayla kenarları duvarla aynı düzleme getir.",
+   "Tozunu al, astar sür ve DVR007'deki gibi boya."
+  ],
+  "ustaya_git": [
+   "Delik 15 cm'den büyük.",
+   "Delikte kablo veya boru zarar görmüş: dokunma, elektrikçiye veya tesisatçıya haber ver.",
+   "Alçıpan ıslak, yumuşak veya küflü (arkada su sızıntısı olabilir)."
+  ],
+  "kontrol": "Yamanın yeri elle düz hissediliyor, boyadıktan sonra yan ışıkta bile belli olmuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR004",
+  "kategori": "duvar",
+  "ad": "Duvarda ince yüzeysel çatlak",
+  "foto_ipuclari": [
+   "Boyanın üstünde saç teli inceliğinde çatlak",
+   "Örümcek ağı gibi dağınık ince çizgiler",
+   "Çatlak düz ve kısa, kenarları kalkmamış"
+  ],
+  "benzer_arizalar": [
+   "DVR005"
+  ],
+  "zorluk": 1,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Akrilik mastik",
+    "miktar": "1 tüp",
+    "not": "Boyanabilir, beyaz olanı al",
+    "arama": "boyanabilir akrilik mastik"
+   },
+   {
+    "ad": "Alçı sıva macunu",
+    "miktar": "1 küçük kutu",
+    "not": "",
+    "arama": "alçı sıva macunu"
+   },
+   {
+    "ad": "Zımpara kağıdı 180 numara",
+    "miktar": "1 yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı 180"
+   }
+  ],
+  "aletler": [
+   "Mastik tabancası",
+   "Spatula",
+   "Kuru fırça",
+   "Zımpara takozu"
+  ],
+  "uyarilar": [
+   "Bu rehber sadece saç teli kadar ince çatlak içindir.",
+   "2 mm'den geniş, çapraz (kapı ve pencere köşesinden eğik giden) veya büyüyen çatlağı kapatma. Kolon ve kirişteki çatlağa dokunma."
+  ],
+  "adimlar": [
+   "Çatlağın genişliğine bak. Saç teli kadar ince olmalı.",
+   "Çatlağın iki ucuna kurşun kalemle küçük bir çizgi çek ve tarih yaz.",
+   "2-3 hafta bekle. Çatlak çizgilerin dışına uzadıysa dur ve ustaya git.",
+   "Çatlak değişmediyse üstündeki gevşek boyayı spatulanın köşesiyle kazı.",
+   "Tozu kuru fırçayla al.",
+   "Akrilik mastiği çatlak boyunca ince bir şerit hâlinde sık.",
+   "Islak parmakla veya spatulayla bastırıp düzle, fazlasını sil.",
+   "Tüpte yazan süre kadar kurumasını bekle.",
+   "Gerekirse üstüne ince kat alçı sıva macunu sür, kuruyunca zımparala.",
+   "Boya rötuşu yap (DVR007)."
+  ],
+  "ustaya_git": [
+   "Çatlak 2 mm'den geniş, çapraz, basamak şeklinde veya büyüyor: inşaat mühendisine danış (RSK012).",
+   "Çatlak kolon, kiriş veya tavanda; sıva sarkıyor veya dökülüyor (RSK013).",
+   "Kapı veya pencere birden sıkışmaya başladı.",
+   "Deprem sonrası yeni çatlaklar çıktı."
+  ],
+  "kontrol": "Çatlak görünmüyor ve birkaç hafta sonra da yeniden açılmıyor.",
+  "riskli_yonlendirme": "RSK012"
+ },
+ {
+  "id": "DVR005",
+  "kategori": "duvar",
+  "ad": "Duvarda boya kabarması ve dökülme",
+  "foto_ipuclari": [
+   "Boya balon gibi kabarmış veya pul pul dökülüyor",
+   "Kabarmanın altında beyaz toz veya tuz lekeleri",
+   "Duvarın alt kısmında, banyo duvarında veya dış duvar köşesinde lekeler"
+  ],
+  "benzer_arizalar": [
+   "DVR006",
+   "DVR014"
+  ],
+  "zorluk": 2,
+  "sure_dk": 180,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "İç cephe astarı",
+    "miktar": "1 küçük kutu",
+    "not": "",
+    "arama": "iç cephe astarı"
+   },
+   {
+    "ad": "Alçı sıva macunu",
+    "miktar": "1 küçük kutu",
+    "not": "",
+    "arama": "alçı sıva macunu"
+   },
+   {
+    "ad": "Silikonlu iç cephe boyası",
+    "miktar": "Az miktar",
+    "not": "Duvarın renginde",
+    "arama": "silikonlu iç cephe boyası"
+   },
+   {
+    "ad": "Zımpara kağıdı 120 numara",
+    "miktar": "1-2 yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı 120"
+   }
+  ],
+  "aletler": [
+   "Spatula",
+   "Zımpara takozu",
+   "Küçük rulo veya fırça"
+  ],
+  "uyarilar": [
+   "Duvar ıslaksa boyama. Önce nemin kaynağı çözülmeli, yoksa boya yine kabarır.",
+   "2000 öncesi binada eski boyayı geniş alanda kazıma, kurşunlu boya olabilir (RSK017).",
+   "Kazırken maske ve gözlük tak."
+  ],
+  "adimlar": [
+   "Kabaran yere elini koy. Islak, soğuk veya nemli mi bak.",
+   "Yakınında su borusu, banyo veya dış duvar var mı bak.",
+   "Duvar ıslaksa veya leke büyüyorsa dur. Önce nemin kaynağını ustaya buldur.",
+   "Duvar kuruysa kabaran ve dökülen boyayı spatulayla sağlam boyaya kadar kazı.",
+   "Beyaz toz varsa kuru fırçayla al. Islak bezle silme.",
+   "Kazınan yerin kenarlarını 120 numara zımparayla yumuşat.",
+   "Tozu al ve kazınan yere astar sür. Kurumasını bekle.",
+   "Çukur kalan yere ince kat alçı sıva macunu sür. Kuruyunca zımparala.",
+   "Macunlu yere bir kat daha astar sür.",
+   "Silikonlu iç cephe boyasıyla iki ince kat boya."
+  ],
+  "ustaya_git": [
+   "Duvar ıslak ya da leke büyüyor: duvar içinden sızıntı tesisatçı işidir (RSK009).",
+   "Boya ile birlikte sıva da boşalıp dökülüyor.",
+   "Kabarma her kış dış duvar köşesinde tekrar ediyor (yalıtım sorunu)."
+  ],
+  "kontrol": "Yeni boya düz ve sağlam, birkaç hafta sonra da kabarmıyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "DVR006",
+  "kategori": "duvar",
+  "ad": "Duvarda küf lekesi",
+  "foto_ipuclari": [
+   "Duvarda siyah, yeşil veya gri noktalı lekeler",
+   "Lekeler köşelerde, pencere kenarında, dolap arkasında veya banyo tavanında",
+   "Boyada nemli görünüm ve rutubet kokusu"
+  ],
+  "benzer_arizalar": [
+   "DVR005",
+   "DVR014"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Küf sökücü sprey",
+    "miktar": "1 adet",
+    "not": "Ambalajdaki kullanım talimatına uy",
+    "arama": "küf sökücü sprey"
+   },
+   {
+    "ad": "FFP2 maske",
+    "miktar": "1 adet",
+    "not": "",
+    "arama": "FFP2 toz maskesi"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "",
+    "arama": "lastik eldiven"
+   },
+   {
+    "ad": "Küf önleyici iç cephe boyası",
+    "miktar": "Az miktar",
+    "not": "Leke temizlendikten sonra boyamak için",
+    "arama": "küf önleyici boya"
+   }
+  ],
+  "aletler": [
+   "Koruyucu gözlük",
+   "Sünger veya bez",
+   "Çöp poşeti"
+  ],
+  "uyarilar": [
+   "Çamaşır suyunu asla tuz ruhu, kireç çözücü, sirke veya amonyaklı temizleyiciyle karıştırma. Zehirli gaz çıkar.",
+   "Maske, eldiven ve gözlük tak, pencereyi aç.",
+   "Astımlı kişiler, bebekler ve hastalar odada olmasın."
+  ],
+  "adimlar": [
+   "Pencereyi aç ve odayı havalandır.",
+   "Eldiven, maske ve gözlük tak.",
+   "Duvara dokun. Islaksa veya yakında sızıntı varsa önce onu çözdür.",
+   "Küflü yeri kuru fırçalama, küf tozu havaya dağılır.",
+   "Küf sökücü spreyi lekeye sık ve ambalajda yazan süre kadar bekle.",
+   "Nemli bezle sil. Bezi poşete koyup ağzını bağla ve at.",
+   "Duvarın tamamen kurumasını bekle, en az bir gün.",
+   "Leke kaldıysa işlemi bir kez daha yap.",
+   "Kuruyan duvarı küf önleyici iç cephe boyasıyla boya.",
+   "Odayı her gün 10 dakika havalandır. Mobilyayı dış duvardan birkaç cm uzak koy."
+  ],
+  "ustaya_git": [
+   "Küf bir metrekareden büyük.",
+   "Duvar ıslak veya sızıntı var (RSK009).",
+   "Küf temizlikten sonra hep aynı yerde geri geliyor (yalıtım veya duvar içi nem).",
+   "Evde solunum hastalığı olan biri var."
+  ],
+  "kontrol": "Leke tamamen gitti, duvar kuru ve birkaç hafta sonra küf geri gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR007",
+  "kategori": "duvar",
+  "ad": "Küçük alanda boya rötuşu",
+  "foto_ipuclari": [
+   "Duvarda küçük kir, sürtünme izi veya macunlanmış yer",
+   "Macunun beyaz rengi duvar renginden farklı",
+   "Eşya çarpması sonucu boyası kalkmış küçük alan"
+  ],
+  "benzer_arizalar": [
+   "DVR008",
+   "DVR012"
+  ],
+  "zorluk": 1,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Silikonlu iç cephe boyası",
+    "miktar": "Küçük kutu",
+    "not": "Duvarın aynı renginde ve aynı parlaklıkta (mat, ipek mat). Renk bilinmiyorsa boyadan bir pul götür, renk taratarak yaptır",
+    "arama": "silikonlu iç cephe boyası"
+   },
+   {
+    "ad": "İç cephe astarı",
+    "miktar": "Az miktar",
+    "not": "Macunlu yer varsa",
+    "arama": "iç cephe astarı"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "maskeleme bandı"
+   }
+  ],
+  "aletler": [
+   "Küçük rulo (10 cm)",
+   "Fırça",
+   "Karıştırma çubuğu"
+  ],
+  "uyarilar": [
+   "Pencereyi açık tut.",
+   "Artan boyayı lavaboya dökme."
+  ],
+  "adimlar": [
+   "Artan duvar boyası varsa onu kullan. Yoksa aynı renk ve parlaklıkta boya al.",
+   "Rötuş yapılacak yeri hafif nemli bezle sil ve kurumasını bekle.",
+   "Macunlu yer varsa önce o yere astar sür ve kurusun.",
+   "Boyayı karıştırma çubuğuyla iyice karıştır.",
+   "Küçük ruloya az boya al, fazlasını kenarda sıyır.",
+   "Lekenin ortasından başla. Dışa doğru gittikçe daha az bastır, kenarlar incelsin.",
+   "İnce bir kat sür, kalın sürme.",
+   "Kuruyunca bak. Gerekirse ikinci ince katı sür.",
+   "Renk yine belli oluyorsa o duvarı köşeden köşeye tamamen boya."
+  ],
+  "ustaya_git": [
+   "Boyanın altında nem, kabarma veya küf var (DVR005, DVR006).",
+   "Duvar dokulu veya özel efekt boyalı, rötuş belli oluyor."
+  ],
+  "kontrol": "Kuruduktan sonra bir adım geriden bakınca rötuşlu yer duvarın geri kalanından ayırt edilmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR008",
+  "kategori": "duvar",
+  "ad": "Bir odanın duvarlarını boyama",
+  "foto_ipuclari": [
+   "Duvarların genelinde soluk, kirli veya lekeli boya",
+   "Birçok rötuş izi ve renk farkı",
+   "Eşyaları toplanmış, boyanmaya hazır oda"
+  ],
+  "benzer_arizalar": [
+   "DVR007",
+   "DVR012"
+  ],
+  "zorluk": 3,
+  "sure_dk": 480,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Silikonlu iç cephe boyası",
+    "miktar": "Duvar alanına göre",
+    "not": "Kutuda kaç metrekare boyadığı yazar. İki kat hesapla",
+    "arama": "silikonlu iç cephe boyası"
+   },
+   {
+    "ad": "İç cephe astarı",
+    "miktar": "Duvar alanına göre",
+    "not": "Macunlu yerler ve ilk kez boyanacak duvar için",
+    "arama": "iç cephe astarı"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "2-3 rulo",
+    "not": "",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Örtü naylonu",
+    "miktar": "Oda için yeterli",
+    "not": "Yere ve eşyaların üstüne",
+    "arama": "boya örtü naylonu"
+   }
+  ],
+  "aletler": [
+   "Boya rulosu ve tepsisi",
+   "Fırça (5 cm)",
+   "Rulo uzatma sapı",
+   "İki basamaklı merdiven"
+  ],
+  "uyarilar": [
+   "Yükseğe sadece sağlam, iki basamaklı merdivenle uzan. Daha yükseğe ruloya uzatma sapı tak.",
+   "Priz ve anahtar kapaklarını sökme, çevrelerini bantla kapat.",
+   "2000 öncesi binada eski boyayı kazıyacaksan dikkat, kurşunlu boya olabilir (RSK017).",
+   "Kiradaysan renk değiştirmeden önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Odayı boşalt. Kalan eşyaları ortaya topla ve naylonla ört. Yere örtü ser.",
+   "Priz ve anahtarların çevresini maskeleme bandıyla kapat.",
+   "Duvardaki delik ve çatlakları macunla doldur, kuruyunca zımparala (DVR001, DVR004).",
+   "Duvarların tozunu kuru bezle al.",
+   "Tavan kenarını, süpürgeliği, kapı ve pencere kasalarını bantla kapat.",
+   "Macunlu yerlere ve ilk kez boyanacak duvara astar sür, kurusun.",
+   "Boyayı iyice karıştır. Gerekiyorsa kutuda yazan kadar su ile incelt.",
+   "Köşeleri ve kenarları fırçayla 5 cm genişlikte boya.",
+   "Ruloyu boyaya batır, tepside fazlasını sıyır. Duvara büyük bir W çizerek sür, sonra aralarını doldur.",
+   "Bir duvarı bitirmeden ara verme, yoksa ek yeri belli olur.",
+   "Kutuda yazan süre kadar bekle ve ikinci katı aynı şekilde sür.",
+   "Boya hafif nemliyken bantları yavaşça sök. Odayı havalandır."
+  ],
+  "ustaya_git": [
+   "Duvarlarda nem, küf veya kabarma var. Önce onlar çözülmeli.",
+   "Tavan çok yüksek, iki basamaklı merdivenle yetişilmiyor.",
+   "Duvarlarda geniş veya çapraz çatlaklar var (RSK012)."
+  ],
+  "kontrol": "Duvarların rengi her yerde aynı, rulo izi ve ek yeri yok, kenarlar temiz.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR009",
+  "kategori": "duvar",
+  "ad": "Duvara tablo veya ayna asma",
+  "foto_ipuclari": [
+   "Boş duvar ve yere yaslanmış tablo veya ayna",
+   "Eski askı yerinden çıkmış, tablo eğik",
+   "Aynanın arkasında askı teli veya askı kancası"
+  ],
+  "benzer_arizalar": [
+   "MOB020",
+   "DVR010"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik dübel 6 mm ve vida",
+    "miktar": "1 paket",
+    "not": "Beton ve tuğla duvar için",
+    "arama": "plastik dübel 6 mm"
+   },
+   {
+    "ad": "Alçıpan dübeli",
+    "miktar": "1 paket",
+    "not": "Duvar alçıpan ise. Paketteki taşıma sınırına bak",
+    "arama": "alçıpan dübeli"
+   },
+   {
+    "ad": "Gazbeton dübeli",
+    "miktar": "1 paket",
+    "not": "Duvar gazbeton ise",
+    "arama": "gazbeton dübeli"
+   },
+   {
+    "ad": "Ayna askı aparatı",
+    "miktar": "1 takım",
+    "not": "Ağır ayna için",
+    "arama": "ayna askı aparatı"
+   }
+  ],
+  "aletler": [
+   "Darbeli matkap ve uç seti",
+   "Boru ve kablo dedektörü",
+   "Su terazisi",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Delmeden önce boru ve kablo dedektörü kullan. Priz, anahtar ve musluğun tam üstünde veya altında asla delme.",
+   "Gaz veya kalorifer borusuna hiçbir şey asma.",
+   "Büyük aynayı iki kişi asın. Delerken gözlük tak.",
+   "Kiradaysan delmeden önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Tablonun ağırlığını tahmin et: önce tabloyla, sonra tablosuz tartıya çık. Fark ağırlığıdır.",
+   "Asacağın yeri seç. Priz, anahtar veya musluğun tam üstü ya da altı olmasın.",
+   "Boru ve kablo dedektörünü gezdir. Öterse başka yer seç.",
+   "Duvar tipini anla: tıklatınca boş ses gelirse alçıpan. Delerken kırmızı toz tuğla, gri sert toz beton, beyaz yumuşak toz gazbetondur.",
+   "Duvara ve ağırlığa uygun dübeli seç. Paketteki kilo sınırına bak.",
+   "Ağır ayna için iki askı noktası kullan. Yerlerini işaretle ve su terazisiyle hizala.",
+   "Delik aç. Beton ve tuğlada darbe açık, gazbeton ve alçıpanda kapalı olsun.",
+   "Deliğin tozunu al ve dübeli tak.",
+   "Vidayı dışarıda 5-6 mm kalacak şekilde tak.",
+   "Tabloyu veya aynayı as. Ağır aynayı iki kişi asın.",
+   "Hafifçe aşağı çekerek sağlam olduğunu dene."
+  ],
+  "ustaya_git": [
+   "Ayna çok büyük ve ağır.",
+   "Dedektör her yerde ötüyor, ya da delerken metal, su veya kablo çıktı. Su geliyorsa ana vanayı kapat.",
+   "Ayna çatlak veya kesim gerekiyor: camcıya git (RSK016)."
+  ],
+  "kontrol": "Tablo veya ayna düz duruyor, hafifçe çekince dübel ve vida oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR010",
+  "kategori": "duvar",
+  "ad": "Duvara televizyon askı aparatı takma",
+  "foto_ipuclari": [
+   "Düz ekran televizyon ve duvar askı aparatı paketi",
+   "Televizyonun arkasında dört vida deliği",
+   "Duvarda televizyon için boş yer ve yakında priz"
+  ],
+  "benzer_arizalar": [
+   "DVR009",
+   "MOB020"
+  ],
+  "zorluk": 3,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "TV duvar askı aparatı",
+    "miktar": "1 takım",
+    "not": "Televizyonun ağırlığını ve arkadaki vida aralığını (VESA ölçüsü) taşıyan model olmalı. Bunlar TV kılavuzunda yazar",
+    "arama": "tv duvar askı aparatı"
+   },
+   {
+    "ad": "Ağır yük dübeli",
+    "miktar": "Aparat delik sayısı kadar",
+    "not": "Paketteki dübel duvarına uygun değilse. Beton için çelik dübel",
+    "arama": "ağır yük dübeli"
+   },
+   {
+    "ad": "Sıva üstü kablo kanalı",
+    "miktar": "Gerektiği kadar",
+    "not": "Kabloları duvar üstünden düzgün götürmek için",
+    "arama": "sıva üstü kablo kanalı"
+   }
+  ],
+  "aletler": [
+   "Darbeli matkap ve uç seti",
+   "Boru ve kablo dedektörü",
+   "Su terazisi",
+   "Tornavida ve lokma seti"
+  ],
+  "uyarilar": [
+   "Delmeden önce boru ve kablo dedektörü kullan. Priz, anahtar ve musluğun tam üstünde veya altında asla delme.",
+   "Gaz veya kalorifer borusu asla destek olarak kullanılmaz.",
+   "Televizyonu tek başına kaldırma, iki kişi asın.",
+   "Kiradaysan delmeden önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Televizyonun ağırlığını ve VESA ölçüsünü kullanım kılavuzundan bul.",
+   "Bu ağırlığı ve ölçüyü taşıyan askı aparatı al.",
+   "Duvarı anla. Ağır televizyon için beton veya dolu tuğla duvar en uygunudur. Alçıpan veya gazbetonda aparat paketinde o duvar için izin yoksa asma.",
+   "Yeri seç. Priz, anahtar veya musluğun tam üstü ya da altı olmasın. Dedektörle bak.",
+   "Duvar plakasını duvara tut, su terazisiyle düzle ve delikleri işaretle.",
+   "Dübel çapına uygun uçla, dübel boyu kadar derin delikler aç.",
+   "Deliklerin tozunu al, dübelleri tak ve plakayı sıkıca vidala. Plaka hiç oynamamalı.",
+   "Televizyonu yumuşak örtünün üstüne ekranı aşağı bakacak şekilde yatır.",
+   "Askı kollarını paketten çıkan uygun boydaki vidalarla televizyonun arkasına tak. Çok uzun vida televizyonu bozar.",
+   "İki kişi televizyonu kaldırıp plakaya asın ve emniyet vidasını veya kilidini tak.",
+   "Kabloları sıva üstü kablo kanalıyla duvar boyunca götür. Duvarı oyma.",
+   "Televizyonu hafifçe aşağı çekerek sağlam olduğunu dene."
+  ],
+  "ustaya_git": [
+   "Duvar alçıpan veya gazbeton ve televizyon büyük ya da kollu (hareketli) aparat takılacak.",
+   "Televizyon için yeni priz gerekiyor: elektrikçi işidir (RSK006).",
+   "Dübel dönüyor veya duvar ufalanıyor.",
+   "Dedektör her yerde ötüyor, ya da delerken metal, su veya kablo çıktı."
+  ],
+  "kontrol": "Televizyon düz duruyor, emniyet kilidi takılı, hafifçe çekince plaka ve dübeller oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR011",
+  "kategori": "duvar",
+  "ad": "Duvar kağıdının kenarı kalkmış",
+  "foto_ipuclari": [
+   "Duvar kağıdının ek yerinde veya köşesinde kalkmış kenar",
+   "Kâğıt kıvrılmış, altında boş duvar görünüyor",
+   "Tavan veya süpürgelik kenarında açılma"
+  ],
+  "benzer_arizalar": [
+   "DVR005"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duvar kağıdı kenar yapıştırıcısı",
+    "miktar": "1 tüp",
+    "not": "Ek yeri ve kenarlar için hazır yapıştırıcı",
+    "arama": "duvar kağıdı yapıştırıcısı"
+   },
+   {
+    "ad": "Sünger",
+    "miktar": "1 adet",
+    "not": "",
+    "arama": "temizlik süngeri"
+   }
+  ],
+  "aletler": [
+   "Küçük fırça",
+   "Duvar kağıdı merdanesi",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Kâğıdın altı ıslak veya küflüyse yapıştırma, önce nemi çözdür."
+  ],
+  "adimlar": [
+   "Kalkan kenarı yavaşça kaldır, yırtma.",
+   "Altındaki tozu kuru fırçayla temizle.",
+   "Altında nem veya küf var mı bak. Varsa dur (DVR006).",
+   "Yapıştırıcıyı küçük fırçayla kâğıdın arkasına ince sür.",
+   "Kâğıdı yerine yatır.",
+   "Merdane veya temiz bezle ortadan kenara doğru bastır. Hava kabarcığı kalmasın.",
+   "Taşan yapıştırıcıyı nemli süngerle hemen sil.",
+   "Kuruyana kadar kenara dokunma."
+  ],
+  "ustaya_git": [
+   "Geniş alanda kâğıt kabarmış veya altında küf var.",
+   "Kâğıt yırtılmış ve desenli yeni parça eklemek gerekiyor."
+  ],
+  "kontrol": "Kenar düz yapıştı, elini gezdirince kabarık yer yok, ertesi gün de kalkmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR012",
+  "kategori": "duvar",
+  "ad": "Duvarda kalem ve leke izi",
+  "foto_ipuclari": [
+   "Duvarda kurşun kalem, tükenmez veya keçeli kalem çizgileri",
+   "Çocuk boyası, el izi veya sürtünme lekesi",
+   "Leke boyanın üstünde, boya kalkmamış"
+  ],
+  "benzer_arizalar": [
+   "DVR007",
+   "DVR014"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Sihirli sünger",
+    "miktar": "1-2 adet",
+    "not": "Melamin sünger",
+    "arama": "melamin sihirli sünger"
+   },
+   {
+    "ad": "Bulaşık deterjanı",
+    "miktar": "Birkaç damla",
+    "not": "Ilık suya",
+    "arama": "bulaşık deterjanı"
+   },
+   {
+    "ad": "Beyaz silgi",
+    "miktar": "1 adet",
+    "not": "Kurşun kalem için",
+    "arama": "beyaz silgi"
+   }
+  ],
+  "aletler": [
+   "Yumuşak bez",
+   "Küçük kova"
+  ],
+  "uyarilar": [
+   "Çamaşır suyu, tuz ruhu gibi sert kimyasalları duvarda kullanma. İki temizleyiciyi asla karıştırma.",
+   "Önce görünmeyen bir yerde dene."
+  ],
+  "adimlar": [
+   "Görünmeyen bir köşeyi nemli bezle sil. Boya çıkmıyorsa duvar silinebilir.",
+   "Kurşun kalem izini beyaz silgiyle sil.",
+   "Ilık suya birkaç damla bulaşık deterjanı koy.",
+   "Yumuşak bezi bu suyla nemlendir, sık ve lekeyi yavaşça sil.",
+   "Çıkmayan kalem izini sihirli süngeri ıslatıp sıkarak hafifçe sil. Bastırma.",
+   "Mat boyada sihirli sünger parlak iz bırakabilir. Küçük alanda dene.",
+   "Duvarı temiz suyla nemli bezle sil ve kuru bezle kurula.",
+   "Leke hâlâ duruyorsa DVR007'deki gibi rötuş yap."
+  ],
+  "ustaya_git": [
+   "Leke boyanın altından geliyor: su, is veya küf olabilir (DVR014, DVR006).",
+   "Sarı leke büyüyor veya duvar nemli: sızıntı olabilir (RSK009)."
+  ],
+  "kontrol": "Leke çıktı, sildiğin yerde boya kalkmamış ve parlak iz yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR013",
+  "kategori": "duvar",
+  "ad": "Süpürgelik ile duvar arasında boşluk",
+  "foto_ipuclari": [
+   "Süpürgeliğin üst kenarı ile duvar arasında koyu çizgi gibi aralık",
+   "Aralıkta toz ve kir birikmiş",
+   "Süpürgelik duvardan biraz ayrılmış"
+  ],
+  "benzer_arizalar": [
+   "DVR004"
+  ],
+  "zorluk": 1,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Akrilik mastik",
+    "miktar": "1 tüp",
+    "not": "Boyanabilir, beyaz veya süpürgelik renginde",
+    "arama": "boyanabilir akrilik mastik"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "maskeleme bandı"
+   },
+   {
+    "ad": "Montaj yapıştırıcısı",
+    "miktar": "1 tüp",
+    "not": "Sadece süpürgelik gevşekse",
+    "arama": "montaj yapıştırıcısı"
+   }
+  ],
+  "aletler": [
+   "Mastik tabancası",
+   "Maket bıçağı",
+   "Mastik spatulası"
+  ],
+  "uyarilar": [
+   "Kablo kanallı süpürgeliğe çivi veya vida çakma, içinden kablo geçiyor olabilir."
+  ],
+  "adimlar": [
+   "Aralığa bak. 5 mm'den darsa mastikle doldurulur.",
+   "Süpürgelik gevşekse arkasına montaj yapıştırıcısı sür ve duvara bastır, kurusun.",
+   "Aralığı süpürge ve kuru fırçayla temizle.",
+   "Aralığın üstüne duvara, altına süpürgeliğe maskeleme bandı yapıştır.",
+   "Mastik tüpünün ucunu aralıktan biraz dar olacak şekilde eğik kes ve tabancaya tak.",
+   "Tabancayı eşit hızda çekerek aralığa kesintisiz bir şerit sık.",
+   "Islak parmakla veya mastik spatulasıyla düzle.",
+   "Bantları mastik yaşken hemen sök.",
+   "Tüpte yazan süre kadar kurusun. İstersen sonra boya."
+  ],
+  "ustaya_git": [
+   "Aralık 1 cm'den geniş ve büyüyor.",
+   "Süpürgelik altında nem, küf veya kabarmış parke var."
+  ],
+  "kontrol": "Aralık düzgün bir mastik şeridiyle kapandı, şerit kesintisiz ve duvarla süpürgeliğe yapışık.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DVR014",
+  "kategori": "duvar",
+  "ad": "Tavanda kurumuş su lekesini boyama",
+  "foto_ipuclari": [
+   "Tavanda sarı veya kahverengi, kenarları koyu halkalı leke",
+   "Leke kuru ama boya üstünden de belli oluyor",
+   "Banyo altı veya üst kat altında, tavanın bir köşesinde leke"
+  ],
+  "benzer_arizalar": [
+   "DVR006",
+   "DVR005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 120,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Leke örtücü astar",
+    "miktar": "1 küçük kutu",
+    "not": "Su ve is lekesini kapatan astar",
+    "arama": "leke örtücü astar"
+   },
+   {
+    "ad": "Tavan boyası",
+    "miktar": "Tavan alanına göre",
+    "not": "",
+    "arama": "tavan boyası"
+   },
+   {
+    "ad": "Örtü naylonu",
+    "miktar": "Yeterli miktarda",
+    "not": "",
+    "arama": "boya örtü naylonu"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "maskeleme bandı"
+   }
+  ],
+  "aletler": [
+   "Boya rulosu ve tepsisi",
+   "Rulo uzatma sapı",
+   "İki basamaklı merdiven",
+   "Koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Leke ıslak, büyüyor veya damlıyorsa boyama. Sızıntının kaynağı tesisatçı işidir (RSK009).",
+   "Tavan sarkıyor veya kabarıp dolmuşsa altında durma (RSK013).",
+   "Lamba veya avizenin yakınında ıslaklık varsa o hattın sigortasını kapat ve dokunma (RSK007).",
+   "Sadece sağlam, iki basamaklı merdiven kullan."
+  ],
+  "adimlar": [
+   "Lekenin kaynağı çözüldü mü emin ol. Üst kat komşuna veya ev sahibine sor.",
+   "Lekeye dokun. Tamamen kuru olmalı. Yeni su lekesinde birkaç gün bekle.",
+   "Altına örtü ser, eşyaları kenara çek.",
+   "Sağlam merdiveni kur ve gözlük tak. Tavandan boya damlar.",
+   "Kabaran boya varsa spatulayla kazı ve gerekiyorsa macunla düzle (DVR005).",
+   "Lekeyi leke örtücü astarla tamamen kapat. Astarı lekeden 5-10 cm taşır.",
+   "Astarın kurumasını kutuda yazan süre kadar bekle.",
+   "Tavan boyasıyla boya. Kenarları inceltecek şekilde geniş sür ya da tavanın tamamını boya.",
+   "Kuruyunca leke belli oluyorsa bir kat daha astar ve boya sür."
+  ],
+  "ustaya_git": [
+   "Leke ıslak veya büyüyor (RSK009).",
+   "Tavanda sarkma, çatlak veya dökülme var (RSK013).",
+   "Lekenin kaynağı bilinmiyor ve üst kata ulaşılamıyor.",
+   "Leke lamba veya avize çevresinde (RSK007)."
+  ],
+  "kontrol": "Leke boyanın altından görünmüyor, tavan rengi her yerde aynı ve birkaç hafta sonra leke geri gelmiyor.",
+  "riskli_yonlendirme": "RSK009"
+ }
+]

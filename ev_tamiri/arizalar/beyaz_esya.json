@@ -1,0 +1,589 @@
+[
+ {
+  "id": "BYZ001",
+  "kategori": "beyaz_esya",
+  "ad": "Çamaşır makinesi suyu boşaltmıyor (pompa filtresi temizliği)",
+  "foto_ipuclari": [
+   "Program bitti ama tamburda su duruyor, kapak açılmıyor",
+   "Ekranda boşaltma ile ilgili hata kodu veya yanıp sönen ışık",
+   "Makinenin önünde, altta sağda veya solda küçük kapak"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 40,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Eski havlu",
+    "miktar": "2-3 adet",
+    "not": "Evdeki eski havlular yeter. Çok su çıkar",
+    "arama": "emici temizlik bezi"
+   },
+   {
+    "ad": "Alçak tepsi veya leğen",
+    "miktar": "1 adet",
+    "not": "Filtrenin altına sığacak kadar alçak olmalı (fırın tepsisi olur)",
+    "arama": "alçak plastik leğen"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida veya bozuk para",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Önce fişi prizden çek ve makinenin su musluğunu kapat.",
+   "Sıcak programdan sonra su yakar. Soğumasını bekle.",
+   "Kapağı zorla açma. Su boşalınca kilit kendisi açılır.",
+   "Makinenin kasasını, arka veya üst kapağını asla açma; iç tamir yetkili servis işidir (RSK015)."
+  ],
+  "adimlar": [
+   "Makineyi kapat ve fişini prizden çek.",
+   "Makinenin su musluğunu kapat.",
+   "Makine sıcak programdaysa suyun soğuması için en az 1-2 saat bekle.",
+   "Önde, altta küçük kapağı bul. Düz tornavida veya bozuk parayla aç.",
+   "Kapağın altına havluları ser ve alçak tepsiyi koy.",
+   "İnce boşaltma hortumu varsa çıkar, tıpasını aç ve suyu tepsiye akıt. Tepsi dolunca tıpayı kapat, boşalt ve tekrarla.",
+   "İnce hortum yoksa filtreyi çok az gevşet. Su yavaşça tepsiye aksın.",
+   "Su bitince filtreyi saat yönünün tersine çevirerek çıkar.",
+   "Filtredeki bozuk para, toka, tüy gibi şeyleri al ve filtreyi musluk altında yıka.",
+   "Filtrenin yuvasına el feneriyle bak. İçeride takılan bir şey varsa al.",
+   "Filtreyi yerine tak ve saat yönünde sonuna kadar sık. Tıpayı ve kapağı kapat.",
+   "Musluğu aç, fişi tak ve boşaltma programını çalıştır. Filtrenin sızdırmadığına bak."
+  ],
+  "ustaya_git": [
+   "Filtre temiz ama makine yine suyu boşaltmıyor (pompa veya kart arızası, yetkili servis).",
+   "Makinenin altından sürekli su sızıyor.",
+   "Evdeki başka giderler de aynı anda taşıyor (RSK011)."
+  ],
+  "kontrol": "Boşaltma programında su gürültüsüz boşalıyor, kapak açılıyor ve filtre kapağından su sızmıyor.",
+  "riskli_yonlendirme": "RSK015"
+ },
+ {
+  "id": "BYZ002",
+  "kategori": "beyaz_esya",
+  "ad": "Çamaşır makinesi deterjan çekmecesi küflü",
+  "foto_ipuclari": [
+   "Deterjan çekmecesinde siyah veya yeşil küf lekeleri",
+   "Yumuşatıcı bölmesinde yapışkan, kokulu birikinti",
+   "Çekmecenin yuvasının tavanında siyah noktalar"
+  ],
+  "benzer_arizalar": [
+   "BYZ003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 su bardağı",
+    "not": "Eşit miktar suyla karıştır",
+    "arama": "beyaz sirke"
+   },
+   {
+    "ad": "Bulaşık deterjanı",
+    "miktar": "Birkaç damla",
+    "not": "",
+    "arama": "bulaşık deterjanı"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "",
+    "arama": "lastik eldiven"
+   }
+  ],
+  "aletler": [
+   "Eski diş fırçası",
+   "El feneri",
+   "Leğen"
+  ],
+  "uyarilar": [
+   "Önce fişi çek ve su musluğunu kapat.",
+   "Sirkeyi asla çamaşır suyuyla karıştırma, zehirli gaz çıkar.",
+   "Makinenin kasasını, arka veya üst kapağını asla açma; iç tamir yetkili servis işidir (RSK015)."
+  ],
+  "adimlar": [
+   "Makinenin fişini çek ve su musluğunu kapat.",
+   "Çekmeceyi sonuna kadar çek. Yumuşatıcı bölmesindeki tırnağa bas ve çekmeceyi dışarı çıkar.",
+   "Yumuşatıcı bölmesindeki küçük plastik kapağı çekerek çıkar.",
+   "Parçaları ılık su ve bulaşık deterjanıyla diş fırçasıyla fırçala.",
+   "Siyah küf kalırsa parçaları yarı sirke yarı su olan leğende 30 dakika beklet.",
+   "Tekrar fırçala ve temiz suyla durula.",
+   "Çekmecenin yuvasına el feneriyle bak. Tavanını ve içini fırça ve nemli bezle temizle.",
+   "Parçaları kurula ve yerine tak.",
+   "Musluğu aç, fişi tak. Yıkamadan sonra çekmeceyi biraz açık bırak."
+  ],
+  "ustaya_git": [
+   "Çekmecede su birikiyor veya dışarı taşıyor (su giriş arızası, yetkili servis).",
+   "Çekmece veya parçaları kırık (yedek parça yetkili servisten)."
+  ],
+  "kontrol": "Çekmece ve yuvası temiz, küf ve koku yok, çekmece rahat açılıp kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ003",
+  "kategori": "beyaz_esya",
+  "ad": "Çamaşır makinesi kapak lastiği küflü ve kokulu",
+  "foto_ipuclari": [
+   "Kapak lastiğinin kıvrımında siyah lekeler",
+   "Lastiğin içinde su, tüy ve kir birikmiş",
+   "Makineden çürük veya rutubet kokusu geliyor"
+  ],
+  "benzer_arizalar": [
+   "BYZ002"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Çamaşır makinesi temizleyici",
+    "miktar": "1 kutu",
+    "not": "Boş makinede temizlik programı için",
+    "arama": "çamaşır makinesi temizleyici"
+   },
+   {
+    "ad": "Küf sökücü sprey",
+    "miktar": "1 adet",
+    "not": "Ambalajında lastik ve conta için uygun yazmalı",
+    "arama": "küf sökücü sprey"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "",
+    "arama": "lastik eldiven"
+   }
+  ],
+  "aletler": [
+   "Yumuşak diş fırçası",
+   "Temiz bez",
+   "Küçük kova"
+  ],
+  "uyarilar": [
+   "Önce fişi çek ve su musluğunu kapat.",
+   "Çamaşır suyunu sirke, kireç çözücü veya amonyakla asla karıştırma.",
+   "Lastiği bıçak veya sert telle kazıma, yırtılır.",
+   "Makinenin kasasını, arka veya üst kapağını asla açma; iç tamir yetkili servis işidir (RSK015)."
+  ],
+  "adimlar": [
+   "Makinenin fişini çek ve su musluğunu kapat.",
+   "Eldiven tak ve pencereyi aç.",
+   "Kapağı aç. Lastiğin kıvrımını parmağınla aşağı çek ve içine bak.",
+   "İçindeki toka, bozuk para ve tüyleri al.",
+   "Kovaya ılık su ve biraz bulaşık deterjanı koy. Bezle kıvrımın içini sil.",
+   "Siyah lekeleri yumuşak diş fırçasıyla nazikçe fırçala.",
+   "Leke kalırsa küf sökücüyü ambalajdaki gibi kullan ve iyice durula.",
+   "Lastiği kuru bezle kurula.",
+   "Musluğu aç, fişi tak. Boş makinede, temizleyiciyle sıcak tambur temizleme programı çalıştır.",
+   "Her yıkamadan sonra kapağı açık bırak ve lastiği kuru bezle sil."
+  ],
+  "ustaya_git": [
+   "Lastik yırtık veya delik, su sızdırıyor (değişim yetkili servis işi).",
+   "Temizlikten sonra da kötü koku geçmiyor."
+  ],
+  "kontrol": "Lastiğin kıvrımı temiz ve kuru, makineden koku gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ004",
+  "kategori": "beyaz_esya",
+  "ad": "Çamaşır makinesi sıkmada titriyor ve yürüyor",
+  "foto_ipuclari": [
+   "Makine sıkmada yerinden kaymış, duvardan uzaklaşmış",
+   "Ayaklardan biri yere tam basmıyor",
+   "Yeni makinenin arkasında nakliye cıvataları duruyor"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Titreşim önleyici ayak pedi",
+    "miktar": "4 adet",
+    "not": "Kaygan zeminde",
+    "arama": "çamaşır makinesi ayak pedi"
+   }
+  ],
+  "aletler": [
+   "Su terazisi",
+   "Açıkağız veya ayarlı anahtar"
+  ],
+  "uyarilar": [
+   "Önce fişi çek ve su musluğunu kapat.",
+   "Makineyi tek başına kaldırma veya yatırma, çok ağırdır.",
+   "Ayakların altına tahta takoz gibi şeyler koyma.",
+   "Makinenin kasasını, arka veya üst kapağını asla açma; iç tamir yetkili servis işidir (RSK015)."
+  ],
+  "adimlar": [
+   "Makinenin fişini çek ve su musluğunu kapat.",
+   "Makine yeniyse arkasına bak. Nakliye cıvataları duruyorsa kullanım kılavuzundaki gibi söküp deliklerini kapaklarla kapat.",
+   "Su terazisini makinenin üstüne önden arkaya, sonra sağdan sola koy.",
+   "Makineyi köşelerinden hafifçe bastırarak hangi ayağın boşta olduğunu bul.",
+   "O ayağın üstündeki kilit somununu anahtarla gevşet.",
+   "Ayağı elle çevirerek uzat veya kısalt. Terazinin kabarcığı ortaya gelsin.",
+   "Dört ayak da yere tam basmalı. Köşelere bastırınca makine sallanmamalı.",
+   "Kilit somununu makineye doğru sıkıca sık, yoksa ayar kayar.",
+   "Kaygan zeminde ayakların altına titreşim önleyici ped koy.",
+   "Çok az çamaşır ya da tek ağır parça (tek battaniye gibi) yıkama, makine dengesiz döner.",
+   "Musluğu aç, fişi tak ve sıkma programında dene."
+  ],
+  "ustaya_git": [
+   "Makine düz ama sıkmada güm güm vuruyor veya çok gürültülü (amortisör veya rulman, yetkili servis).",
+   "Zemin ahşap ve esniyor."
+  ],
+  "kontrol": "Su terazisi düz, sıkma programında makine yerinden kaymıyor ve fazla sallanmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ005",
+  "kategori": "beyaz_esya",
+  "ad": "Bulaşık makinesi filtresi temizliği",
+  "foto_ipuclari": [
+   "Makinenin tabanında su ve yemek artığı birikmiş",
+   "Tabandaki yuvarlak filtrede yağ ve kir",
+   "Bulaşıklar temiz çıkmıyor, makineden kötü koku geliyor"
+  ],
+  "benzer_arizalar": [
+   "BYZ006"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "Filtrede cam kırığı olabilir",
+    "arama": "lastik eldiven"
+   },
+   {
+    "ad": "Bulaşık makinesi temizleyici",
+    "miktar": "1 adet",
+    "not": "Ayda bir boş makinede",
+    "arama": "bulaşık makinesi temizleyici"
+   }
+  ],
+  "aletler": [
+   "Yumuşak fırça (eski diş fırçası)",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Önce makineyi kapat ve fişini çek.",
+   "Eldiven tak, filtrede cam kırığı olabilir.",
+   "Makineyi filtresiz çalıştırma, pompaya zarar verir.",
+   "Makinenin kasasını açma (RSK015)."
+  ],
+  "adimlar": [
+   "Makineyi kapat ve fişini çek. Yeni çalıştıysa soğumasını bekle.",
+   "Alt sepeti dışarı çek veya tamamen çıkar.",
+   "Tabandaki yuvarlak filtreyi saat yönünün tersine çevir ve yukarı çek.",
+   "Filtrenin parçalarını kullanım kılavuzundaki gibi birbirinden ayır.",
+   "Parçaları akan su altında yumuşak fırçayla yıka. Yağlıysa ılık su ve bulaşık deterjanı kullan.",
+   "Filtre yuvasındaki yemek artığını ve cam kırığını eldivenle al.",
+   "Parçaları birleştir ve filtreyi yuvasına oturt.",
+   "Filtreyi saat yönünde kilitlenene kadar çevir. Oklar hizalanmalı.",
+   "Alt sepeti tak ve fişi tak."
+  ],
+  "ustaya_git": [
+   "Filtre temiz ama makine suyu boşaltmıyor.",
+   "Makinenin altından su akıyor veya hata kodu gitmiyor."
+  ],
+  "kontrol": "Filtre temiz ve sıkıca kilitli, tabanda su kalmıyor, bulaşıklar temiz çıkıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ006",
+  "kategori": "beyaz_esya",
+  "ad": "Bulaşık makinesi pervane delikleri tıkalı",
+  "foto_ipuclari": [
+   "Pervane kollarındaki küçük delikler kireç veya yemek artığıyla tıkanmış",
+   "Üst veya alt sepetteki bulaşıklar temiz çıkmıyor",
+   "Pervane kolunda beyaz kireç birikintisi"
+  ],
+  "benzer_arizalar": [
+   "BYZ005"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Ahşap kürdan",
+    "miktar": "Birkaç adet",
+    "not": "Delikleri açmak için",
+    "arama": "ahşap kürdan"
+   },
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 su bardağı",
+    "not": "Kireç için, eşit miktar suyla",
+    "arama": "beyaz sirke"
+   }
+  ],
+  "aletler": [
+   "Yumuşak fırça",
+   "Leğen"
+  ],
+  "uyarilar": [
+   "Önce makineyi kapat ve fişini çek.",
+   "Sirkeyi çamaşır suyu veya başka temizleyicilerle asla karıştırma.",
+   "Delikleri metal tel veya iğneyle açma, büyütür.",
+   "Pervanenin oturduğu yuvayı sökmeye çalışma (RSK015)."
+  ],
+  "adimlar": [
+   "Makineyi kapat ve fişini çek.",
+   "Alt sepeti çıkar.",
+   "Alt pervaneyi dik yukarı çekerek çıkar. Bazı modellerde ortadaki kilit çevrilir, kullanım kılavuzuna bak.",
+   "Üst sepetin altındaki pervaneyi de kılavuzdaki gibi çıkar.",
+   "Pervaneyi ışığa tut ve tıkalı delikleri bul.",
+   "Delikleri kürdanla aç.",
+   "Pervanenin içinden musluk suyu geçir ve çalkala. İçindeki kalıntılar çıksın.",
+   "Kireç varsa pervaneyi yarı sirke yarı su olan leğende 30 dakika beklet, fırçala ve durula.",
+   "Pervaneleri yerine tak ve elle döndür. Serbest dönmeli, sepete takılmamalı.",
+   "Fişi tak ve boş makinede kısa bir program çalıştır."
+  ],
+  "ustaya_git": [
+   "Pervane çatlak veya kırık (yedek parça yetkili servisten).",
+   "Pervane dönmüyor veya makine su almıyor."
+  ],
+  "kontrol": "Pervane delikleri açık, pervane elle serbest dönüyor ve bulaşıklar temiz çıkıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ007",
+  "kategori": "beyaz_esya",
+  "ad": "Buzdolabı kapı contası soğuk kaçırıyor",
+  "foto_ipuclari": [
+   "Kapı contası kirli, ezik veya kıvrılmış",
+   "Kapı kapalıyken conta ile gövde arasında aralık var",
+   "Contanın bir köşesinde buzlanma veya terleme"
+  ],
+  "benzer_arizalar": [
+   "BYZ008"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Bulaşık deterjanı",
+    "miktar": "Birkaç damla",
+    "not": "Ilık suya",
+    "arama": "bulaşık deterjanı"
+   },
+   {
+    "ad": "Mikrofiber bez",
+    "miktar": "2 adet",
+    "not": "",
+    "arama": "mikrofiber bez"
+   }
+  ],
+  "aletler": [
+   "Saç kurutma makinesi",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Temizlikten önce buzdolabının fişini çek.",
+   "Contayı bıçak veya sivri aletle kazıma.",
+   "Saç kurutma makinesini contaya çok yaklaştırma, plastik erir.",
+   "Buzdolabının kasasını açma (RSK015)."
+  ],
+  "adimlar": [
+   "Kapağın arasına bir kâğıt koy, kapat ve kâğıdı çek. Kolayca kayıyorsa orada conta kaçırıyor. Birkaç yerde dene.",
+   "Buzdolabının fişini çek.",
+   "Contayı ılık su ve az bulaşık deterjanıyla bezle sil.",
+   "Kıvrımların içini eski diş fırçasıyla nazikçe temizle.",
+   "Temiz nemli bezle durula ve kuru bezle iyice kurula.",
+   "Ezik yere saç kurutma makinesini ılık ayarda, 20-30 cm uzaktan birkaç dakika tut.",
+   "Isınan contayı elinle düzelt ve kapağı kapat.",
+   "Buzdolabının önü arkasından biraz yüksek olmalı ki kapak kendi kapansın. Ön ayakları kılavuzdaki gibi ayarla.",
+   "Fişi tak ve kâğıt testini tekrar yap."
+  ],
+  "ustaya_git": [
+   "Conta yırtık, sertleşmiş veya yerinden kopmuş (değişim yetkili servis işi).",
+   "Kapak menteşesinden sarkıyor.",
+   "Conta sağlam ama buzdolabı soğutmuyor veya motor hiç durmuyor (RSK015)."
+  ],
+  "kontrol": "Kâğıt testinde kâğıt her yerde sıkışıyor, kapak kendiliğinden kapanıyor ve conta çevresinde terleme yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ008",
+  "kategori": "beyaz_esya",
+  "ad": "Buzdolabının içinde su birikiyor (tahliye kanalı tıkalı)",
+  "foto_ipuclari": [
+   "Sebzeliğin altında veya üstünde su birikmiş",
+   "Arka iç duvarın altında küçük delik ve önünde su",
+   "Arka duvarda su damlaları veya ince buz"
+  ],
+  "benzer_arizalar": [
+   "BYZ007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "İğnesiz şırınga",
+    "miktar": "1 adet",
+    "not": "Büyük boy",
+    "arama": "iğnesiz şırınga"
+   },
+   {
+    "ad": "Karbonat",
+    "miktar": "1 çay kaşığı",
+    "not": "Bir bardak ılık suya",
+    "arama": "yemek sodası karbonat"
+   }
+  ],
+  "aletler": [
+   "Tahliye temizleme çubuğu (buzdolabıyla gelir)",
+   "Sünger"
+  ],
+  "uyarilar": [
+   "Önce buzdolabının fişini çek.",
+   "Deliğe şiş, tel veya sivri metal sokma. Arka duvarın içindeki soğutma borusunu delebilirsin.",
+   "Kaynar su dökme, plastik çatlar.",
+   "Buzdolabının kasasını açma (RSK015)."
+  ],
+  "adimlar": [
+   "Buzdolabının fişini çek.",
+   "Arka iç duvarın altındaki küçük tahliye deliğini bul.",
+   "Deliğin önündeki yiyecekleri ve sebzeliği çıkar.",
+   "Biriken suyu süngerle al.",
+   "Şırıngayı ılık karbonatlı suyla doldur.",
+   "Şırıngayı deliğe tut ve yavaşça bas. Su delikten aşağı akmalı.",
+   "Akmıyorsa temizleme çubuğunu deliğe nazikçe sok ve çevir.",
+   "Su rahat akana kadar tekrarla.",
+   "Sebzeliği ve yiyecekleri yerine koy ve fişi tak.",
+   "Yiyecekleri arka duvara değdirme, deliği kapatmasın."
+  ],
+  "ustaya_git": [
+   "Delik açık ama su yine birikiyor.",
+   "Arka duvarda kalın buz tabakası oluşuyor (yetkili servis, RSK015).",
+   "Su buzdolabının altından yere akıyor."
+  ],
+  "kontrol": "Şırıngadaki su delikten hemen akıp gidiyor ve birkaç gün sonra içeride su birikmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ009",
+  "kategori": "beyaz_esya",
+  "ad": "Aspiratör yağ filtresi temizliği",
+  "foto_ipuclari": [
+   "Aspiratörün altındaki metal ızgara filtre yağlı ve yapışkan",
+   "Filtre koyu sarı veya kahverengiye dönmüş",
+   "Aspiratör eskisi kadar çekmiyor, mutfakta koku kalıyor"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 40,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Bulaşık deterjanı",
+    "miktar": "Birkaç kaşık",
+    "not": "Yağ çözen tip",
+    "arama": "bulaşık deterjanı"
+   },
+   {
+    "ad": "Karbonat",
+    "miktar": "2 yemek kaşığı",
+    "not": "Sıcak suya",
+    "arama": "yemek sodası karbonat"
+   },
+   {
+    "ad": "Aspiratör karbon filtresi",
+    "miktar": "1 adet",
+    "not": "Sadece karbon filtreli modellerde. Yıkanmaz, kılavuzdaki sürede değişir",
+    "arama": "aspiratör karbon filtre"
+   }
+  ],
+  "aletler": [
+   "Yumuşak fırça",
+   "Leğen veya lavabo"
+  ],
+  "uyarilar": [
+   "Ocak yanarken veya sıcakken filtreyi sökme.",
+   "Önce aspiratörün fişini çek. Fişe ulaşamıyorsan sigorta kutusunda aspiratörün şalterini indir.",
+   "Ocağın gaz bağlantısına dokunma (RSK003).",
+   "Aspiratörün kasasını ve motorunu açma (RSK015)."
+  ],
+  "adimlar": [
+   "Ocağı kapat ve soğumasını bekle.",
+   "Aspiratörün fişini çek.",
+   "Filtrenin mandalını bul. Bir elinle filtreyi tut, diğer elinle mandalı it ve filtreyi aşağı indir.",
+   "Filtreyi lavaboya veya leğene koy.",
+   "Elinin dayanacağı sıcak su, bulaşık deterjanı ve karbonat ekle. 15-30 dakika beklet.",
+   "Filtrenin iki yüzünü yumuşak fırçayla fırçala.",
+   "Temiz suyla durula ve tamamen kurumasını bekle.",
+   "Karbon filtre varsa yıkama. Kılavuzdaki sürede yenisiyle değiştir.",
+   "Filtreyi yerine tak, mandalın oturduğundan emin ol.",
+   "Fişi tak. Filtreyi ayda bir temizle."
+  ],
+  "ustaya_git": [
+   "Motor ses yapıyor veya hiç çekmiyor.",
+   "Işık veya düğmeler çalışmıyor, yanık kokusu var (RSK005).",
+   "Filtre takılı değilken bile hava çekmiyor."
+  ],
+  "kontrol": "Filtre parlak ve yapışkan değil, sıkıca yerinde ve aspiratör daha iyi çekiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "BYZ010",
+  "kategori": "beyaz_esya",
+  "ad": "Kurutma makinesi tüy filtresi ve su haznesi temizliği",
+  "foto_ipuclari": [
+   "Kapak çevresindeki filtrede kalın tüy tabakası",
+   "Ekranda filtre veya su haznesi uyarı ışığı",
+   "Çamaşırlar eskisinden geç kuruyor"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "",
+    "arama": "lastik eldiven"
+   },
+   {
+    "ad": "Mikrofiber bez",
+    "miktar": "1 adet",
+    "not": "",
+    "arama": "mikrofiber bez"
+   }
+  ],
+  "aletler": [
+   "Yumuşak fırça",
+   "Elektrikli süpürge (fırça başlıklı)"
+  ],
+  "uyarilar": [
+   "Önce makineyi kapat ve fişini çek. Yeni çalıştıysa soğumasını bekle.",
+   "Makineyi tüy filtresi olmadan çalıştırma. Biriken tüy yangın riskidir.",
+   "Makinenin kasasını, arka veya üst kapağını asla açma; iç tamir yetkili servis işidir (RSK015)."
+  ],
+  "adimlar": [
+   "Makineyi kapat ve fişini çek.",
+   "Kapağı aç. Kapak çevresindeki tüy filtresini bul ve dışarı çek.",
+   "Filtreyi aç ve tüyleri parmağınla veya fırçayla alıp çöpe at.",
+   "Filtrede beyaz bir tabaka varsa ılık suyla yıka ve tamamen kurusun.",
+   "Filtre yuvasındaki tüyleri süpürgenin fırça başlığıyla veya nemli bezle al.",
+   "Su haznesini dışarı çek, suyu lavaboya dök ve durula.",
+   "Makinende alt kısımda ikinci filtre varsa kullanım kılavuzundaki gibi temizle.",
+   "Filtreleri ve hazneyi yerine tam oturt.",
+   "Fişi tak. Her kurutmadan sonra tüy filtresini temizle, hazne dolunca boşalt."
+  ],
+  "ustaya_git": [
+   "Filtreler temiz ama makine kurutmuyor veya aşırı ısınıyor, yanık kokusu var (fişi çek, RSK015).",
+   "Hazne boş ama hazne uyarısı sönmüyor."
+  ],
+  "kontrol": "Filtre temiz ve yerinde, hazne boş, uyarı ışıkları söndü ve çamaşırlar normal sürede kuruyor.",
+  "riskli_yonlendirme": null
+ }
+]

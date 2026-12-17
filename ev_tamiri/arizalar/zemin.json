@@ -1,0 +1,444 @@
+[
+ {
+  "id": "ZMN001",
+  "kategori": "zemin",
+  "ad": "Laminat parke gıcırdıyor",
+  "foto_ipuclari": [
+   "Laminat zeminde basınca hafif çöken bölge",
+   "Duvar dibinde süpürgelik ile parke arasında boşluk yok, parke duvara dayanmış",
+   "Videoda üstüne basınca gıcırtı"
+  ],
+  "benzer_arizalar": [
+   "ZMN003",
+   "ZMN008"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Talk pudrası",
+    "miktar": "1 kutu",
+    "not": "Birleşim yerlerine sürmek için",
+    "arama": "talk pudrası"
+   },
+   {
+    "ad": "Yumuşak fırça",
+    "miktar": "1 adet",
+    "not": "Pudrayı birleşim yerine itmek için",
+    "arama": "toz fırçası"
+   }
+  ],
+  "aletler": [
+   "Elektrik süpürgesi",
+   "Metre"
+  ],
+  "uyarilar": [
+   "Pudradan sonra zemin kayabilir; fazlasını mutlaka süpür ve sil.",
+   "Gıcırtı yerinde zemin belirgin çöküyorsa veya kabarıyorsa zorlamadan ustaya danış."
+  ],
+  "adimlar": [
+   "Gıcırdayan yeri bulmak için yavaşça yürü ve basınca ses gelen yeri işaretle.",
+   "Ağır mobilya parkeyi duvara sıkıştırıyor mu bak; varsa mobilyayı biraz kaydır.",
+   "Duvar dibinde süpürgeliğin altına bak; parke ile duvar arasında 8-10 mm boşluk olmalı.",
+   "Gıcırdayan yerin birleşim çizgilerine talk pudrası serp.",
+   "Pudrayı fırçayla çizgilerin içine doğru it.",
+   "Üstüne basarak gidip gel; pudra aralara girsin.",
+   "Fazla pudrayı süpürgeyle çek ve zemini nemli bezle sil."
+  ],
+  "ustaya_git": [
+   "Parke duvara dayanmışsa (genleşme payı yoksa)",
+   "Zemin basınca belirgin çöküyorsa",
+   "Parke kabarmış veya şişmişse"
+  ],
+  "kontrol": "İşaretlediğin yere basınca gıcırtı geçmiş veya çok azalmış ve zemin kaymıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN002",
+  "kategori": "zemin",
+  "ad": "Laminat parkede çizik",
+  "foto_ipuclari": [
+   "Laminat yüzeyinde ince veya derin çizgi",
+   "Çizikte açık renkli lif görünüyor",
+   "Sandalye ayağı veya mobilya altında aşınma"
+  ],
+  "benzer_arizalar": [
+   "ZMN008"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Laminat tamir kalemi veya tamir mumu",
+    "miktar": "1 takım",
+    "not": "Parkenin fotoğrafıyla en yakın rengi seç; iki renk alıp karıştırabilirsin",
+    "arama": "laminat tamir mumu"
+   },
+   {
+    "ad": "Mobilya keçesi",
+    "miktar": "1 paket",
+    "not": "Yeni çizik olmaması için ayaklara",
+    "arama": "mobilya keçe"
+   }
+  ],
+  "aletler": [
+   "Plastik spatula veya eski banka kartı",
+   "Yumuşak bez"
+  ],
+  "uyarilar": [
+   "Önce görünmeyen bir köşede rengi dene.",
+   "Metal bıçakla kazıma; yüzeyi daha çok çizersin."
+  ],
+  "adimlar": [
+   "Çiziği ve çevresini nemli bezle sil, kurusun.",
+   "İnce çizikte tamir kalemini çizginin üstünden bir kez geçir.",
+   "Derin çizikte tamir mumunu çiziğin içine bastırarak sür.",
+   "Taşan mumu plastik spatulayla tek yönde sıyır.",
+   "Kuru bezle yumuşakça parlat.",
+   "Renk açık kaldıysa biraz koyu renk mumla üstünü geçir ve tekrar sıyır.",
+   "Sandalye ve masa ayaklarına keçe yapıştır."
+  ],
+  "ustaya_git": [
+   "Çizik değil kopmuş parça veya kırık varsa (tek panel değişimi)",
+   "Parke sudan şişmişse"
+  ],
+  "kontrol": "Çizik uzaktan fark edilmiyor, elini gezdirince takılmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN003",
+  "kategori": "zemin",
+  "ad": "Laminat parke birleşim yeri açıldı",
+  "foto_ipuclari": [
+   "İki laminat panel arasında aralık",
+   "Aralıkta kir birikmiş",
+   "Panel kısa kenarından kaymış"
+  ],
+  "benzer_arizalar": [
+   "ZMN001",
+   "ZMN008"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Laminat montaj seti (çakma takozu ve çekme demiri)",
+    "miktar": "1 takım",
+    "not": "",
+    "arama": "laminat montaj seti"
+   }
+  ],
+  "aletler": [
+   "Lastik çekiç",
+   "Elektrik süpürgesi",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Takoza sert vurma; panelin dili kırılır.",
+   "Paneli doğrudan çekiçle vurma, hep takoz kullan."
+  ],
+  "adimlar": [
+   "Aralığın içindeki kiri diş fırçasıyla çıkar ve süpürgeyle çek.",
+   "Açılan panelin hangi yöne kaydığına bak.",
+   "Takozu panelin kenarına, aralığın tersi tarafına koy.",
+   "Takoza lastik çekiçle hafif hafif vurarak paneli aralığa doğru it.",
+   "Panel duvar dibindeyse çekme demirini panelin ucuna takıp demire vurarak çek.",
+   "Aralık kapanınca üstüne basarak panelin yerine oturduğunu kontrol et.",
+   "Aynı sırada başka aralık açıldıysa onu da aynı şekilde kapat."
+  ],
+  "ustaya_git": [
+   "Aralık kapatınca hemen geri açılıyorsa",
+   "Paneller kabarık veya sudan şişmişse",
+   "Birçok yerde birden aralık varsa (zemin nemli olabilir)"
+  ],
+  "kontrol": "Paneller arasında aralık kalmamış ve üstüne basınca panel oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN004",
+  "kategori": "zemin",
+  "ad": "Süpürgelik gevşek veya düştü",
+  "foto_ipuclari": [
+   "Duvardan ayrılmış veya yere düşmüş süpürgelik",
+   "Duvarda süpürgelik klipsleri veya eski vida delikleri",
+   "Süpürgelik köşe parçası çıkmış"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Süpürgelik klipsi",
+    "miktar": "her 40-50 cm'ye 1",
+    "not": "Klipsli PVC süpürgelikse; eskisini mağazaya götür",
+    "arama": "süpürgelik klipsi"
+   },
+   {
+    "ad": "Montaj yapıştırıcısı",
+    "miktar": "1 tüp",
+    "not": "MDF veya klipssiz süpürgelik için",
+    "arama": "montaj yapıştırıcısı"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Kablo ve boru dedektörü",
+   "Matkap ve 6 mm uç",
+   "Yıldız tornavida",
+   "Maskeleme bandı"
+  ],
+  "uyarilar": [
+   "Süpürgeliği duvara sabitle, parkeye değil; parke hareket edebilmeli.",
+   "Delmeden önce dedektörle kablo ve boru ara; prizlerin hizasını delme."
+  ],
+  "adimlar": [
+   "Gevşek süpürgeliği yavaşça çekip çıkar.",
+   "Duvardaki kırık klipsleri ve eski yapıştırıcıyı temizle.",
+   "Klipsliyse kırık klipslerin yerine yenisini vidala; delmeden önce dedektörü gezdir.",
+   "Süpürgeliği klipslerin üstüne hizala ve üstten bastırarak oturt.",
+   "Klipssizse süpürgeliğin arkasına zikzak şeklinde montaj yapıştırıcısı çek.",
+   "Süpürgeliği duvara bastır; alt kenarı parkeye değsin ama parkeye yapıştırıcı gelmesin.",
+   "Kuruyana kadar maskeleme bandıyla duvara tuttur.",
+   "Ertesi gün bandı sök, köşe ve uç parçalarını tak."
+  ],
+  "ustaya_git": [
+   "Duvar sıvası dökülüyor veya nemliyse",
+   "Süpürgeliğin arkasında kablo kanalı varsa ve kablolar görünüyorsa"
+  ],
+  "kontrol": "Süpürgelik duvara boşluksuz oturmuş, elle çekince oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN005",
+  "kategori": "zemin",
+  "ad": "Kapı eşiği (geçiş profili) gevşek veya değişecek",
+  "foto_ipuclari": [
+   "Kapı altında iki zemin arasındaki metal veya plastik şerit",
+   "Profil yerinden kalkmış, ucu havada",
+   "Vida başları dışarı çıkmış"
+  ],
+  "benzer_arizalar": [
+   "KPI011",
+   "KPI012"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Geçiş profili (alüminyum)",
+    "miktar": "1 adet",
+    "not": "Kapı genişliğini ölç; iki zemin aynı yükseklikte değilse kademeli profil al",
+    "arama": "alüminyum geçiş profili"
+   },
+   {
+    "ad": "Montaj yapıştırıcısı",
+    "miktar": "1 tüp",
+    "not": "Yerden ısıtma varsa vida yerine bunu kullan",
+    "arama": "montaj yapıştırıcısı"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Demir testeresi",
+   "Yıldız tornavida",
+   "Matkap ve 6 mm uç",
+   "Silikon tabancası"
+  ],
+  "uyarilar": [
+   "Yerden ısıtma varsa yere delik açma; borular şapın içindedir.",
+   "Profili parkeye vidalama; parke altında hareket edebilmeli."
+  ],
+  "adimlar": [
+   "Eski profilin vidalarını sola çevirip sök ve profili kaldır.",
+   "Altındaki tozu ve eski yapıştırıcıyı temizle.",
+   "Kapı açıklığının genişliğini ölç.",
+   "Yeni profili bu ölçüye göre işaretle ve demir testeresiyle kes; kesik kenarı eğeyle düzelt.",
+   "Vidalı modelde eski delikler uyuyorsa aynı delikleri kullan; uymuyorsa yeni delik aç ve dübel tak.",
+   "Yapıştırmalı modelde profilin altına iki ince şerit montaj yapıştırıcısı çek.",
+   "Profili iki zeminin birleşim çizgisini ortalayacak şekilde koy ve bastır veya vidala.",
+   "Kapıyı açıp kapat; profile sürtüyorsa kapının altına bak (Kapı alttan sürtüyor rehberi)."
+  ],
+  "ustaya_git": [
+   "Altındaki zemin kırık veya iki zemin arasında 1 cm'den büyük yükseklik farkı varsa",
+   "Yerden ısıtma var ve profil vidasız tutmuyorsa"
+  ],
+  "kontrol": "Profil oynamıyor, üstüne basınca ses yapmıyor ve kapı profile sürtmeden açılıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN006",
+  "kategori": "zemin",
+  "ad": "Zemin seramiğinde küçük kırık",
+  "foto_ipuclari": [
+   "Seramiğin kenarında veya yüzeyinde küçük çukur, kopmuş parça",
+   "Ağır bir şey düşmüş gibi ortası çökük nokta",
+   "Çatlak tek fayansta ve kısa"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Seramik tamir kiti (renkli dolgu)",
+    "miktar": "1 takım",
+    "not": "Fayansın fotoğrafıyla en yakın rengi seç",
+    "arama": "seramik tamir kiti"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "Çevredeki sağlam yüzeyi korumak için",
+    "arama": "maskeleme bandı"
+   }
+  ],
+  "aletler": [
+   "Plastik spatula",
+   "Eldiven",
+   "Alkollü bez",
+   "İnce zımpara (400 kum)"
+  ],
+  "uyarilar": [
+   "Tamir dolgusuyla çalışırken eldiven giy ve pencereyi aç.",
+   "Çok bölümlü kırıklar, oynayan veya boş ses veren fayans bu rehbere girmez."
+  ],
+  "adimlar": [
+   "Fayansa parmağınla vurarak dinle; boş ses geliyor veya fayans oynuyorsa dur.",
+   "Kırık yerdeki gevşek küçük parçaları çıkar, tozu süpür.",
+   "Kırığın çevresini alkollü bezle sil, kurusun.",
+   "Kırığın çevresini maskeleme bandıyla çerçevele.",
+   "Tamir dolgusunu kutudaki oranla karıştır.",
+   "Dolguyu spatulayla kırığa bastırarak doldur; yüzeyden çok az kabarık kalsın.",
+   "Kutuda yazan süre kadar kurumasını bekle, o sürede üstüne basma.",
+   "Kabarık yeri ince zımparayla hafifçe düzle ve bandı sök."
+  ],
+  "ustaya_git": [
+   "Fayans oynuyor veya boş ses veriyorsa",
+   "Birden fazla fayansta çatlak varsa veya çatlak büyüyorsa",
+   "Kırık yerden su sızıyorsa (banyo veya mutfak)"
+  ],
+  "kontrol": "Dolgu sertleşmiş, elini gezdirince çukur hissedilmiyor ve renk çevreye yakın.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN007",
+  "kategori": "zemin",
+  "ad": "Halı veya kilim kayıyor",
+  "foto_ipuclari": [
+   "Kilimin kenarı katlanmış veya kıvrılmış",
+   "Halı yerinden kaymış, mobilyadan uzaklaşmış",
+   "Parke veya seramik üstünde ince kilim"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Halı kaydırmaz file (parkeye uygun)",
+    "miktar": "halı boyutunda 1 adet",
+    "not": "Bazı lastik fileler parkede leke yapar; parkeye uygun yazanı al",
+    "arama": "halı kaydırmaz file"
+   },
+   {
+    "ad": "Halı köşe sabitleyici",
+    "miktar": "4 adet",
+    "not": "Kenar kıvrılıyorsa",
+    "arama": "halı köşe sabitleyici"
+   }
+  ],
+  "aletler": [
+   "Makas",
+   "Metre",
+   "Elektrik süpürgesi"
+  ],
+  "uyarilar": [
+   "Kayan halı özellikle yaşlılar ve çocuklar için düşme sebebidir; merdiven başına ince kilim koyma."
+  ],
+  "adimlar": [
+   "Halıyı kaldır ve altındaki zemini süpür, kuru bezle sil.",
+   "Halının boyunu ve enini ölç.",
+   "Kaydırmaz fileyi halıdan her yanda 2-3 cm küçük olacak şekilde makasla kes.",
+   "Fileyi zemine düz ser.",
+   "Halıyı filenin üstüne bir uçtan başlayarak yavaşça indir.",
+   "Kenarı kıvrılıyorsa köşelerin altına köşe sabitleyiciyi yapıştır.",
+   "Halının üstünde yürüyüp kaymadığını dene."
+  ],
+  "ustaya_git": [
+   "Duvardan duvara halı kabarmış veya gerilmesi gerekiyorsa",
+   "Kaydırmaz file koyduğun halde halı merdivende veya kapı önünde kayıyorsa"
+  ],
+  "kontrol": "Halının üstüne basınca kaymıyor, kenarlar düz duruyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ZMN008",
+  "kategori": "zemin",
+  "ad": "Su ile şişen tek laminat paneli değiştirme",
+  "foto_ipuclari": [
+   "Tek panelin kenarları kabarmış, yukarı kalkmış",
+   "Panel yüzeyinde dalgalanma veya renk açılması",
+   "Çiçek saksısı, buzdolabı veya bulaşık makinesi önünde şişme"
+  ],
+  "benzer_arizalar": [
+   "ZMN003",
+   "ZMN002"
+  ],
+  "zorluk": 3,
+  "sure_dk": 180,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Aynı model laminat panel",
+    "miktar": "1 adet (yedek varsa onu kullan)",
+    "not": "Bir parça götürüp renk ve kalınlığı eşleştir",
+    "arama": "laminat parke"
+   },
+   {
+    "ad": "Ahşap tutkalı D3 (suya dayanıklı)",
+    "miktar": "1 şişe",
+    "not": "Yeni paneli yerine sabitlemek için",
+    "arama": "ahşap tutkalı d3"
+   }
+  ],
+  "aletler": [
+   "Dalma testere veya daire testere (derinlik ayarlı)",
+   "Keski",
+   "Laminat montaj seti",
+   "Metre ve kalem",
+   "Koruyucu gözlük ve toz maskesi"
+  ],
+  "uyarilar": [
+   "Önce suyun nereden geldiğini bul ve onar; yoksa yeni panel de şişer.",
+   "Testerenin derinliğini panel kalınlığına ayarla; yerden ısıtma varsa ustaya git.",
+   "Testere kullanırken gözlük ve maske tak.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Su sızıntısının kaynağını bul ve durdur; zemin altı ıslaksa birkaç gün kurumasını bekle.",
+   "Panel duvar dibindeyse süpürgeliği sök ve o sırayı duvardan başlayarak tek tek kaldır; sonra 10. adıma geç.",
+   "Panel ortadaysa panelin her kenarından 3 cm içeride bir dikdörtgen çiz.",
+   "Testerenin derinliğini panel kalınlığına ayarla ve bu çizgilerden kes.",
+   "Ortadaki parçayı kaldır, kenarda kalan şeritleri keskiyle dikkatle içe doğru kırarak çıkar.",
+   "Çevredeki panellerin dil ve kanallarını temizle; onlara zarar verme.",
+   "Yeni panelin bir uzun ve bir kısa kenarındaki dili testereyle kes.",
+   "Kalan kanallardan birinin alt dudağını da kes; panel yukarıdan yerine inebilsin.",
+   "Çevredeki panellerin kenarlarına ince bir şerit tutkal sür.",
+   "Yeni paneli yerine oturt, taşan tutkalı hemen nemli bezle sil.",
+   "Panelin üstüne kitap gibi ağırlık koyup bir gece beklet."
+  ],
+  "ustaya_git": [
+   "Birden fazla panel şişmişse",
+   "Panelin altı ıslak ve küflüyse",
+   "Yerden ısıtma varsa",
+   "Su kaynağı duvar içinden geliyorsa"
+  ],
+  "kontrol": "Yeni panel çevresiyle aynı yükseklikte, aralık yok ve üstüne basınca oynamıyor.",
+  "riskli_yonlendirme": null
+ }
+]

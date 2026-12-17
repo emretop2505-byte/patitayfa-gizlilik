@@ -1,0 +1,935 @@
+[
+ {
+  "id": "ELK001",
+  "kategori": "elektrik",
+  "ad": "Yanmış ampul değişimi",
+  "foto_ipuclari": [
+   "Tavan veya duvar lambasında yanmayan ampul",
+   "Ampulün içi kararmış veya teli kopmuş",
+   "Duy ve lamba sağlam görünüyor"
+  ],
+  "benzer_arizalar": [
+   "ELK013",
+   "ELK002"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "LED ampul (aynı duy tipi)",
+    "miktar": "1 adet",
+    "not": "Kalın vidalı duy E27, ince vidalı duy E14'tür; eskisini mağazaya götür",
+    "arama": "LED ampul E27"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "İki basamaklı sağlam merdiven",
+   "Kuru bez"
+  ],
+  "uyarilar": [
+   "Lamba sıcaksa 10 dakika bekle.",
+   "Tabure veya sandalyeye çıkma; sağlam iki basamaklı merdiven kullan.",
+   "Islak elle çalışma.",
+   "Duyda yanık veya erime görürsen dur."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Lambanın anahtarını kapat.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Ampul sıcaksa 10 dakika bekle.",
+   "Merdivene çık ve ampulü saat yönünün tersine çevirerek çıkar.",
+   "Lambanın anahtarını aç. Kalemin ucunu duyun içindeki ortadaki metale değdir, parmağını kalemin arkasındaki metale koy.",
+   "Kalemin ışığı yanmıyorsa devam et. Yanıyorsa dur ve sigortayı yeniden kontrol et.",
+   "Anahtarı kapat. Yeni ampulü saat yönünde, oturana kadar çevir. Aşırı zorlama.",
+   "Merdivenden in, sigortayı yukarı kaldır ve lambayı yak."
+  ],
+  "ustaya_git": [
+   "Duyda yanık, kararma veya erime varsa",
+   "Ampul duyun içinde kırıldıysa",
+   "Yeni ampul de yanmıyor, titriyor veya çok çabuk bozuluyorsa"
+  ],
+  "kontrol": "Anahtarı açınca yeni ampul titremeden yanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK002",
+  "kategori": "elektrik",
+  "ad": "Sarkıt lambanın duyu değişimi",
+  "foto_ipuclari": [
+   "Tavandan kabloyla sarkan lambada kırık veya çatlak duy",
+   "Duy gevşek, ampul oturmuyor",
+   "Duyun plastiği sararmış veya kırılmış"
+  ],
+  "benzer_arizalar": [
+   "ELK001",
+   "ELK008"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "E27 duy",
+    "miktar": "1 adet",
+    "not": "Eski duy ince vidalıysa E14 duy al; kablo tutuculu olanı seç",
+    "arama": "E27 duy"
+   },
+   {
+    "ad": "LED ampul",
+    "miktar": "1 adet",
+    "not": "İsteğe bağlı; duy tipine uygun",
+    "arama": "LED ampul E27"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Küçük düz tornavida",
+   "Kablo soyma pensesi",
+   "İki basamaklı sağlam merdiven"
+  ],
+  "uyarilar": [
+   "Lamba sıcaksa 10 dakika bekle.",
+   "Kablolarda yanık, erime veya ufalanma görürsen dur.",
+   "Kablo rengi veya sayısı anlatılandan farklıysa dur.",
+   "Duy kapağı kapanmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Merdivene çık, ampulü ve abajuru çıkar. Duyun gövdesini çevirerek aç.",
+   "Lambanın anahtarını aç. Kalemi duydaki iki vidaya tek tek değdir. Işık yanmıyorsa devam et.",
+   "İki kablo görmelisin: kahverengi (faz) ve mavi (nötr). Farklı renk, üçüncü kablo veya gümüş renkli alüminyum tel görürsen dur.",
+   "Vidaları gevşet ve kabloları çıkar. Kablo uçları kararmışsa ucundan 1 cm kes ve 1 cm soy.",
+   "Kabloyu yeni duyun kapağından geçir.",
+   "Kahverengiyi duydaki L yazan vidaya, maviyi N yazan vidaya tak ve sıkıca vidala. Dışarıda çıplak tel kalmasın.",
+   "Duy kapağındaki kablo tutucuyu sık. Lambanın ağırlığı vidalara binmesin.",
+   "Duyu kapat, abajuru ve ampulü tak.",
+   "Merdivenden in, sigortayı kaldır ve lambayı yak."
+  ],
+  "ustaya_git": [
+   "Kablolarda yanık, erime veya ufalanan kılıf varsa",
+   "Üç veya daha fazla kablo varsa ya da renkler farklıysa",
+   "Lamba metal ve sarı-yeşil kablo varsa ama yeni duyda bağlanacak yer yoksa",
+   "Kablo tavanın içinden değişmesi gerekiyorsa"
+  ],
+  "kontrol": "Ampul sıkıca oturuyor, lamba yanıyor ve duy oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK003",
+  "kategori": "elektrik",
+  "ad": "Priz ön kapağı kırık veya çatlak",
+  "foto_ipuclari": [
+   "Prizin plastik ön kapağı çatlak veya parçası kopmuş",
+   "Kapak sağlam yerinde durmuyor",
+   "Plastikte yanık veya kararma yok"
+  ],
+  "benzer_arizalar": [
+   "ELK004",
+   "ELK005",
+   "ELK007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Priz ön kapağı (aynı seri)",
+    "miktar": "1 adet",
+    "not": "Eski kapağı mağazaya götür; aynısı yoksa komple priz al (ELK005)",
+    "arama": "priz kapağı"
+   },
+   {
+    "ad": "Topraklı priz",
+    "miktar": "1 adet",
+    "not": "Sadece aynı kapak bulunamazsa",
+    "arama": "topraklı priz sıva altı"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Düz tornavida",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Islak elle çalışma.",
+   "Prizin içinde yanık, erime veya kararma görürsen dur.",
+   "Kapak takılmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Kalemi prizin iki deliğine tek tek sok, parmağını kalemin arkasına koy. Işık yanmıyorsa devam et.",
+   "Kapağın ortasındaki vidayı sök ve kırık kapağı çıkar.",
+   "Prizin içine bak. Yanık, erime veya kararma varsa dur.",
+   "Yeni kapağı yerine oturt ve vidasını sık. Fazla sıkma; plastik çatlar.",
+   "Sigortayı kaldır ve prize bir lamba takıp dene."
+  ],
+  "ustaya_git": [
+   "Kapakta veya prizin içinde yanık, kararma veya erime varsa",
+   "Priz duvardan dışarı çıkıyorsa (ELK004'e bak)",
+   "Kapak takılırken kıvılcım veya çıtırtı olduysa"
+  ],
+  "kontrol": "Kapak düz ve sağlam duruyor. Prize takılan lamba yanıyor.",
+  "riskli_yonlendirme": "RSK005"
+ },
+ {
+  "id": "ELK004",
+  "kategori": "elektrik",
+  "ad": "Priz gevşek; duvardan dışarı çıkıyor",
+  "foto_ipuclari": [
+   "Priz duvardan öne doğru çıkmış",
+   "Fiş takınca priz yerinden oynuyor",
+   "Prizin kenarında boşluk var"
+  ],
+  "benzer_arizalar": [
+   "ELK003",
+   "ELK005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Topraklı priz",
+    "miktar": "1 adet",
+    "not": "Sadece pençeleri kırıksa; aynı tip olsun (ELK005)",
+    "arama": "topraklı priz sıva altı"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Düz tornavida",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Islak elle çalışma.",
+   "Kablolarda yanık, erime veya ufalanma görürsen dur.",
+   "Kablo rengi veya sayısı anlatılandan farklıysa dur.",
+   "Kapak takılmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Kalemi prizin iki deliğine tek tek sok. Işık yanmıyorsa devam et.",
+   "Ön kapağın vidasını sök ve kapağı çıkar.",
+   "Prizin yanlarındaki pençe vidalarını gör. Kabloları çekmeden prizi biraz öne al ve kablolara bak.",
+   "Genelde 3 kablo görürsün: kahverengi, siyah veya gri (faz), mavi (nötr), sarı-yeşil (toprak). Bazen her yuvada ikişer kablo olur. Başka bir şey görürsen dur.",
+   "Kabloların vidalarını tornavidayla hafifçe sık. Kabloyu çekince yerinden çıkmasın.",
+   "Prizi duvardaki kutuya düz it.",
+   "Pençe vidalarını sırayla, biraz biraz sık. Pençeler açılır ve kutuyu tutar. Prizin vida delikleri varsa kutuya vidala.",
+   "Kapağı tak, sigortayı kaldır ve prize bir lamba takıp dene."
+  ],
+  "ustaya_git": [
+   "Duvardaki plastik kutu kırık veya kendisi duvardan oynuyorsa",
+   "Kablolarda yanık, erime veya ufalanma varsa",
+   "Alüminyum (gümüş renkli) tel görürsen",
+   "Pençeler sıkınca bile priz oynuyorsa"
+  ],
+  "kontrol": "Fiş takıp çıkarınca priz yerinden oynamıyor ve lamba yanıyor.",
+  "riskli_yonlendirme": "RSK005"
+ },
+ {
+  "id": "ELK005",
+  "kategori": "elektrik",
+  "ad": "Priz değişimi (aynı tip; mevcut kablolar)",
+  "foto_ipuclari": [
+   "Eski, sararmış veya fişi tutmayan priz",
+   "Prizin delikleri gevşemiş",
+   "Prizde yanık izi yok"
+  ],
+  "benzer_arizalar": [
+   "ELK003",
+   "ELK004"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Topraklı priz (aynı tip)",
+    "miktar": "1 adet",
+    "not": "Sıva altı veya sıva üstü olduğuna bak; eskisinin aynısını al",
+    "arama": "topraklı priz sıva altı"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Düz tornavida",
+   "Yıldız tornavida",
+   "Telefon (fotoğraf için)"
+  ],
+  "uyarilar": [
+   "Islak elle çalışma.",
+   "Kablolarda yanık, erime veya ufalanma görürsen dur.",
+   "Kablo rengi veya sayısı anlatılandan farklıysa ya da toprak kablosu yoksa dur.",
+   "Kapak takılmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Kalemi prizin iki deliğine tek tek sok. Işık yanmıyorsa devam et.",
+   "Kapağı ve pençe vidalarını sök, prizi yavaşça öne çek.",
+   "Kalemi her kablonun vidasına tek tek değdir. Hiçbirinde ışık yanmamalı.",
+   "Kabloların fotoğrafını çek. Genelde 3 kablo vardır: kahverengi, siyah veya gri (faz), mavi (nötr), sarı-yeşil (toprak). Her yuvada ikişer kablo da olabilir. Başka bir şey görürsen dur.",
+   "Vidaları gevşet ve kabloları eski prizden çıkar.",
+   "Sarı-yeşili yeni prizde toprak işaretli (⏚) yuvaya, faz ve nötrü diğer iki yuvaya fotoğraftaki gibi tak.",
+   "Her vidayı sık ve her kabloyu hafifçe çek. Çıkmamalı, dışarıda çıplak tel kalmamalı.",
+   "Kabloları kıvırarak kutuya yerleştir, prizi düz it ve pençe vidalarını sırayla sık.",
+   "Kapağı tak, sigortayı kaldır ve prize bir lamba takıp dene."
+  ],
+  "ustaya_git": [
+   "Kablolarda yanık, erime veya ufalanan kılıf varsa",
+   "Sarı-yeşil toprak kablosu yoksa",
+   "Alüminyum (gümüş renkli) tel veya anlatılandan farklı renk ya da sayıda kablo varsa",
+   "Duvardaki kutu kırıksa veya kablolar çok kısaysa"
+  ],
+  "kontrol": "Priz sağlam duruyor, fiş sıkı oturuyor ve takılan lamba yanıyor.",
+  "riskli_yonlendirme": "RSK005"
+ },
+ {
+  "id": "ELK006",
+  "kategori": "elektrik",
+  "ad": "Tekli lamba anahtarı değişimi",
+  "foto_ipuclari": [
+   "Tek tuşlu lamba anahtarı basınca takılıyor veya yerine dönmüyor",
+   "Anahtar bazen yakıp bazen yakmıyor",
+   "Tuş çatlak veya gevşek"
+  ],
+  "benzer_arizalar": [
+   "ELK007",
+   "ELK001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Tekli anahtar (aynı tip)",
+    "miktar": "1 adet",
+    "not": "Sıva altı veya sıva üstü olduğuna bak; eskisinin aynısını al",
+    "arama": "tekli anahtar sıva altı"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Düz tornavida",
+   "Yıldız tornavida",
+   "Telefon (fotoğraf için)"
+  ],
+  "uyarilar": [
+   "Islak elle çalışma.",
+   "Kablolarda yanık, erime veya ufalanma görürsen dur.",
+   "İkiden fazla kablo varsa dur.",
+   "Kapak takılmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Tuşu ve kapağı çıkar, pençe vidalarını gevşet ve anahtarı yavaşça öne çek.",
+   "Anahtarı bir açık bir kapalı konuma getir. Her konumda kalemi iki kablonun vidasına değdir. Hiçbirinde ışık yanmamalı.",
+   "İki kablo görmelisin; genelde kahverengi, siyah veya gri olur. Üç veya daha fazla kablo varsa dur.",
+   "Kabloların hangi yuvada olduğunun fotoğrafını çek.",
+   "Vidaları gevşet ve kabloları çıkar.",
+   "Kabloları yeni anahtarda aynı yuvalara tak ve vidaları sık. Her kabloyu hafifçe çekip kontrol et.",
+   "Anahtarı kutuya düz it, pençe vidalarını sırayla sık.",
+   "Kapağı ve tuşu tak, sigortayı kaldır ve lambayı dene."
+  ],
+  "ustaya_git": [
+   "Kablolarda yanık, erime veya ufalanan kılıf varsa",
+   "Üç veya daha fazla kablo varsa (iki yerden yakılan lamba olabilir)",
+   "Alüminyum (gümüş renkli) tel görürsen",
+   "Yeni anahtarla da lamba yanmıyorsa"
+  ],
+  "kontrol": "Tuşa basınca lamba her seferinde yanıp sönüyor ve anahtar oynamıyor.",
+  "riskli_yonlendirme": "RSK005"
+ },
+ {
+  "id": "ELK007",
+  "kategori": "elektrik",
+  "ad": "Lamba anahtarının kapağı kırık",
+  "foto_ipuclari": [
+   "Anahtarın çerçevesi veya tuşu çatlak",
+   "Kapağın bir parçası kopmuş, içi görünüyor",
+   "Plastikte yanık veya kararma yok"
+  ],
+  "benzer_arizalar": [
+   "ELK006",
+   "ELK003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Anahtar kapağı ve tuşu (aynı seri)",
+    "miktar": "1 adet",
+    "not": "Eski kapağı mağazaya götür; aynısı yoksa komple anahtar al (ELK006)",
+    "arama": "anahtar kapağı"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Düz tornavida",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Islak elle çalışma.",
+   "Anahtarın içinde yanık, erime veya kararma görürsen dur.",
+   "Kapak takılmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Kırık tuşu düz tornavidayla kenarından hafifçe kaldırıp çıkar.",
+   "Kalemi anahtarın görünen vidalarına değdir. Işık yanmıyorsa devam et.",
+   "Çerçeve vidalıysa vidaları sök ve kırık çerçeveyi çıkar.",
+   "İçeriye bak. Yanık, erime veya kararma varsa dur.",
+   "Yeni çerçeveyi yerleştir, vidala ve tuşu yerine bastırarak tak.",
+   "Sigortayı kaldır ve lambayı dene."
+  ],
+  "ustaya_git": [
+   "Kapakta veya içeride yanık, kararma veya erime varsa",
+   "Anahtarın kendisi de oynuyor veya bozuksa (ELK006'ya bak)",
+   "Kapak takılırken kıvılcım veya çıtırtı olduysa"
+  ],
+  "kontrol": "Kapak düz ve sağlam, tuşa basınca lamba yanıp sönüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK008",
+  "kategori": "elektrik",
+  "ad": "Tavan lambası veya avize takma (mevcut kablo ucuna)",
+  "foto_ipuclari": [
+   "Tavandan sarkan açık kablo uçları",
+   "Tavanda kanca veya eski lambanın askı plakası",
+   "Yanında takılmayı bekleyen yeni lamba veya avize"
+  ],
+  "benzer_arizalar": [
+   "ELK009",
+   "ELK002"
+  ],
+  "zorluk": 3,
+  "sure_dk": 75,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "Klemens (3'lü, yaylı veya vidalı)",
+    "miktar": "1 adet",
+    "not": "Lambanın kutusundan çıkmıyorsa al",
+    "arama": "yaylı klemens"
+   },
+   {
+    "ad": "Tavan kancası veya askı plakası için dübel ve vida",
+    "miktar": "1 set",
+    "not": "Lambanın ağırlığına uygun olsun; ağır avizede sağlam tavan kancası şart",
+    "arama": "tavan kancası dübel"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Matkap",
+   "Tornavida seti",
+   "İki basamaklı sağlam merdiven"
+  ],
+  "uyarilar": [
+   "Lambayı kablolarından asma; ağırlığı kanca veya plaka taşımalı.",
+   "Kablolarda yanık, erime veya ufalanma görürsen dur.",
+   "Kablo rengi veya sayısı anlatılandan farklıysa dur.",
+   "Avizeyi tek başına kaldırma; biri tutsun."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Lambanın anahtarını aç. Merdivene çık ve kalemi tavandaki her kablonun ucuna değdir. Işık yanmıyorsa devam et.",
+   "Kablolara bak: kahverengi, siyah veya gri (faz), mavi (nötr), sarı-yeşil (toprak). Başka renk veya fazla kablo varsa dur.",
+   "Delik açman gerekecekse şarjlı matkap kullan veya matkabı başka bir sigortaya bağlı odanın prizinden uzatmayla çalıştır.",
+   "Askıyı hazırla. Sağlam kanca varsa onu kullan. Yoksa plakayı tavana tut, delikleri işaretle, kablonun çıktığı yerin tam hizasından değil en az 5 cm yanından del, dübel ve vidayla tak.",
+   "Yardımcın lambayı tutsun veya lambayı kancaya as.",
+   "Klemense kahverengiyi kahverengiyle (veya tavandaki siyah ya da gri ile), maviyi maviyle, sarı-yeşili sarı-yeşille bağla.",
+   "Her kabloyu hafifçe çek. Yerinden çıkmamalı, dışarıda çıplak tel kalmamalı.",
+   "Klemensi ve kabloları lambanın kapağının içine yerleştir ve kapağı tavana sabitle.",
+   "Ampulleri tak, merdivenden in, sigortayı kaldır ve lambayı dene."
+  ],
+  "ustaya_git": [
+   "Tavanda hazır kablo ucu yoksa",
+   "Lamba metalse ve tavanda sarı-yeşil toprak kablosu yoksa",
+   "Avize ağırsa ve tavanda sağlam kanca yoksa ya da tavan alçıpansa",
+   "Kablolarda yanık, ufalanma, alüminyum tel veya farklı renk ve sayıda kablo varsa"
+  ],
+  "kontrol": "Lamba sağlam asılı, hafifçe çekince oynamıyor ve anahtarla yanıp sönüyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK009",
+  "kategori": "elektrik",
+  "ad": "Floresan veya LED armatür değişimi",
+  "foto_ipuclari": [
+   "Tavanda veya duvarda uzun floresan armatür",
+   "Armatür titreyerek yanıyor veya hiç yanmıyor",
+   "Armatürün kapağı sararmış veya kırık"
+  ],
+  "benzer_arizalar": [
+   "ELK008",
+   "ELK001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "LED armatür",
+    "miktar": "1 adet",
+    "not": "Eskisiyle aynı boyda olsun, banyo veya balkon için su geçirmez (IP65) olanı seç",
+    "arama": "LED armatür"
+   },
+   {
+    "ad": "Klemens",
+    "miktar": "1 adet",
+    "not": "Armatürde bağlantı yeri yoksa",
+    "arama": "yaylı klemens"
+   },
+   {
+    "ad": "Dübel ve vida",
+    "miktar": "1 set",
+    "not": "Yeni delikler gerekirse",
+    "arama": "dübel vida seti"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Tornavida seti",
+   "Matkap",
+   "İki basamaklı sağlam merdiven"
+  ],
+  "uyarilar": [
+   "Floresan tüpü kırma; içinde cıva var. Tüpü toplama noktasına götür.",
+   "Kablolarda yanık, erime veya ufalanma görürsen dur.",
+   "Kablo rengi veya sayısı anlatılandan farklıysa dur.",
+   "Kapak takılmadan sigortayı açma."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Merdivene çık. Armatürün kapağını aç ve floresan tüpü çeyrek tur çevirerek dikkatle çıkar.",
+   "Armatürün içindeki bağlantı yerini bul. Lambanın anahtarını aç ve kalemi her kabloya değdir. Işık yanmıyorsa devam et.",
+   "Kablolara bak: kahverengi, siyah veya gri (faz), mavi (nötr), sarı-yeşil (toprak). Başka bir şey görürsen dur.",
+   "Kabloların fotoğrafını çek, vidaları gevşet ve kabloları çıkar.",
+   "Eski armatürün vidalarını sök ve armatürü indir.",
+   "Yeni armatürü yerine tut. Delikler uymazsa yenilerini kablonun çıktığı yerden uzakta, şarjlı matkapla veya başka odanın prizine bağlı matkapla del ve dübel tak.",
+   "Kabloları yeni armatürün bağlantı yerine renk renk tak: faz L'ye, mavi N'ye, sarı-yeşil toprak işaretine (⏚). Hafifçe çekip kontrol et.",
+   "Armatürü vidala ve kapağını kapat.",
+   "Merdivenden in, sigortayı kaldır ve lambayı dene."
+  ],
+  "ustaya_git": [
+   "Kablolarda yanık, erime veya ufalanan kılıf varsa",
+   "Alüminyum tel veya anlatılandan farklı renk ya da sayıda kablo varsa",
+   "Metal armatürde toprak kablosu yoksa",
+   "Yeni armatür de yanmıyorsa"
+  ],
+  "kontrol": "Yeni armatür sağlam duruyor ve anahtarla titremeden yanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK010",
+  "kategori": "elektrik",
+  "ad": "Cihaz kablosundaki fişin değişimi",
+  "foto_ipuclari": [
+   "Cihazın fişi kırık veya çatlak",
+   "Fişin kablo girişinde kablo ezilmiş veya bükülmüş",
+   "Fiş sallanıyor, cihaz bazen çalışıp bazen kesiliyor"
+  ],
+  "benzer_arizalar": [
+   "ELK011"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Topraklı fiş (16 A)",
+    "miktar": "1 adet",
+    "not": "Kablo kalınlığına uygun olsun; kablo tutuculu olanı seç",
+    "arama": "topraklı fiş"
+   },
+   {
+    "ad": "Kablo yüksüğü",
+    "miktar": "3 adet",
+    "not": "İsteğe bağlı; ince telli kablo uçlarını toplar",
+    "arama": "kablo yüksüğü"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Kablo soyma pensesi",
+   "Yan keski",
+   "Küçük tornavida"
+  ],
+  "uyarilar": [
+   "İşe başlamadan cihazın fişini prizden çek.",
+   "Kablonun kendisi de yırtık veya erimişse fiş değiştirme; kablo değişmeli.",
+   "Fişin içinde dışarıda çıplak tel kalmasın."
+  ],
+  "adimlar": [
+   "Cihazın fişini prizden çek ve cihazı kapat.",
+   "Yan keskiyle eski fişi kes. Kablonun ezilmiş kısmını da kes.",
+   "Yeni fişin vidasını sök ve içini aç. Kabloyu fişin kapağından geçir.",
+   "Kablonun dış kılıfını 3-4 cm soy. İçteki kablolara zarar verme.",
+   "İçteki her kablonun ucundan 1 cm soy ve telleri bük. Yüksük varsa tak ve pensele sık.",
+   "Sarı-yeşili toprak işaretli (⏚) vidaya bağla. Kahverengiyi ve maviyi diğer iki vidaya bağla.",
+   "Vidaları sık. Her kabloyu hafifçe çek; çıkmamalı.",
+   "Dış kılıfın fişin içinde olduğundan emin ol ve kablo tutucuyu kılıfın üstünden sık.",
+   "Fişi kapat ve vidasını sık.",
+   "Fişi prize tak ve cihazı çalıştır."
+  ],
+  "ustaya_git": [
+   "Kablo cihazın içine yakın yerden hasarlıysa",
+   "Priz de kararmış veya erimişse",
+   "Cihaz yeni fişle de çalışmıyor veya ısınıyorsa",
+   "Kabloda farklı renkler varsa veya cihaz 3 fazlı ise"
+  ],
+  "kontrol": "Fiş sağlam, kablo fişe sıkı giriyor ve cihaz kesilmeden çalışıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK011",
+  "kategori": "elektrik",
+  "ad": "Uzatma kablosu veya grup priz hasarlı",
+  "foto_ipuclari": [
+   "Uzatma kablosunun kılıfı yırtık veya içindeki teller görünüyor",
+   "Grup priz çatlak, kararmış veya erimiş",
+   "Kablo üstüne bant sarılmış"
+  ],
+  "benzer_arizalar": [
+   "ELK010",
+   "ELK016"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Topraklı grup priz (anahtarlı, akım korumalı)",
+    "miktar": "1 adet",
+    "not": "TSE veya CE işaretli ve topraklı olsun",
+    "arama": "topraklı grup priz"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Makas veya yan keski"
+  ],
+  "uyarilar": [
+   "Hasarlı uzatma kablosunu bantla tamir etme; at ve yenisini al.",
+   "Hasarlı kabloya dokunmadan önce fişini duvardan çek.",
+   "Isıtıcı, su ısıtıcı, ütü gibi güçlü cihazları aynı grup prize birlikte takma.",
+   "Grup prizleri birbirine ekleme."
+  ],
+  "adimlar": [
+   "Uzatma kablosunun fişini duvardaki prizden çek. Kabloya dokunmadan önce fişi çek.",
+   "Uzatmaya takılı cihazların fişlerini çıkar.",
+   "Duvardaki prize bak. Kararma veya erime varsa o prizi kullanma.",
+   "Hasarlı uzatmanın kablosunu fişin hemen yanından makasla kes. Böylece kimse yeniden kullanmaz.",
+   "Eski uzatmayı elektronik atık kutusuna at.",
+   "Yeni grup prizi al ve üstünde yazan en yüksek gücü oku.",
+   "Yeni grup prizi kablosu ezilmeyecek, kapı veya mobilya altında kalmayacak bir yere koy.",
+   "Cihazları tak. Toplam güç yazan sınırı geçmesin.",
+   "Makaralı uzatma kullanıyorsan kabloyu makaradan tamamen aç; sarılı kablo ısınır."
+  ],
+  "ustaya_git": [
+   "Duvardaki priz de kararmış, erimiş veya ısınıyorsa",
+   "Fişi çekerken kıvılcım veya yanık kokusu olduysa",
+   "Sigorta atıyorsa (ELK016'ya bak)"
+  ],
+  "kontrol": "Eski kablo atıldı. Yeni grup priz ısınmadan çalışıyor ve kablosu ezilmeyen bir yerde.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK012",
+  "kategori": "elektrik",
+  "ad": "Kablosuz kapı zili takma",
+  "foto_ipuclari": [
+   "Kapının yanında zil düğmesi yok veya bozuk",
+   "Kutusunda düğme ve ayrı bir zil hoparlörü olan kablosuz zil seti",
+   "Kapı yanında yapıştırma veya vidalama için düz bir yüzey"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Kablosuz kapı zili seti",
+    "miktar": "1 set",
+    "not": "Düğmesi pilli olsun; hoparlörü prize takılan veya pilli olabilir",
+    "arama": "kablosuz kapı zili"
+   },
+   {
+    "ad": "Pil",
+    "miktar": "Kutusunda yazan kadar",
+    "not": "Kutudan çıkmıyorsa; boyutunu kutudan oku",
+    "arama": "alkalin pil"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Yıldız tornavida",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Eski kablolu zilin kablolarına dokunma; sökülecekse elektrikçi çağır.",
+   "Bina dış cephesine delik açma.",
+   "Kiradaysan delik açmadan önce ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Kutudan çıkan pilleri düğmeye ve gerekiyorsa hoparlöre tak.",
+   "Hoparlör prize takılan tipteyse kapıya yakın bir prize tak.",
+   "Düğmeye bas ve hoparlörün çaldığını gör. Çalmazsa kılavuzdaki eşleştirme adımlarını yap.",
+   "Düğmeyi kapının yanında takacağın yere tut ve hoparlörün hâlâ çaldığını dene.",
+   "Takacağın yüzeyi bezle sil ve kurumasını bekle.",
+   "Düğmeyi kutudan çıkan çift taraflı bantla yapıştır veya vidalarıyla tak.",
+   "İstersen kılavuzdan zil sesini ve ses seviyesini seç."
+  ],
+  "ustaya_git": [
+   "Eski kablolu zil sökülecek veya kablolarına dokunulacaksa",
+   "Zil kapısı bina ortak alanında ve yönetim izni gerekiyorsa"
+  ],
+  "kontrol": "Düğmeye basınca içeride zil her seferinde çalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK013",
+  "kategori": "elektrik",
+  "ad": "Spot lamba ampulü (GU10) değişimi",
+  "foto_ipuclari": [
+   "Tavandaki gömme spotlardan biri yanmıyor",
+   "Spot ampulünün arkasında iki kalın, uçları geniş pim",
+   "Ampul camı kararmış"
+  ],
+  "benzer_arizalar": [
+   "ELK001"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [
+   {
+    "ad": "LED spot ampul GU10",
+    "miktar": "1 adet",
+    "not": "Eskisini mağazaya götür; ince pimli ise MR16 alınmalı. Dimmer varsa 'dim edilebilir' olanı al",
+    "arama": "GU10 LED ampul"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "İki basamaklı sağlam merdiven",
+   "Vantuz (isteğe bağlı)"
+  ],
+  "uyarilar": [
+   "Spot sıcaksa 10 dakika bekle; halojen spotlar çok ısınır.",
+   "Tabure yerine sağlam iki basamaklı merdiven kullan.",
+   "Duyda yanık veya erime görürsen dur."
+  ],
+  "adimlar": [
+   "Kontrol kalemini çalışan bir prizde dene. Işığı yanıyorsa kalem sağlam.",
+   "Lambanın anahtarını kapat.",
+   "Sigorta kutusunda bu odanın sigortasını aşağı indir. Hangisi olduğunu bilmiyorsan ana şalteri indir.",
+   "Evdekilere 'Elektrikle çalışıyorum, sigortaya dokunmayın' de.",
+   "Spot sıcaksa 10 dakika bekle.",
+   "Merdivene çık. Ampulü tutan yaylı halka varsa uçlarını sıkıp halkayı çıkar.",
+   "Ampulü hafifçe it ve saat yönünün tersine çeyrek tur çevirip çek. Kaygansa vantuz kullan.",
+   "Lambanın anahtarını aç. Kalemi duydaki iki yuvaya tek tek değdir. Işık yanmıyorsa devam et.",
+   "Anahtarı kapat. Yeni ampulün pimlerini yuvalara oturt, it ve saat yönünde çeyrek tur çevir.",
+   "Halkayı geri tak, merdivenden in, sigortayı kaldır ve lambayı yak."
+  ],
+  "ustaya_git": [
+   "Duyda yanık, kararma veya erime varsa",
+   "Duy tavanın içine düştüyse veya kabloları kopmuşsa",
+   "Yeni ampul de yanmıyorsa veya spotlar sık sık bozuluyorsa"
+  ],
+  "kontrol": "Anahtarı açınca yeni spot titremeden yanıyor ve ampul sıkı oturuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK014",
+  "kategori": "elektrik",
+  "ad": "Duman dedektörü takma ve pil değişimi",
+  "foto_ipuclari": [
+   "Tavanda yuvarlak, beyaz duman dedektörü",
+   "Dedektör kısa aralıklarla bip sesi veriyor",
+   "Yeni dedektör kutusu"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duman dedektörü (pilli)",
+    "miktar": "1 adet",
+    "not": "Takılacaksa; uzun ömürlü pilli olanı seç",
+    "arama": "duman dedektörü"
+   },
+   {
+    "ad": "Pil (dedektörün istediği tip)",
+    "miktar": "1 adet",
+    "not": "Genelde 9 V veya AA; tipini dedektörün içinden oku",
+    "arama": "9V pil"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Matkap",
+   "Yıldız tornavida",
+   "İki basamaklı sağlam merdiven"
+  ],
+  "uyarilar": [
+   "Tabure yerine sağlam iki basamaklı merdiven kullan.",
+   "Duvar veya tavanda deleceğin yerin altında priz veya lamba kablosu olmasın.",
+   "Doğalgaz kullanan evde ayrıca karbonmonoksit dedektörü önerilir."
+  ],
+  "adimlar": [
+   "Yeri seç: tavanın ortası, duvardan en az 30 cm uzak. Mutfak ve banyonun içine değil, koridora veya odaya tak.",
+   "Klimanın veya pencerenin hemen önüne takma; hava akımı dumanı uzaklaştırır.",
+   "Dedektörün taban plakasını çevirip gövdeden ayır.",
+   "Merdivene çık, plakayı tavana tut ve delik yerlerini işaretle. Lamba kablosunun geçtiği hizadan uzak dur.",
+   "Delikleri del, dübelleri tak ve plakayı vidala.",
+   "Pili dedektöre artı ve eksi işaretlerine dikkat ederek tak.",
+   "Dedektörü plakaya oturt ve tık sesi gelene kadar çevir.",
+   "Test düğmesine bas. Yüksek sesli alarm çalmalı.",
+   "Pil değişiminde dedektörü çevirip indir, eski pili çıkar, yenisini tak ve test düğmesine bas.",
+   "Her ay bir kez test düğmesine bas."
+  ],
+  "ustaya_git": [
+   "Dedektör kablolu (230 V'a bağlı) ise",
+   "Tavan 2 basamaklı merdivenle ulaşılamayacak kadar yüksekse",
+   "Yeni pille de bip sesi sürüyorsa dedektörün ömrü dolmuştur; yenisini al"
+  ],
+  "kontrol": "Test düğmesine basınca yüksek sesli alarm çalıyor ve bip sesi kesildi.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK015",
+  "kategori": "elektrik",
+  "ad": "Açıktaki kabloları yapışkanlı kablo kanalıyla toplama",
+  "foto_ipuclari": [
+   "Duvar boyunca veya yerde dağınık uzanan cihaz kabloları",
+   "Televizyon veya masa arkasında karışık kablolar",
+   "Kapı önünden geçen, takılıp düşmeye sebep olabilecek kablo"
+  ],
+  "benzer_arizalar": [
+   "ELK011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Yapışkanlı kablo kanalı",
+    "miktar": "Ölçtüğün uzunluk kadar",
+    "not": "Kabloların hepsinin sığacağı genişlikte olsun",
+    "arama": "yapışkanlı kablo kanalı"
+   },
+   {
+    "ad": "Kanal köşe ve dirsek parçası",
+    "miktar": "Gerektiği kadar",
+    "not": "Köşelerde kablo bükülmesin",
+    "arama": "kablo kanalı dirsek"
+   },
+   {
+    "ad": "İzopropil alkol",
+    "miktar": "1 küçük şişe",
+    "not": "Bantın iyi yapışması için",
+    "arama": "izopropil alkol"
+   }
+  ],
+  "aletler": [
+   "Kontrol kalemi",
+   "Metre",
+   "Demir testeresi veya kanal makası",
+   "Temiz bez"
+  ],
+  "uyarilar": [
+   "Kabloların üstüne çivi, zımba veya vida çakma.",
+   "Duvardaki prizleri ve kutuları açma; bu iş sadece açıktaki cihaz kablolarını toplar.",
+   "Isıtıcı ve fırın gibi güçlü cihaz kablolarını sıkı demet yapma; ısınabilir."
+  ],
+  "adimlar": [
+   "Kanala koyacağın kabloların cihazlarını kapat ve fişlerini çek.",
+   "Kanalın geçeceği yolu metreyle ölç.",
+   "Kanalı ölçtüğün boyda testereyle kes ve kenarlarını bezle sil.",
+   "Duvarı alkollü bezle sil ve kurumasını bekle.",
+   "Kanalın kapağını aç, arkasındaki bandın kağıdını soy ve kanalı duvara bastırarak yapıştır.",
+   "Köşelere dirsek parçalarını tak.",
+   "Kabloları kanalın içine düz yerleştir. Kablolar gergin olmasın.",
+   "Kapağı uçtan başlayarak bastırıp kapat.",
+   "Fişleri tak ve cihazları çalıştır."
+  ],
+  "ustaya_git": [
+   "Kablolar duvarın içinden geçirilmek isteniyorsa",
+   "Kablolardan birinin kılıfı yırtık veya erimişse (ELK011'e bak)",
+   "Yeni priz eklenmesi gerekiyorsa"
+  ],
+  "kontrol": "Kablolar kanalın içinde, kapak kapalı. Yerde takılacak kablo kalmadı ve cihazlar çalışıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "ELK016",
+  "kategori": "elektrik",
+  "ad": "Sigorta attı (sadece şalteri kaldırma ve sebebi bulma)",
+  "foto_ipuclari": [
+   "Sigorta kutusunda bir şalter aşağıda, diğerleri yukarıda",
+   "Kaçak akım rölesinin şalteri inmiş",
+   "Evin bir bölümünde elektrik yok"
+  ],
+  "benzer_arizalar": [
+   "ELK011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "elektrik_kapat",
+  "malzemeler": [],
+  "aletler": [
+   "Kontrol kalemi",
+   "El feneri veya telefon ışığı"
+  ],
+  "uyarilar": [
+   "Sigorta kutusunun vidalı kapağını asla açma; şalterlere sadece önden dokun.",
+   "Şalteri sadece bir kez kaldır; elinle yukarıda tutma, bantla sabitleme.",
+   "Yanık kokusu, duman, ıslanmış priz varsa şalteri kaldırma.",
+   "Islak elle veya ıslak zeminde sigorta kutusuna dokunma."
+  ],
+  "adimlar": [
+   "El fenerini al. Elinin ve ayağının altının kuru olduğundan emin ol.",
+   "Yanık kokusu, duman veya ıslanmış bir priz var mı bak. Varsa hiçbir şeye dokunma ve elektrikçi çağır.",
+   "Elektrik gittiğinde hangi cihazların çalıştığını düşün: su ısıtıcı, fırın, çamaşır makinesi, ısıtıcı gibi.",
+   "Bu cihazların fişlerini prizden çek.",
+   "Sigorta kutusunda aşağı inmiş şalteri bul. Kutunun vidalı kapağını açma.",
+   "Şalter ortada kaldıysa önce tamamen aşağı indir.",
+   "Şalteri bir kez, kararlı bir hareketle yukarı kaldır.",
+   "Kalemi o odadaki bir prize sok. Işık yanıyorsa elektrik geldi.",
+   "Şalter hemen yeniden atarsa bir daha kaldırma ve elektrikçi çağır.",
+   "Şalter yukarıda kaldıysa çektiğin cihazları birer birer tak ve her birini birkaç dakika çalıştır.",
+   "Bir cihazı takınca şalter yeniden atarsa o cihazın fişini çek ve kullanma. Şalteri tekrar kaldırma; elektrikçi ve cihazın servisini çağır."
+  ],
+  "ustaya_git": [
+   "Şalter kaldırınca hemen yeniden atıyorsa",
+   "Şalter sık sık, hiçbir cihaz takılı değilken bile atıyorsa",
+   "Sigorta kutusunda ısınma, koku, vızıltı veya kararma varsa",
+   "Bir şalterin veya rölenin değişmesi gerekiyorsa"
+  ],
+  "kontrol": "Şalter yukarıda duruyor ve evde elektrik var. Cihazlar takılınca yeniden atmıyor.",
+  "riskli_yonlendirme": "RSK004"
+ }
+]

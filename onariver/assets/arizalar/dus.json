@@ -1,0 +1,804 @@
+[
+ {
+  "id": "DUS001",
+  "kategori": "dus",
+  "ad": "Duş başlığı kireçlenmiş; az su geliyor",
+  "foto_ipuclari": [
+   "Duş başlığının deliklerinde beyaz kireç",
+   "Su bazı deliklerden çıkmıyor, bazılarından yana fışkırıyor",
+   "Başlık yüzeyinde kireç lekeleri"
+  ],
+  "benzer_arizalar": [
+   "DUS012",
+   "DUS002",
+   "MSL020"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke veya limon tuzu",
+    "miktar": "1 litre sirke veya 1-2 yemek kaşığı limon tuzu",
+    "not": "İkisinden birini kullan; çamaşır suyuyla asla karıştırma",
+    "arama": "limon tuzu"
+   },
+   {
+    "ad": "Duş hortumu contası 1/2\"",
+    "miktar": "1 adet",
+    "not": "Eski conta ezilmişse",
+    "arama": "duş hortumu contası"
+   }
+  ],
+  "aletler": [
+   "Kova veya geniş kap",
+   "Eski diş fırçası",
+   "Bez",
+   "Eldiven"
+  ],
+  "uyarilar": [
+   "Kireç çözücüyü başka bir temizleyiciyle karıştırma; eldiven tak.",
+   "Kromu pense ile çıplak tutma, bez sar."
+  ],
+  "adimlar": [
+   "Bataryayı tamamen kapat.",
+   "Başlığı hortumdan saat yönünün tersine elle çevirerek çıkar. Sıkıysa bez sarıp pense ile hafifçe çevir.",
+   "İçindeki küçük contanın yerini fotoğrafla, contayı kaybetme.",
+   "Önce başlığın lastik uçlarını parmağınla ovala; kirecin bir kısmı hemen dökülür.",
+   "Başlığı sirkeye veya ılık suyla hazırladığın limon tuzu karışımına batır, 1-2 saat beklet.",
+   "Çıkar, delikleri diş fırçasıyla fırçala ve bol suyla durula.",
+   "Hortumun ucunu kovaya tut, bataryayı biraz açıp hortumdaki kireci akıt, sonra kapat.",
+   "Contayı yerine koy, başlığı saat yönünde elle sık.",
+   "Bataryayı aç ve akışa bak."
+  ],
+  "ustaya_git": [
+   "Hortumdan da az su geliyorsa ve evin diğer musluklarında akış normalse (batarya içi sorun olabilir)",
+   "Bataryanın duvara bağlandığı yerden su sızıyorsa"
+  ],
+  "kontrol": "Su bütün deliklerden düz ve eşit çıkıyor, bağlantıdan damlama yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS002",
+  "kategori": "dus",
+  "ad": "Duş hortumu sızdırıyor (hortum değişimi)",
+  "foto_ipuclari": [
+   "Duş hortumunun ortasından veya kıvrım yerinden su fışkırıyor",
+   "Hortumun metal kaplaması açılmış, içteki plastik görünüyor",
+   "Hortum uçlarındaki somunlardan damla"
+  ],
+  "benzer_arizalar": [
+   "DUS001",
+   "DUS011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duş hortumu 1/2\" (150 veya 175 cm)",
+    "miktar": "1 adet",
+    "not": "Eski hortumun boyunu ölç; çoğu hortumun iki ucu da 1/2\" standarttır",
+    "arama": "duş hortumu"
+   },
+   {
+    "ad": "Duş hortumu contası 1/2\"",
+    "miktar": "2 adet",
+    "not": "Sadece uçtan sızıyorsa conta değiştirmek yeter",
+    "arama": "duş hortumu contası"
+   }
+  ],
+  "aletler": [
+   "Bez",
+   "Pense (gerekirse)"
+  ],
+  "uyarilar": [
+   "Hortum somunlarını elle sık; pense ile fazla sıkarsan conta ezilir.",
+   "Batarya kapalıyken hâlâ hortumdan su geliyorsa dur, bu hortum sorunu değil."
+  ],
+  "adimlar": [
+   "Bataryayı tamamen kapat.",
+   "Sızıntı somundaysa önce somunu saat yönünde elle biraz sık, dene. Geçtiyse iş bitti.",
+   "Geçmediyse veya hortum delikse, eski hortumun boyunu ölç.",
+   "Hortumu bataryadan saat yönünün tersine çevirerek sök.",
+   "Başlığı da hortumdan aynı yönde çevirerek çıkar.",
+   "Yeni hortumun iki ucunda conta olduğuna bak.",
+   "Hortumun konik ucunu başlığa, düz ucunu bataryaya tak; ikisini de saat yönünde elle sık.",
+   "Bataryayı aç, iki ucu kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Bataryanın hortum çıkışında diş bozulmuşsa",
+   "Batarya kapalıyken su gelmeye devam ediyorsa"
+  ],
+  "kontrol": "Duş açıkken hortumun iki ucu ve gövdesi kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS003",
+  "kategori": "dus",
+  "ad": "Duş başlığı askı aparatı kırık",
+  "foto_ipuclari": [
+   "Duvardaki duş başlığı tutucusu çatlak veya kırık",
+   "Başlık askıda durmuyor, aşağı düşüyor",
+   "Askının yanında iki vida veya yapışkan izi"
+  ],
+  "benzer_arizalar": [
+   "DUS004",
+   "DUS014"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duş başlığı askı aparatı",
+    "miktar": "1 adet",
+    "not": "Vidalıysa eskisinin vida delikleri arası mesafeyi ölç, aynısını al; delmek istemiyorsan yapışkanlı modeli seç",
+    "arama": "duş askı aparatı"
+   },
+   {
+    "ad": "Plastik dübel ve vida 6 mm",
+    "miktar": "2 adet (gerekirse)",
+    "not": "Eski dübeller bozulmuşsa",
+    "arama": "dübel 6 mm"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Metre",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Yeni delik açman gerekirse önce DUS014'teki boru ve kablo kontrolünü yap.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Eski askının vidalarını saat yönünün tersine çevirip sök.",
+   "Delikler arası mesafeyi ölç, fotoğraf çek.",
+   "Aynı mesafede vida delikleri olan yeni askı al.",
+   "Eski dübeller sağlamsa yeni askıyı aynı deliklere koy.",
+   "Vidaları saat yönünde sık; askı oynamaz olunca dur, fayansı zorlama.",
+   "Yapışkanlı model aldıysan yüzeyi sirkeyle silip kurula, askıyı 30 saniye bastır ve kutuda yazan süre kadar kullanma.",
+   "Başlığı tak, açısını ayarla."
+  ],
+  "ustaya_git": [
+   "Askının arkasındaki fayans çatlaksa",
+   "Dübel deliği büyüyüp vida tutmuyorsa ve yeni yer açmak istemiyorsan"
+  ],
+  "kontrol": "Başlık askıda duruyor, su açıkken aşağı kaymıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS004",
+  "kategori": "dus",
+  "ad": "El duşu sürgülü barı gevşek",
+  "foto_ipuclari": [
+   "Duvardaki dikey duş çubuğu sallanıyor",
+   "Çubuğun üst veya alt tutucusu duvardan ayrılmış",
+   "Sürgülü başlık tutucusu aşağı kayıyor"
+  ],
+  "benzer_arizalar": [
+   "DUS003",
+   "DUS014"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik dübel ve paslanmaz vida 6 mm",
+    "miktar": "4 adet (gerekirse)",
+    "not": "Eski dübel boşta dönüyorsa",
+    "arama": "dübel vida seti"
+   },
+   {
+    "ad": "Banyo silikonu",
+    "miktar": "Az miktar",
+    "not": "Dübel deliğine su girmesin diye",
+    "arama": "banyo silikonu"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Düz tornavida"
+  ],
+  "uyarilar": [
+   "Vidaları fazla sıkma; fayans çatlar.",
+   "Yeni delik gerekirse önce DUS014'teki boru ve kablo kontrolünü yap."
+  ],
+  "adimlar": [
+   "Çubuğun üst ve alt tutucularındaki süs kapaklarını düz tornavidayla veya elle çevirerek çıkar.",
+   "İçerideki vidaları gör, fotoğraf çek.",
+   "Vidaları tornavidayla saat yönünde sık; çubuk oynamaz olunca dur.",
+   "Vida boşta dönüyorsa vidayı çıkar, eski dübeli çek.",
+   "Deliğe bir damla silikon sık, aynı boyda yeni dübeli tak, vidayı sık.",
+   "Sürgülü tutucu kayıyorsa yanındaki ayar düğmesini veya vidasını saat yönünde sık.",
+   "Süs kapaklarını tak, silikon kuruyana kadar çubuğa yüklenme."
+  ],
+  "ustaya_git": [
+   "Delik çok büyüyüp yeni dübel de tutmuyorsa (DVR002 veya usta)",
+   "Tutucunun arkasındaki fayans kırık veya çatlaksa"
+  ],
+  "kontrol": "Çubuğu elle sallayınca oynamıyor, başlık istediğin yükseklikte duruyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS005",
+  "kategori": "dus",
+  "ad": "Duş kabini kapı tekerleği (makara) kırık",
+  "foto_ipuclari": [
+   "Sürgülü kabin kapısı rayda takılıyor veya bir tarafı düşük",
+   "Kapının üstünde kırık veya eğri plastik tekerlek",
+   "Kapı raydan çıkmış"
+  ],
+  "benzer_arizalar": [
+   "DUS013",
+   "DUS006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duş kabini makarası",
+    "miktar": "Kapı başına 2 adet",
+    "not": "Tekerlek çapını ve vida tipini ölç, eski makarayı götür",
+    "arama": "duş kabini makarası"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Alyan anahtar seti",
+   "Kalın havlu veya battaniye",
+   "Yardımcı bir kişi"
+  ],
+  "uyarilar": [
+   "Cam kapı ağırdır; mutlaka iki kişi kaldırın.",
+   "Camın köşesini fayansa veya zemine çarpma; temperli cam köşesinden darbe alınca tuz buz olabilir.",
+   "Camda çatlak veya çentik varsa dokunma, camcıya git."
+  ],
+  "adimlar": [
+   "Kapının fotoğrafını çek; makaraların ve ayar vidalarının yerini gör.",
+   "Yere kalın havlu ser, duvar dibine de bir havlu koy.",
+   "Kapıyı iki kişi tutun, makaraları raydan kaldırarak kapıyı dışa doğru çıkarın.",
+   "Kapıyı havlunun üstüne dik, duvara hafif yaslı koyun; bir kişi tutmaya devam etsin.",
+   "Kırık makaranın vidasını saat yönünün tersine çevirip sök.",
+   "Yeni makarayı aynı deliğe koy, vidayı sık ama camın plastik pullarını ezme.",
+   "Ayarlı (eksantrik) makaraysa önce orta konumda bırak.",
+   "Kapıyı iki kişi kaldırıp makaraları raya oturtun.",
+   "Kapı eğriyse eksantrik vidayı biraz çevirerek kapıyı düzle, sonra kapat aç dene."
+  ],
+  "ustaya_git": [
+   "Camda çatlak, çentik veya köşe kırığı varsa",
+   "Ray kırık veya duvardan ayrılmışsa",
+   "Kapıyı güvenle kaldıracak ikinci kişi yoksa"
+  ],
+  "kontrol": "Kapı rayda takılmadan kayıyor, tam kapanıyor ve iki tarafı aynı hizada.",
+  "riskli_yonlendirme": "RSK016"
+ },
+ {
+  "id": "DUS006",
+  "kategori": "dus",
+  "ad": "Duş kabini kapı fitili yıpranmış; dışarı su kaçıyor",
+  "foto_ipuclari": [
+   "Cam kapının kenarındaki şeffaf plastik fitil sararmış, yırtık veya kopuk",
+   "Kabin dışında, kapı dibinde su birikintisi",
+   "Mıknatıslı fitiller birbirine yapışmıyor"
+  ],
+  "benzer_arizalar": [
+   "DUS013",
+   "SLK003"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duş kabini fitili",
+    "miktar": "Kapı boyunda",
+    "not": "Cam kalınlığını (çoğu 6 veya 8 mm) ve fitil tipini (alt süpürgeli, mıknatıslı) eskisine bakarak seç",
+    "arama": "duş kabini fitili"
+   },
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "Yarım bardak",
+    "not": "Cam kenarını temizlemek için",
+    "arama": "beyaz sirke"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Makas veya maket bıçağı",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Maket bıçağını kendinden uzağa doğru çek.",
+   "Cam kenarını sert aletle kazıma."
+  ],
+  "adimlar": [
+   "Eski fitilin fotoğrafını çek; hangi kenarda, hangi yöne bakıyor gör.",
+   "Eski fitili camın ucundan tutup kaydırarak çıkar.",
+   "Boyunu ölç.",
+   "Cam kenarını sirkeli bezle temizle, kurula.",
+   "Yeni fitili eskisinin boyunda makasla kes.",
+   "Fitili cam kenarına üstten başlayarak bastırarak geçir; süpürge kısmı içeri baksın.",
+   "Mıknatıslı fitilde iki kapının mıknatısları karşı karşıya gelmeli.",
+   "Duşu açıp kapının dibine bak."
+  ],
+  "ustaya_git": [
+   "Su kabin tekne kenarındaki silikondan kaçıyorsa (SLK003)",
+   "Kapı tam kapanmıyorsa (önce DUS013)"
+  ],
+  "kontrol": "Duş açıkken 5 dakika sonra kabin dışı kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS007",
+  "kategori": "dus",
+  "ad": "Duş kabini menteşesi gevşek",
+  "foto_ipuclari": [
+   "Açılır cam kapı sarkmış, alt köşesi yere sürtüyor",
+   "Menteşe ile cam arasında boşluk",
+   "Menteşe vidaları gevşek veya paslı"
+  ],
+  "benzer_arizalar": [
+   "DUS013",
+   "DUS005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duş kabini menteşe contası (cam pulu)",
+    "miktar": "1 takım (gerekirse)",
+    "not": "Cam ile metal arasındaki plastik pullar kayıpsa",
+    "arama": "kabin menteşe contası"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Yıldız tornavida",
+   "Yardımcı bir kişi"
+  ],
+  "uyarilar": [
+   "Vidaları gevşetirken kapıyı biri tutsun; cam düşebilir.",
+   "Cam ile metal arasında plastik pul olmadan sıkma; cam çatlar.",
+   "Camda çatlak varsa dokunma, camcıya git."
+  ],
+  "adimlar": [
+   "Menteşenin fotoğrafını çek.",
+   "Yardımcın kapıyı alttan tutup düz konuma kaldırsın.",
+   "Cam ile menteşe arasındaki plastik pullar yerinde mi bak; yoksa önce pulları tak.",
+   "Kapı düzken menteşenin cam tarafındaki vidaları alyan veya tornavidayla saat yönünde azar azar sık.",
+   "Duvar tarafındaki vidaları da kontrol et ve sık.",
+   "Vidalar sıkı oturunca dur; zorlama.",
+   "Kapıyı birkaç kez aç kapa, yere sürtüyor mu bak."
+  ],
+  "ustaya_git": [
+   "Camda çatlak veya menteşe çevresinde çentik varsa",
+   "Duvar tarafındaki dübeller boşta dönüyorsa",
+   "Menteşe kırıksa ve aynısı bulunamıyorsa"
+  ],
+  "kontrol": "Kapı yere sürtmeden açılıp kapanıyor, kapalıyken yanlarla aynı hizada.",
+  "riskli_yonlendirme": "RSK016"
+ },
+ {
+  "id": "DUS008",
+  "kategori": "dus",
+  "ad": "Küvet tıpası veya küvet sifonu çalışmıyor",
+  "foto_ipuclari": [
+   "Küvet tıpası basınca açılmıyor veya kapanmıyor",
+   "Küvette su yavaş gidiyor, tıpa çevresinde saç",
+   "Taşma deliğindeki kumanda kolu boşta dönüyor"
+  ],
+  "benzer_arizalar": [
+   "GDR001",
+   "GDR011",
+   "SLK002"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Küvet tıpası (bas-aç)",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Eski tıpayı söküp götür, aynı diş ölçüsünde olanı al",
+    "arama": "küvet bas aç tıpa"
+   },
+   {
+    "ad": "Gider temizleme teli",
+    "miktar": "1 adet",
+    "not": "Saç çıkarmak için",
+    "arama": "gider temizleme teli"
+   }
+  ],
+  "aletler": [
+   "Eldiven",
+   "Eski diş fırçası",
+   "Bez",
+   "Kargaburun pense"
+  ],
+  "uyarilar": [
+   "Kimyasal açıcı döktüysen sökme ve pompalama yapma.",
+   "Kromu çıplak pense ile tutma, bez sar."
+  ],
+  "adimlar": [
+   "Eldivenini giy, küveti boşalt.",
+   "Bas-aç tıpada: tıpayı açık konuma getir, üst kapağını saat yönünün tersine çevirerek sök.",
+   "Tıpanın ve gider ağzının çevresindeki saçları al, gider temizleme teliyle içeriden çek.",
+   "Tıpanın yayını sirkeli diş fırçasıyla temizle, durula, saat yönünde elle tak.",
+   "Kollu (taşmadan kumandalı) tipte: taşma kapağının vidasını sök, kolu ve teli fotoğrafla.",
+   "Kolu ve tel ucunu temizle, kolu yerine oturtup vidayı tak.",
+   "Su doldurup tıpayı dene, sonra boşaltıp akışa bak.",
+   "Tıpa bozuksa aynı ölçüde yenisini tak."
+  ],
+  "ustaya_git": [
+   "Kumanda teli kopmuşsa ve küvetin altına ulaşmak için fayans kırmak gerekiyorsa",
+   "Lavabo, klozet veya yer süzgeci de aynı anda taşıyorsa",
+   "Küvetin altından alt kata su sızıyorsa"
+  ],
+  "kontrol": "Tıpa kapalıyken su tutuyor, açınca küvet hızla boşalıyor.",
+  "riskli_yonlendirme": "RSK011"
+ },
+ {
+  "id": "DUS009",
+  "kategori": "dus",
+  "ad": "Duş perdesi çubuğu düşüyor",
+  "foto_ipuclari": [
+   "Duş perdesi çubuğu bir ucundan düşmüş veya kaymış",
+   "İki duvar arasında, vidasız, yaylı çubuk",
+   "Çubuğun ucunda lastik başlık eksik"
+  ],
+  "benzer_arizalar": [
+   "DUS014"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Duş perdesi çubuğu (teleskopik)",
+    "miktar": "1 adet (gerekirse)",
+    "not": "İki duvar arası mesafeyi ölç",
+    "arama": "duş perdesi çubuğu"
+   },
+   {
+    "ad": "Duş perdesi çubuğu sabitleme aparatı",
+    "miktar": "1 çift",
+    "not": "Düşmesi sürerse; vidalı veya yapışkanlı",
+    "arama": "perde çubuğu sabitleme aparatı"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Bez",
+   "Sağlam iki basamaklı merdiven"
+  ],
+  "uyarilar": [
+   "Küvetin kenarına çıkma; kayarsın. Sağlam iki basamaklı merdiven kullan."
+  ],
+  "adimlar": [
+   "Çubuğu indir, perdeyi çıkar.",
+   "Çubuğun uçlarının değdiği fayansı sirkeyle silip kurula; sabun kalıntısı kaydırır.",
+   "Uçlardaki lastik başlıkların yerinde olduğuna bak.",
+   "Çubuğu iki duvar arasına yerleştir.",
+   "Yaylı tipte çubuğu sıkıştır, yerine koy ve bırak; vidalı tipte gövdeyi çevirerek iki duvara sıkıca dayanana kadar uzat.",
+   "Perdeyi tak, çubuğu hafifçe aşağı çekip kaymadığını dene.",
+   "Yine kayarsa uçlara sabitleme aparatı tak."
+  ],
+  "ustaya_git": [
+   "Çubuğun dayandığı fayans çatlak veya boşta ise",
+   "Vidalı aparat için delik gerekiyor ve duvarda boru veya kablo olabileceğinden emin değilsen (önce DUS014)"
+  ],
+  "kontrol": "Perde açılıp kapanınca çubuk yerinden oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS010",
+  "kategori": "dus",
+  "ad": "Küvet veya duş teknesinde çizik ve küçük çatlak",
+  "foto_ipuclari": [
+   "Küvet yüzeyinde ince çizikler veya küçük çentik",
+   "Saç teli kalınlığında kısa çatlak",
+   "Emaye küvette çıkmış parça, altında siyah metal"
+  ],
+  "benzer_arizalar": [
+   "SLK002",
+   "SLK003"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Küvet tamir seti (iki bileşenli)",
+    "miktar": "1 kutu",
+    "not": "Akrilik veya emaye küvete uygun olduğunu kontrol et, rengi küvete yakın seç",
+    "arama": "küvet tamir seti"
+   },
+   {
+    "ad": "Su zımparası 1500-2000 kum",
+    "miktar": "2 yaprak",
+    "not": "Akrilikteki ince çizikler için",
+    "arama": "su zımparası 2000"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "maskeleme bandı"
+   }
+  ],
+  "aletler": [
+   "Eldiven",
+   "Bez",
+   "Küçük spatula"
+  ],
+  "uyarilar": [
+   "Tamir macunu kullanırken pencereyi aç, eldiven tak.",
+   "Tamir yerini kutuda yazan süre dolmadan ıslatma."
+  ],
+  "adimlar": [
+   "Önce çatlağın küçük olduğuna emin ol: üstüne basınca esneyen veya altından su kaçıran çatlak bu rehber değil.",
+   "Yüzeyi bulaşık deterjanıyla yıka, iyice kurula.",
+   "İnce çizikte: su zımparasını ıslat, çizik üzerinde hafif ve dairesel hareketle zımparala, sonra parlatma pastası veya kitteki cilayla parlat.",
+   "Çentik veya küçük çatlakta: çevresine maskeleme bandı yapıştır.",
+   "Kitteki iki bileşeni kutuda yazan oranda karıştır.",
+   "Spatulayla çatlağı doldur, yüzeyi düzle.",
+   "Bantları macun yaşken sök.",
+   "Kutuda yazan süre kadar bekle; gerekirse çok ince zımparayla düzleyip parlat."
+  ],
+  "ustaya_git": [
+   "Çatlak uzunsa, büyüyorsa veya üstüne basınca tekne esniyorsa",
+   "Alt kata veya küvet altına su sızıyorsa",
+   "Emaye küvette paslanma geniş alana yayılmışsa"
+  ],
+  "kontrol": "Tamir yeri pürüzsüz, parmakla dokununca çatlak hissedilmiyor ve su tutunca sızıntı yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS011",
+  "kategori": "dus",
+  "ad": "Banyo bataryasının yön değiştiricisi (divertör) takılıyor",
+  "foto_ipuclari": [
+   "Dıştan görünen banyo bataryası, üstünde çekme düğmesi veya döner kol",
+   "Duşa geçince musluk ağzından da su akıyor",
+   "Yön değiştirici düğme sert veya geri düşüyor"
+  ],
+  "benzer_arizalar": [
+   "DUS002",
+   "MSL020"
+  ],
+  "zorluk": 3,
+  "sure_dk": 60,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Batarya yön değiştirici (divertör) takımı",
+    "miktar": "1 adet",
+    "not": "Eski parçayı söküp götür; bataryaya özel ölçüdedir",
+    "arama": "batarya yön değiştirici"
+   },
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 bardak",
+    "not": "Kireçli parçayı bekletmek için",
+    "arama": "beyaz sirke"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar",
+   "Alyan anahtar seti",
+   "Yıldız tornavida",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Bataryanın kendi musluğu yetmez; banyonun ara musluğunu, yoksa evin ana vanasını kapat (TSS004).",
+   "Batarya gövdesi duvarın içindeyse (sadece kollar dışarıda) bu rehberi uygulama.",
+   "Krom parçaları anahtarla tutarken bez sar."
+  ],
+  "adimlar": [
+   "Banyonun ara musluğunu veya ana vanayı saat yönünde kapat, bataryayı açıp suyu boşalt.",
+   "Küvetin gider ağzını bezle kapat ki vida düşmesin. Fotoğraf çek.",
+   "Çekme düğmeli tipte: düğmeyi saat yönünün tersine çevirerek veya üstündeki vidayı sökerek çıkar.",
+   "Döner kollu tipte: kolun kapağını düz tornavidayla aç, vidayı sök, kolu çek.",
+   "Bez sardığın anahtarla yön değiştirici gövdesini saat yönünün tersine çevirip çıkar.",
+   "Parçayı sirkede 1 saat beklet, kireci diş fırçasıyla al, contalarına bak.",
+   "Contalar sertleşmiş veya parça kırıksa yenisini al.",
+   "Parçayı yerine saat yönünde elle tak, anahtarla sadece sıkı oturana kadar sık.",
+   "Kolu veya düğmeyi tak.",
+   "Suyu yavaşça aç, duş ve musluk konumlarını dene, 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Batarya gövdesi duvarın içindeyse",
+   "Parça sökülmüyorsa veya batarya gövdesinden su sızıyorsa",
+   "Aynı parça bulunamıyorsa (batarya değişimi gerekebilir)"
+  ],
+  "kontrol": "Düğme rahat çalışıyor, duş konumunda musluk ağzından su gelmiyor, bağlantılar kuru.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "DUS012",
+  "kategori": "dus",
+  "ad": "Tepe duşu (yağmurlama) kireçlenmiş",
+  "foto_ipuclari": [
+   "Tepedeki geniş duş başlığının deliklerinde beyaz kireç",
+   "Su bazı deliklerden çıkmıyor",
+   "Başlık yüzeyinde kireç izleri"
+  ],
+  "benzer_arizalar": [
+   "DUS001",
+   "MSL020"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 litre",
+    "not": "Başka temizleyiciyle karıştırma",
+    "arama": "beyaz sirke"
+   },
+   {
+    "ad": "Büyük naylon poşet ve lastik",
+    "miktar": "1 adet",
+    "not": "Başlığı sökmeden sirkeye batırmak için",
+    "arama": "buzdolabı poşeti büyük"
+   }
+  ],
+  "aletler": [
+   "Eski diş fırçası",
+   "Bez",
+   "Eldiven",
+   "Sağlam iki basamaklı merdiven"
+  ],
+  "uyarilar": [
+   "Küvet kenarına çıkma; sağlam iki basamaklı merdiven kullan.",
+   "Duvardan çıkan kolu zorlayarak çevirme; duvar içindeki bağlantı zarar görür."
+  ],
+  "adimlar": [
+   "Bataryayı kapat.",
+   "Önce başlığın lastik uçlarını parmağınla veya yumuşak süngerle ovala.",
+   "Poşete sirke koy, başlığı tamamen içine alacak şekilde geçir, lastikle kola bağla.",
+   "Birkaç saat, mümkünse bir gece beklet.",
+   "Poşeti dikkatle çıkar, delikleri diş fırçasıyla fırçala.",
+   "Başlık kolay sökülüyorsa: kolu bir elinle sabit tut, başlığı diğer elinle saat yönünün tersine çevirip çıkar ve sirkede beklet.",
+   "Takarken başlığı saat yönünde elle sık, contayı unutma.",
+   "Duşu sıcak suyla 1 dakika akıt."
+  ],
+  "ustaya_git": [
+   "Duvardan çıkan kol oynuyor veya duvar dibinden su sızıyorsa",
+   "Başlık kola kaynamış gibi dönmüyorsa"
+  ],
+  "kontrol": "Su bütün deliklerden eşit ve düz akıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "DUS013",
+  "kategori": "dus",
+  "ad": "Duş kabini cam kapağı kaymış; tam kapanmıyor",
+  "foto_ipuclari": [
+   "Kabin kapısı kapalıyken üstte veya altta aralık var",
+   "İki kapının mıknatısları buluşmuyor",
+   "Kapı bir tarafa eğik duruyor"
+  ],
+  "benzer_arizalar": [
+   "DUS005",
+   "DUS007",
+   "DUS006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Yıldız tornavida",
+   "Su terazisi",
+   "Yardımcı bir kişi"
+  ],
+  "uyarilar": [
+   "Ayar yaparken kapıyı biri tutsun.",
+   "Camda çatlak veya çentik varsa dokunma, camcıya git.",
+   "Vidaları azar azar çevir; cam ile metalin arasındaki pulları ezme."
+  ],
+  "adimlar": [
+   "Kapının üst ve alt kısmının fotoğrafını çek.",
+   "Raydaki taş, saç ve kireci temizle; bazen kapıyı bunlar iter.",
+   "Sürgülü kapıda üst makaraların ayar vidalarını bul.",
+   "Kapı hangi tarafta alçaksa o taraftaki ayar (eksantrik) vidasını azar azar çevir ve kapıyı kaldır.",
+   "Su terazisiyle kapı kenarının dik olduğuna bak.",
+   "Alttaki kılavuz parçası kaymışsa vidasını gevşet, kapı düz kayacak yere getir, tekrar sık.",
+   "Raydaki durdurucu (stoper) kaydıysa vidasını gevşetip kapı tam kapanacak yere al.",
+   "Açılır kapıda menteşeyi DUS007'ye göre ayarla.",
+   "Kapıyı birkaç kez aç kapa, mıknatıslar buluşuyor mu bak."
+  ],
+  "ustaya_git": [
+   "Camda çatlak veya köşe kırığı varsa",
+   "Kabin profili duvardan ayrılmış veya eğilmişse",
+   "Makara kırıksa önce DUS005, olmuyorsa usta"
+  ],
+  "kontrol": "Kapı kapalıyken aralık kalmıyor, mıknatıslar yapışıyor ve kapı takılmadan kayıyor.",
+  "riskli_yonlendirme": "RSK016"
+ },
+ {
+  "id": "DUS014",
+  "kategori": "dus",
+  "ad": "Havluluk veya sabunluk düştü (fayansa yeniden montaj)",
+  "foto_ipuclari": [
+   "Fayansta iki veya dört boş dübel deliği",
+   "Yerde duran havluluk veya sabunluk, arkasında montaj plakası",
+   "Dübel deliklerinin çevresinde kırık fayans parçası"
+  ],
+  "benzer_arizalar": [
+   "DUS003",
+   "DUS004",
+   "DVR002"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik dübel ve paslanmaz vida 6 mm",
+    "miktar": "4 adet",
+    "not": "Eski delikler büyümüşse 8 mm dübel ve uygun vida al",
+    "arama": "dübel vida 6 mm"
+   },
+   {
+    "ad": "Seramik ve cam matkap ucu 6 mm",
+    "miktar": "1 adet",
+    "not": "Yeni delik gerekirse",
+    "arama": "seramik matkap ucu"
+   },
+   {
+    "ad": "Kablo ve boru dedektörü",
+    "miktar": "1 adet",
+    "not": "Delmeden önce duvarı taramak için",
+    "arama": "duvar tarayıcı dedektör"
+   },
+   {
+    "ad": "Banyo silikonu",
+    "miktar": "Az miktar",
+    "not": "Deliklere su girmesin diye",
+    "arama": "banyo silikonu"
+   }
+  ],
+  "aletler": [
+   "Matkap (darbesiz kullanılacak)",
+   "Yıldız tornavida",
+   "Kurşun kalem, metre, su terazisi",
+   "Maskeleme bandı",
+   "Koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Musluğun, bataryanın, rezervuarın, prizin ve anahtarın tam üstüne, altına ve yanına aynı hizada delme; borular ve kablolar düz çizgide gider.",
+   "Delmeden önce dedektörle tara; uyarı verirse orayı delme.",
+   "Delikten su gelirse hemen ana vanayı kapat (TSS004) ve tesisatçı çağır.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Önce eski deliklere bak: sağlamsa yeni delik açma, yeni dübeli aynı deliklere tak ve 8. adıma geç.",
+   "Yeni delik gerekirse yeri seç: musluk, batarya, rezervuar, priz ve anahtarlardan uzak bir yer.",
+   "Dedektörü kutudaki gibi ayarla, delmek istediğin yerin çevresini yavaşça tara.",
+   "Uyarı varsa başka yer seç ve yeniden tara.",
+   "Su terazisiyle hizalayıp delik yerlerini fayansa yapıştırdığın maskeleme bandının üstüne işaretle.",
+   "Koruyucu gözlüğünü tak. Matkabın darbe ayarını kapat.",
+   "Seramik ucuyla yavaş devirde, bastırmadan del. Fayans geçince delmeyi dübel boyu kadar sürdür.",
+   "Tozu al, deliğe bir damla silikon sık, dübeli çekiçle hafifçe vurarak fayansla aynı hizaya kadar sok.",
+   "Montaj plakasını vidala; fayansı çatlatmamak için oynamaz olunca dur.",
+   "Havluluğu veya sabunluğu plakaya tak, yan vidasını sık. Silikon kuruyana kadar yük asma."
+  ],
+  "ustaya_git": [
+   "Delerken su, ıslak toz veya metal sesi gelirse",
+   "Dedektör her yerde uyarı veriyorsa",
+   "Fayans çatlarsa veya delik çevresi kırılırsa (SLK009)"
+  ],
+  "kontrol": "Havluluk veya sabunluk elle çekince oynamıyor, fayansta çatlak yok.",
+  "riskli_yonlendirme": null
+ }
+]

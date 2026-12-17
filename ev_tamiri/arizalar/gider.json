@@ -1,0 +1,993 @@
+[
+ {
+  "id": "GDR001",
+  "kategori": "gider",
+  "ad": "Lavabo gideri yavaş akıyor (saç ve sabun tıkanıklığı)",
+  "foto_ipuclari": [
+   "Lavaboda su birikiyor ama yavaş yavaş iniyor",
+   "Tıpanın çevresinde saç, sabun kalıntısı veya gri tortu var",
+   "Gider deliğinden hafif koku geliyor"
+  ],
+  "benzer_arizalar": [
+   "GDR002",
+   "GDR005",
+   "GDR009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik gider temizleme şeridi",
+    "miktar": "1 adet",
+    "not": "Dikenli ince plastik şerit, saçı yakalar",
+    "arama": "gider temizleme şeridi"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "Kirli saça çıplak elle dokunma",
+    "arama": "lastik eldiven"
+   }
+  ],
+  "aletler": [
+   "Lastik eldiven",
+   "Kova",
+   "Eski diş fırçası",
+   "Yassı uçlu tornavida"
+  ],
+  "uyarilar": [
+   "Plastik gidere kaynar su dökme, borular yumuşar. Sadece musluğun sıcak suyunu kullan.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Eldiven giy.",
+   "Tıpaya bas veya çevir, yukarı çekip çıkar. Çıkmıyorsa saat yönünün tersine çevirerek dene.",
+   "Tıpanın altındaki saçı ve tortuyu kovaya ayıkla. Tıpayı diş fırçasıyla temizle.",
+   "Plastik şeridi gider deliğinden yavaşça aşağı it.",
+   "Şeridi biraz çevir ve yukarı çek. Takılan saçı kovaya at.",
+   "Bunu temiz gelene kadar 3-4 kez tekrarla.",
+   "Tıpayı geri tak.",
+   "Musluğun sıcak suyunu 2 dakika akıt.",
+   "Hâlâ yavaşsa sifonu temizle (GDR003'teki gibi sök, haznesini boşalt)."
+  ],
+  "ustaya_git": [
+   "Evdeki başka giderler de aynı anda yavaşladı veya taşıyor",
+   "Sifon temizlendiği hâlde su inmiyor (tıkanıklık duvarın içinde)"
+  ],
+  "kontrol": "Dolu lavabo 10-15 saniye içinde boşalıyor, glu glu ses yapmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR002",
+  "kategori": "gider",
+  "ad": "Lavabo gideri tamamen tıkalı",
+  "foto_ipuclari": [
+   "Lavabo suyla dolu, hiç inmiyor",
+   "Su yüzeyinde sabun köpüğü veya saç görülüyor",
+   "Lavabo altında sifon ve duvara giden gider borusu var"
+  ],
+  "benzer_arizalar": [
+   "GDR001",
+   "GDR006",
+   "GDR010"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Lavabo pompası (vantuz)",
+    "miktar": "1 adet",
+    "not": "Küçük, düz ağızlı olanı lavaboya uyar",
+    "arama": "lavabo pompası"
+   },
+   {
+    "ad": "Gider açma spirali 5 m",
+    "miktar": "1 adet",
+    "not": "Elle çevrilen ince yay",
+    "arama": "gider açma spirali"
+   },
+   {
+    "ad": "Lavabo sifon contası seti",
+    "miktar": "1 paket",
+    "not": "Sökerken conta yırtılırsa",
+    "arama": "sifon contası 32 mm"
+   }
+  ],
+  "aletler": [
+   "Kova",
+   "Lastik eldiven",
+   "Koruyucu gözlük",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle.",
+   "Kimyasal açıcı kullanacaksan: eldiven, gözlük, açık pencere. İki farklı kimyasalı asla karıştırma.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir."
+  ],
+  "adimlar": [
+   "Eldiven ve gözlük tak.",
+   "Lavabodaki suyu bir bardakla kovaya boşalt, dipte biraz su kalsın.",
+   "Lavabonun taşma deliğini ıslak bir bezle sıkıca kapat.",
+   "Pompayı gider deliğine tam oturt. 10-15 kez hızlıca bastır ve çek.",
+   "Pompayı birden kaldır. Su inmiyorsa iki kez daha dene.",
+   "İnmezse sifonun altına kova koy. Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Sifonun somunlarını elle saat yönünün tersine çevirip sifonu çıkar.",
+   "Sifonun içindeki tıkanıklığı kovaya boşalt, sifonu yıka.",
+   "Sifon temizse spirali duvardaki gider borusuna it ve saat yönünde çevirerek ilerlet.",
+   "Spirali çevirerek geri çek, ucundaki pisliği temizle.",
+   "Sifonu contalarıyla geri tak, somunları elle sık.",
+   "Lavaboyu yarıya kadar doldur, sonra tıpayı aç. Bu sırada bağlantılara 10 dakika kuru peçete değdir."
+  ],
+  "ustaya_git": [
+   "Banyodaki başka giderler (duş, yer süzgeci, klozet) de aynı anda dolup taşıyor",
+   "Spiral 1-2 metreden sonra ilerlemiyor",
+   "Kimyasal döküldükten sonra hâlâ tıkalı"
+  ],
+  "kontrol": "Dolu lavabo hızlıca boşalıyor, sifon bağlantılarında damla yok.",
+  "riskli_yonlendirme": "RSK011"
+ },
+ {
+  "id": "GDR003",
+  "kategori": "gider",
+  "ad": "Lavabo sifonunun altından sızıntı (conta veya somun)",
+  "foto_ipuclari": [
+   "Lavabo altındaki plastik sifonun somunlarından damla geliyor",
+   "Sızıntı sadece su akarken oluyor",
+   "Dolap tabanında su lekesi veya şişme var"
+  ],
+  "benzer_arizalar": [
+   "GDR004",
+   "GDR007",
+   "MSL009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Lavabo sifon contası seti",
+    "miktar": "1 paket",
+    "not": "Düz ve konik contalar içerir; eski contayı götür",
+    "arama": "sifon contası 32 mm"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "Sifonun içi kirli olur",
+    "arama": "lastik eldiven"
+   }
+  ],
+  "aletler": [
+   "Kova",
+   "Lastik eldiven",
+   "Bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Sifon sökülüyken lavaboyu kullanma.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Musluğu açıp sızıntının hangi somundan geldiğini el feneriyle bul. Sonra musluğu kapat.",
+   "Sifonun altına kova koy, yanına bez hazırla. Eldiven giy.",
+   "Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Önce o somunu elle saat yönünde biraz sık. Musluğu açıp dene.",
+   "Hâlâ sızıyorsa somunu elle saat yönünün tersine çevirip aç.",
+   "İçindeki eski contayı çıkar. Yönüne dikkat et (konik ucu hangi tarafa bakıyor).",
+   "Contanın oturduğu yeri bezle temizle.",
+   "Yeni contayı aynı yönde yerleştir.",
+   "Somunu elle saat yönünde sık. Borular düz ve hizalı olsun.",
+   "Lavaboyu yarıya kadar doldur, sonra tıpayı aç. Bu sırada bağlantılara 10 dakika kuru peçete değdir."
+  ],
+  "ustaya_git": [
+   "Sifonun gövdesi çatlak (GDR004)",
+   "Sızıntı duvara giren gider borusunun içinden geliyor",
+   "Su dolabın arkasındaki duvardan geliyor"
+  ],
+  "kontrol": "Lavabo dolu boşaltılırken bütün somunlar 10 dakika boyunca kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR004",
+  "kategori": "gider",
+  "ad": "Lavabo sifonu çatlak; sifon değişimi",
+  "foto_ipuclari": [
+   "Sifonun plastik gövdesinde çizgi şeklinde çatlak veya kırık",
+   "Somun sıkılı olduğu hâlde gövdeden su sızıyor",
+   "Sifon eski, sararmış ve sertleşmiş"
+  ],
+  "benzer_arizalar": [
+   "GDR003",
+   "GDR007"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Lavabo sifonu 1 1/4",
+    "miktar": "1 adet",
+    "not": "Spiral (körüklü) veya şişe tipi; duvar borusunun çapını ölç (genelde 40 mm)",
+    "arama": "lavabo sifonu"
+   },
+   {
+    "ad": "Gider redüksiyon contası",
+    "miktar": "1 adet",
+    "not": "Sifon borusu duvar borusuna bol geliyorsa",
+    "arama": "gider redüksiyon contası"
+   }
+  ],
+  "aletler": [
+   "Kova",
+   "Lastik eldiven",
+   "Metre",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Sifon sökülüyken lavaboyu kullanma.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Sifonun altına kova koy, yanına bez hazırla. Eldiven giy.",
+   "Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Lavabo süzgecinin altındaki somunu elle saat yönünün tersine çevir.",
+   "Sifonu duvardaki borudan çekerek çıkar.",
+   "Duvar borusunun ağzını bezle sil. İçine bez parçası kaçırma.",
+   "Yeni sifonun parçalarını kutudaki resme göre sırayla diz.",
+   "Üst somunu ve contayı süzgecin altına geçir, elle saat yönünde sık.",
+   "Sifonun alt ucunu duvar borusuna contasıyla birlikte it.",
+   "Sifonun dirsek (U) kısmı aşağıda kalsın. Bu kısımda kalan su kokuyu keser.",
+   "Lavaboyu yarıya kadar doldur, sonra tıpayı aç. Bu sırada bağlantılara 10 dakika kuru peçete değdir."
+  ],
+  "ustaya_git": [
+   "Duvardaki gider borusu çatlak veya ağzı kırık",
+   "Lavabo süzgecinin kendisi çatlak",
+   "Sifon bağlansa da su duvarın içinden sızıyor"
+  ],
+  "kontrol": "Su hızlı iniyor, sifon ve bağlantıları kuru, giderden koku gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR005",
+  "kategori": "gider",
+  "ad": "Lavabo tıpası (pop-up) açılıp kapanmıyor",
+  "foto_ipuclari": [
+   "Lavabo gider deliğindeki metal tıpa sürekli kapalı veya açık kalıyor",
+   "Tıpaya basınca tepki vermiyor veya çubuk boşta",
+   "Tıpa çok alçakta, su yavaş iniyor"
+  ],
+  "benzer_arizalar": [
+   "GDR001",
+   "GDR016"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Bas-aç lavabo tıpası",
+    "miktar": "1 adet",
+    "not": "Ayar yetmezse; gider çapını ölç",
+    "arama": "bas aç lavabo tıpası"
+   },
+   {
+    "ad": "Tıpa contası",
+    "miktar": "1 adet",
+    "not": "Su tutmuyorsa",
+    "arama": "lavabo tıpa contası"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Pense",
+   "Eski diş fırçası",
+   "Lastik eldiven"
+  ],
+  "uyarilar": [
+   "Tıpanın milini penseyle sıkarken çizmemek için bez sar.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir."
+  ],
+  "adimlar": [
+   "Tıpanın tipini bul: bataryanın arkasında çekme çubuğu varsa çubuklu, yoksa bas-aç tiptir.",
+   "Bas-aç tipte: tıpa açıkken üst kapağı saat yönünün tersine çevirip çıkar.",
+   "Altındaki yaylı parçayı ve deliği diş fırçasıyla temizle, saçları çıkar.",
+   "Tıpayı geri vidala. Kapalıyken tıpanın dibi deliğe tam otursun; değilse üst kapağı biraz çevirerek boyunu ayarla.",
+   "Çubuklu tipte: lavabo altında, sifonun yanından çıkan yatay çubuğu bul.",
+   "Yatay çubuğu dikey çubuğa bağlayan kelepçe vidasını gevşet.",
+   "Tıpa kapanacak şekilde yatay çubuğu bir alt veya üst deliğe tak, vidayı sık.",
+   "Yatay çubuğun gidere girdiği plastik somun sızdırıyorsa elle saat yönünde hafifçe sık.",
+   "Lavaboyu doldurup tıpayı açıp kapatarak dene."
+  ],
+  "ustaya_git": [
+   "Tıpanın gövdesi (süzgeç) çatlak veya sızdırıyor",
+   "Çubuğun gidere girdiği yerden sızıntı sürüyor"
+  ],
+  "kontrol": "Tıpa kapalıyken su lavaboda kalıyor, açılınca hızlı iniyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR006",
+  "kategori": "gider",
+  "ad": "Eviye gideri tıkalı (yağ ve yemek artığı)",
+  "foto_ipuclari": [
+   "Mutfak eviyesinde kirli, yağlı su birikmiş",
+   "Su yüzeyinde yağ tabakası veya yemek parçaları var",
+   "Çift gözlü eviyede iki göz de doluyor"
+  ],
+  "benzer_arizalar": [
+   "GDR002",
+   "GDR007",
+   "GDR009"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Lavabo pompası (vantuz)",
+    "miktar": "1 adet",
+    "not": "Eviye için orta boy, düz ağızlı",
+    "arama": "lavabo pompası"
+   },
+   {
+    "ad": "Gider açma spirali 5 m",
+    "miktar": "1 adet",
+    "not": "Duvar borusundaki yağ tıkacı için",
+    "arama": "gider açma spirali"
+   },
+   {
+    "ad": "Eviye sifon contası seti",
+    "miktar": "1 paket",
+    "not": "Sökerken conta yırtılırsa",
+    "arama": "sifon contası 40 mm"
+   }
+  ],
+  "aletler": [
+   "Kova",
+   "Lastik eldiven",
+   "Koruyucu gözlük",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Gidere asla kızgın yağ veya kaynar su dökme.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle.",
+   "Kimyasal açıcı kullanacaksan: eldiven, gözlük, açık pencere; iki kimyasalı asla karıştırma.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir."
+  ],
+  "adimlar": [
+   "Eldiven ve gözlük tak.",
+   "Eviyedeki suyu bir kapla kovaya boşalt. Yemek artıklarını çöpe at.",
+   "Musluğun sıcak suyuna biraz bulaşık deterjanı ekleyip gidere dök. 10 dakika bekle.",
+   "Çift gözlü eviyede öteki gözün giderini ıslak bezle sıkıca kapat. Taşma deliği varsa onu da kapat.",
+   "Pompayı gidere oturt. 15 kez hızlıca bastır ve çek, sonra birden kaldır.",
+   "Su inmiyorsa sifonun altına kova koy. Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Sifonun somunlarını elle saat yönünün tersine çevirip sifonu çıkar.",
+   "Sifonun içindeki yağı ve artığı kovaya boşalt, sıcak suyla yıka.",
+   "Sifon temizse spirali duvar borusuna it ve saat yönünde çevirerek ilerlet.",
+   "Spirali geri çek. Sifonu contalarıyla tak, somunları elle sık.",
+   "Sıcak suyu 2 dakika akıt ve sızıntıyı kontrol et."
+  ],
+  "ustaya_git": [
+   "Banyodaki giderler veya alt kat da aynı anda doluyor (ana hat tıkanıklığı)",
+   "Spiral ilerlemiyor veya su hiç inmiyor",
+   "Kimyasal döküldükten sonra hâlâ tıkalı"
+  ],
+  "kontrol": "Dolu eviye hızla boşalıyor, sifonda damla yok.",
+  "riskli_yonlendirme": "RSK011"
+ },
+ {
+  "id": "GDR007",
+  "kategori": "gider",
+  "ad": "Eviye sifonu sızdırıyor",
+  "foto_ipuclari": [
+   "Eviye altındaki sifonun somunlarından veya taşma hortumundan su damlıyor",
+   "Bulaşık yıkanırken dolap tabanı ıslanıyor",
+   "Sifonun yanında makine hortumu bağlantısı olabilir"
+  ],
+  "benzer_arizalar": [
+   "GDR003",
+   "GDR008",
+   "GDR013"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Eviye sifon contası seti 1 1/2",
+    "miktar": "1 paket",
+    "not": "Düz ve konik contalar; eski contayı götür",
+    "arama": "sifon contası 40 mm"
+   },
+   {
+    "ad": "Eviye sifonu 1 1/2",
+    "miktar": "1 adet",
+    "not": "Gövde çatlaksa; çift gözlü veya makine girişli olup olmadığına bak",
+    "arama": "eviye sifonu"
+   }
+  ],
+  "aletler": [
+   "Kova",
+   "Lastik eldiven",
+   "Bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Sifon sökülüyken eviyeyi kullanma, bulaşık makinesini çalıştırma.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Eviyeyi doldurup boşalt ve el feneriyle sızıntının yerini bul.",
+   "Sifonun altına kova koy, yanına bez hazırla. Eldiven giy.",
+   "Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Sızan somunu elle saat yönünde biraz sık ve tekrar dene.",
+   "Sızıntı sürüyorsa o somunu saat yönünün tersine çevirip aç.",
+   "Eski contayı çıkar, yönünü aklında tut.",
+   "Yeni contayı aynı yönde yerleştir. Boruların düz ve hizalı olmasına dikkat et.",
+   "Somunu elle saat yönünde sık.",
+   "Taşma hortumu sızdırıyorsa iki ucundaki somunları ve contaları aynı şekilde yenile.",
+   "Eviyeyi doldurup boşalt. Bağlantılara 10 dakika kuru peçete değdir."
+  ],
+  "ustaya_git": [
+   "Sifon gövdesi çatlak ve uygun sifon bulunamıyor",
+   "Duvardaki gider borusundan veya duvarın içinden sızıyor"
+  ],
+  "kontrol": "Eviye dolu boşaltılırken sifon ve hortumlar 10 dakika boyunca kuru.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR008",
+  "kategori": "gider",
+  "ad": "Eviye süzgecinin kenarından sızıntı",
+  "foto_ipuclari": [
+   "Eviye altında, süzgecin eviyeye bağlandığı halkadan su damlıyor",
+   "Süzgecin üst kenarında eski macun veya kararmış silikon görülüyor",
+   "Sifon somunları kuru ama süzgeç gövdesi ıslak"
+  ],
+  "benzer_arizalar": [
+   "GDR007",
+   "GDR016"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Eviye süzgeç contası",
+    "miktar": "1 set",
+    "not": "Üst ve alt conta; eviye delik çapına uygun",
+    "arama": "eviye süzgeç contası"
+   },
+   {
+    "ad": "Sıhhi tesisat silikonu",
+    "miktar": "1 tüp",
+    "not": "Antibakteriyel, şeffaf veya beyaz",
+    "arama": "sıhhi silikon"
+   },
+   {
+    "ad": "Eviye süzgeci 1 1/2",
+    "miktar": "1 adet",
+    "not": "Eski süzgeç paslı veya bozuksa",
+    "arama": "eviye süzgeci"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Plastik spatula",
+   "Kova",
+   "Lastik eldiven"
+  ],
+  "uyarilar": [
+   "Silikon kurumadan eviyeyi kullanma.",
+   "Paslanmaz eviyeyi metal spatulayla kazıma, çizilir.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Sifonun altına kova koy, yanına bez hazırla. Eldiven giy.",
+   "Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Sifonun süzgece bağlı üst somununu elle saat yönünün tersine çevirip ayır.",
+   "Süzgecin ortasındaki vidayı yıldız tornavidayla saat yönünün tersine çevir. Bir kişi üstten süzgeci tutsun.",
+   "Süzgecin alt parçasını ve üst parçasını çıkar.",
+   "Eviye deliğinin çevresindeki eski silikonu plastik spatulayla temizle, kurulayıp sil.",
+   "Üst parçanın kenarının altına ince bir şerit silikon sür ve yeni üst contayı tak.",
+   "Süzgeci deliğe oturt. Alttan contayı ve alt parçayı yerleştir.",
+   "Ortadaki vidayı saat yönünde sık. Taşan silikonu bezle sil.",
+   "Sifonu bağla. Silikonun ambalajında yazan süre kadar (genelde 24 saat) eviyeyi kullanma.",
+   "Sonra eviyeyi doldurup boşalt, süzgecin altını 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Eviyenin kendisi delik çevresinden çatlak veya delinmiş",
+   "Ortadaki vida paslanmış ve dönmüyor",
+   "Sızıntı tezgah arasından ve duvardan geliyor"
+  ],
+  "kontrol": "Eviye dolu boşaltılırken süzgecin çevresi ve altı 10 dakika kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR009",
+  "kategori": "gider",
+  "ad": "Giderden kötü koku geliyor",
+  "foto_ipuclari": [
+   "Lavabo, eviye veya duş giderinin ağzı kararmış veya yapışkan",
+   "Az kullanılan bir gider (misafir banyosu)",
+   "Sifonun dirsek kısmı yok veya düz bir hortum doğrudan duvara giriyor"
+  ],
+  "benzer_arizalar": [
+   "GDR014",
+   "GDR011",
+   "GDR001"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "Sifon temizliği için",
+    "arama": "lastik eldiven"
+   },
+   {
+    "ad": "Lavabo sifonu 1 1/4",
+    "miktar": "1 adet",
+    "not": "Sadece sifonda dirsek (su tutan kısım) yoksa",
+    "arama": "lavabo sifonu"
+   }
+  ],
+  "aletler": [
+   "Kova",
+   "Eski diş fırçası",
+   "Şişe fırçası",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Koku gidermek için çamaşır suyuyla başka temizlik ürünlerini asla karıştırma.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir."
+  ],
+  "adimlar": [
+   "Gider uzun süredir kullanılmıyorsa musluğu 1 dakika aç. Sifona su dolunca koku kesilir.",
+   "Koku sürüyorsa eldiven giy, sifonun altına kova koy.",
+   "Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Sifonun somunlarını elle saat yönünün tersine çevirip sifonu çıkar.",
+   "İçindeki kara tortuyu kovaya boşalt. Sifonu sıcak su ve bulaşık deterjanıyla şişe fırçasıyla yıka.",
+   "Gider deliğinin ağzını ve tıpayı diş fırçasıyla temizle.",
+   "Sifonu geri tak, somunları elle sık.",
+   "Sifonda aşağı inen bir dirsek (U kısmı) olduğunu kontrol et. Yoksa sifonu değiştir.",
+   "Musluğu 1 dakika açıp sifonu suyla doldur."
+  ],
+  "ustaya_git": [
+   "Koku birden çok giderden veya duvarın içinden geliyor",
+   "Giderlerden glu glu ses ve köpük geri geliyor",
+   "Koku temizlikten sonra 1-2 gün içinde geri dönüyor"
+  ],
+  "kontrol": "Musluğu kullandıktan sonra giderden koku gelmiyor, sifon bağlantıları kuru.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR010",
+  "kategori": "gider",
+  "ad": "Duş teknesi veya küvet gideri yavaş akıyor",
+  "foto_ipuclari": [
+   "Duş sırasında tekne veya küvette su birikiyor",
+   "Gider kapağının deliklerinde saç birikmiş",
+   "Kapağın altında kara, yapışkan tortu"
+  ],
+  "benzer_arizalar": [
+   "GDR011",
+   "GDR001",
+   "GDR002"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik gider temizleme şeridi",
+    "miktar": "1 adet",
+    "not": "Dikenli ince şerit, saçı yakalar",
+    "arama": "gider temizleme şeridi"
+   },
+   {
+    "ad": "Duş gideri saç tutucu",
+    "miktar": "1 adet",
+    "not": "Tekrar tıkanmasın diye deliğin üstüne konur",
+    "arama": "saç tutucu süzgeç"
+   }
+  ],
+  "aletler": [
+   "Lastik eldiven",
+   "Yıldız tornavida",
+   "Lavabo pompası",
+   "Kova"
+  ],
+  "uyarilar": [
+   "Kaygan zeminde dikkatli ol, tekneye çıplak ayakla basma.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Eldiven giy.",
+   "Gider kapağını çıkar. Vidalıysa tornavidayla saat yönünün tersine çevir, çevirmeliyse elinle çevir.",
+   "Kapağın altındaki saçı ve tortuyu toplayıp çöpe at.",
+   "İçerideki koku kesici kabı (varsa) yukarı çekip çıkar ve yıka.",
+   "Plastik şeridi deliğe it, çevirip çek. Temiz gelene kadar tekrarla.",
+   "Küvette taşma deliğini ıslak bezle kapat.",
+   "Teknede biraz su bırak. Pompayı gidere oturtup 10-15 kez bastır ve çek.",
+   "Koku kesici kabı ve kapağı geri tak.",
+   "Sıcak suyu 2 dakika akıt, suyun birikip birikmediğine bak."
+  ],
+  "ustaya_git": [
+   "Duş suyu yer süzgecinden veya klozetten geri geliyor",
+   "Alt kattaki komşunun tavanında ıslaklık var",
+   "Temizlikten sonra da su hiç inmiyor"
+  ],
+  "kontrol": "Duş açıkken tekne veya küvette su birikmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR011",
+  "kategori": "gider",
+  "ad": "Banyo yer süzgeci tıkalı veya kokuyor",
+  "foto_ipuclari": [
+   "Banyo zeminindeki kare metal ızgaralı süzgeç",
+   "Izgaranın altında saç, sabun tortusu veya durgun su",
+   "Süzgecin çevresindeki fayansta su birikintisi"
+  ],
+  "benzer_arizalar": [
+   "GDR010",
+   "GDR009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Yer süzgeci koku önleyici",
+    "miktar": "1 adet",
+    "not": "İç parça kırık veya kayıpsa; süzgecin iç çapını ölç",
+    "arama": "yer süzgeci koku önleyici"
+   },
+   {
+    "ad": "Yer süzgeci ızgarası 10x10",
+    "miktar": "1 adet",
+    "not": "Izgara kırık veya kayıpsa; ölçüsünü kontrol et",
+    "arama": "yer süzgeci ızgarası"
+   }
+  ],
+  "aletler": [
+   "Lastik eldiven",
+   "Düz tornavida",
+   "Eski diş fırçası",
+   "Kova"
+  ],
+  "uyarilar": [
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle.",
+   "Izgarayı kaldırırken parmağını kesme, eldiven giy."
+  ],
+  "adimlar": [
+   "Eldiven giy.",
+   "Izgarayı kenarından düz tornavidayla kaldır. Vidalıysa vidaları saat yönünün tersine çevirip çıkar.",
+   "Altındaki koku önleyici iç parçayı (hazne veya kapakçık) yukarı çekip çıkar.",
+   "Saçları ve tortuyu çöpe at.",
+   "İç parçayı ve ızgarayı sıcak su ve deterjanla fırçalayarak yıka.",
+   "Görebildiğin kadar süzgecin içini diş fırçasıyla temizle.",
+   "İç parçayı yerine tam oturt. Kırık veya kayıpsa yenisini tak.",
+   "Izgarayı geri koy.",
+   "Süzgece 1 kova su dök. Su hızla inmeli ve içeride biraz su kalmalı (koku keser)."
+  ],
+  "ustaya_git": [
+   "Lavabo, duş veya çamaşır makinesi kullanılınca süzgeçten su geri geliyor",
+   "Birden çok gider aynı anda taşıyor",
+   "Temizlikten sonra da su inmiyor"
+  ],
+  "kontrol": "Dökülen su hızla iniyor, ızgara çevresinde birikinti yok, koku kesilmiş.",
+  "riskli_yonlendirme": "RSK011"
+ },
+ {
+  "id": "GDR012",
+  "kategori": "gider",
+  "ad": "Çamaşır makinesi tahliye hortumu bağlantısından sızıntı",
+  "foto_ipuclari": [
+   "Makinenin gri, kıvrımlı tahliye hortumunun duvardaki gider borusuna veya sifona girdiği yerde ıslaklık",
+   "Makine su boşaltırken yere su geliyor",
+   "Hortum ucu boruya gevşek oturmuş veya kelepçesi yok"
+  ],
+  "benzer_arizalar": [
+   "GDR013",
+   "MSL019"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Çamaşır makinesi gider contası",
+    "miktar": "1 adet",
+    "not": "Duvar borusunun çapını ölç (genelde 40 veya 50 mm)",
+    "arama": "makine gider contası"
+   },
+   {
+    "ad": "Hortum kelepçesi",
+    "miktar": "1 adet",
+    "not": "Hortumun dış çapına uygun, vidalı",
+    "arama": "hortum kelepçesi"
+   },
+   {
+    "ad": "Tahliye hortumu askısı",
+    "miktar": "1 adet",
+    "not": "Hortumun ucunu yukarıda tutar",
+    "arama": "tahliye hortumu askısı"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Kova ve bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Önce makinenin fişini çek. Islak elle prize dokunma.",
+   "Su prize ulaştıysa dokunma, sigortayı kapat ve elektrikçi çağır."
+  ],
+  "adimlar": [
+   "Makinenin fişini prizden çek. Elin kuru olsun.",
+   "Yerdeki suyu bezle kurula. Bağlantının altına kova koy.",
+   "Hortumu duvardaki borudan veya sifondan çekerek çıkar.",
+   "Hortumun ucunda çatlak var mı bak.",
+   "Duvar borusundaki lastik contayı kontrol et. Yırtık veya bolsa yenisini tak.",
+   "Hortumu contanın içine en az 5 cm it.",
+   "Hortum sifona bağlıysa kelepçeyi geçir ve tornavidayla saat yönünde sık.",
+   "Hortumun kıvrık kısmını askıyla makineden yüksekte tut. Hortum ezilmesin, bükülmesin.",
+   "Fişi tak. Makineyi sadece boşaltma programında çalıştır ve bağlantıya kuru peçete değdir."
+  ],
+  "ustaya_git": [
+   "Hortum makinenin içinden veya arka kapağından sızdırıyor (yetkili servis)",
+   "Duvardaki gider borusu çatlak",
+   "Su prize veya kabloya ulaşmış"
+  ],
+  "kontrol": "Makine su boşaltırken bağlantı ve yer kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR013",
+  "kategori": "gider",
+  "ad": "Bulaşık makinesi tahliye hortumunun sifon bağlantısından sızıntı",
+  "foto_ipuclari": [
+   "Eviye altında sifonun yan çıkıntısına takılı ince tahliye hortumundan damla geliyor",
+   "Kelepçe paslı, gevşek veya hiç yok",
+   "Makine boşaltırken dolap tabanı ıslanıyor"
+  ],
+  "benzer_arizalar": [
+   "GDR012",
+   "GDR007",
+   "GDR015"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Hortum kelepçesi 16-27 mm",
+    "miktar": "1-2 adet",
+    "not": "Vidalı, paslanmaz",
+    "arama": "hortum kelepçesi"
+   },
+   {
+    "ad": "Eviye sifon contası seti 1 1/2",
+    "miktar": "1 paket",
+    "not": "Sızıntı sifonun kendi somunundansa",
+    "arama": "sifon contası 40 mm"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Maket bıçağı",
+   "Kova ve bez",
+   "El feneri"
+  ],
+  "uyarilar": [
+   "Önce bulaşık makinesinin fişini çek.",
+   "Hortumu kısaltırken makineye uzanmaz hâle getirme, gerilmesin.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir."
+  ],
+  "adimlar": [
+   "Bulaşık makinesinin fişini prizden çek.",
+   "Eviye altını boşalt. Bağlantının altına kova koy.",
+   "Kelepçeyi tornavidayla saat yönünün tersine çevirip gevşet. Hortumu çek.",
+   "Hortumun ucu yırtık veya genişlemişse maket bıçağıyla 1-2 cm düz kes.",
+   "Sifonun çıkıntısını bezle temizle.",
+   "Hortumu çıkıntıya sonuna kadar it.",
+   "Yeni kelepçeyi hortumun üstüne, çıkıntının ortasına getir. Saat yönünde sık.",
+   "Hortumun bir kısmını eviyenin alt tarafına doğru yükselterek bağla, pis su makineye geri dönmesin.",
+   "Fişi tak. Makineyi kısa bir programda çalıştır, bağlantıya kuru peçete değdir."
+  ],
+  "ustaya_git": [
+   "Hortum makinenin içinden sızdırıyor (yetkili servis)",
+   "Sifonun çıkıntısı kırık ve uygun sifon bulunamıyor (GDR015)"
+  ],
+  "kontrol": "Makine su boşaltırken bağlantı kuru, eviyede geri dönen pis su yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR014",
+  "kategori": "gider",
+  "ad": "Lavabo taşma deliğinden koku geliyor",
+  "foto_ipuclari": [
+   "Lavabonun ön iç kısmındaki küçük delikten koku geliyor",
+   "Taşma deliğinin kenarı kararmış veya küflü",
+   "Gider temiz olduğu hâlde koku sürüyor"
+  ],
+  "benzer_arizalar": [
+   "GDR009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "İnce şişe fırçası",
+    "miktar": "1 adet",
+    "not": "Taşma deliğine girecek incelikte",
+    "arama": "şişe fırçası ince"
+   },
+   {
+    "ad": "Lastik eldiven",
+    "miktar": "1 çift",
+    "not": "Temizlik için",
+    "arama": "lastik eldiven"
+   }
+  ],
+  "aletler": [
+   "Şişe fırçası",
+   "Huni veya küçük sürahi",
+   "Lastik eldiven",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Çamaşır suyunu başka temizlik ürünleriyle asla karıştırma.",
+   "Daha önce kimyasal gider açıcı döktüysen pompa yapma, sifonu sökme; önce bol suyla 15 dakika akıt veya ustaya söyle."
+  ],
+  "adimlar": [
+   "Eldiven giy.",
+   "Gider tıpasını açık bırak.",
+   "Bir sürahiye sıcak musluk suyu ve birkaç damla bulaşık deterjanı koy.",
+   "Bu suyu huniyle taşma deliğine yavaşça dök.",
+   "Şişe fırçasını deliğe sok, ileri geri ve döndürerek fırçala.",
+   "Fırçayı çıkarıp yıka. Bunu 3-4 kez tekrarla.",
+   "Sonunda taşma deliğine 1 sürahi temiz sıcak su dök.",
+   "Gider tıpasını ve deliğini de temizle (GDR001)."
+  ],
+  "ustaya_git": [
+   "Taşma deliğinden lavabo altına su sızıyor (taşma kanalı çatlak)",
+   "Koku duvarın içinden geliyor"
+  ],
+  "kontrol": "Taşma deliğine yaklaşınca koku gelmiyor, dökülen su takılmadan gidere iniyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR015",
+  "kategori": "gider",
+  "ad": "Eviye sifonuna bulaşık makinesi girişi ekleme (çift girişli sifon)",
+  "foto_ipuclari": [
+   "Eviye altında makine hortumu bağlanacak yan çıkıntısı olmayan sifon",
+   "Bulaşık makinesi hortumu eviyenin içine asılmış",
+   "Sifonun tek çıkıntısı çamaşır makinesine ayrılmış"
+  ],
+  "benzer_arizalar": [
+   "GDR013",
+   "GDR007"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "cihaz_fisten_cek",
+  "malzemeler": [
+   {
+    "ad": "Çift girişli eviye sifonu 1 1/2",
+    "miktar": "1 adet",
+    "not": "İki makine girişi olan model; eviye tek veya çift gözlü olmasına göre seç",
+    "arama": "çift girişli eviye sifonu"
+   },
+   {
+    "ad": "Hortum kelepçesi 16-27 mm",
+    "miktar": "1-2 adet",
+    "not": "Her hortum için bir tane",
+    "arama": "hortum kelepçesi"
+   }
+  ],
+  "aletler": [
+   "Maket bıçağı veya küçük testere",
+   "Düz tornavida",
+   "Kova ve bez",
+   "Metre"
+  ],
+  "uyarilar": [
+   "Önce makinelerin fişini çek.",
+   "Plastik somunları sadece elle sık. Anahtar kullanırsan çatlayabilir.",
+   "Makinenin su girişi için ayrıca makine çıkışlı bir ara musluk gerekir; yeni priz gerekiyorsa elektrikçi çağır.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Bağlanacak makinelerin fişini çek.",
+   "Eviye altını boşalt. Sifonun altına kova koy.",
+   "Sökmeye başlamadan önce sifonun fotoğrafını çek.",
+   "Eski sifonun somunlarını elle saat yönünün tersine çevirip sifonu çıkar.",
+   "Yeni sifonun makine giriş çıkıntısının ucu kapalıysa, maket bıçağıyla sadece kapalı ucu kes.",
+   "Kullanmayacağın çıkıntının kapağını kapalı bırak.",
+   "Yeni sifonu süzgece ve duvar borusuna contalarıyla tak, somunları elle sık.",
+   "Makine hortumunu çıkıntıya sonuna kadar it ve kelepçeyle sık.",
+   "Hortumun bir kısmını yukarı kaldırarak bağla, pis su makineye dönmesin.",
+   "Eviyeyi doldurup boşalt ve bağlantılara kuru peçete değdir.",
+   "Makinenin fişini tak, boşaltma yaparak kontrol et."
+  ],
+  "ustaya_git": [
+   "Makine için yeni priz veya kablo gerekiyor (elektrikçi)",
+   "Makinenin su girişi için duvarda bağlantı yok",
+   "Duvar gider borusu yeni sifona uymuyor"
+  ],
+  "kontrol": "Makine boşaltırken ve eviye kullanılırken sifon kuru, su geri gelmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "GDR016",
+  "kategori": "gider",
+  "ad": "Gider süzgeci veya kapağı kayıp ya da kırık",
+  "foto_ipuclari": [
+   "Lavabo, eviye veya duş giderinin üstünde süzgeç ya da kapak yok",
+   "Süzgecin ızgarası kırık veya paslanmış",
+   "Gider deliğinden içerisi açıkça görünüyor"
+  ],
+  "benzer_arizalar": [
+   "GDR005",
+   "GDR008",
+   "GDR011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Gider süzgeci (lavabo, eviye veya yer tipi)",
+    "miktar": "1 adet",
+    "not": "Deliğin iç çapını ölç; kırık parçayı veya fotoğrafını götür",
+    "arama": "gider süzgeci"
+   },
+   {
+    "ad": "Saç tutucu süzgeç",
+    "miktar": "1 adet",
+    "not": "Silikon tipi pek çok deliğe uyar, geçici çözüm",
+    "arama": "saç tutucu süzgeç"
+   }
+  ],
+  "aletler": [
+   "Cetvel veya metre",
+   "Lastik eldiven",
+   "Eski diş fırçası",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Kırık metal parçalar keskin olabilir, eldiven giy.",
+   "Süzgeç yokken gidere yemek artığı ve saç kaçırma."
+  ],
+  "adimlar": [
+   "Eldiven giy.",
+   "Kırık süzgeç parçalarını elinle dikkatlice çıkar. Gidere düşürme.",
+   "Gider deliğinin çevresini diş fırçası ve bezle temizle.",
+   "Deliğin iç çapını cetvelle ölç.",
+   "Deliğin ve kırık parçanın fotoğrafını çek.",
+   "Mağazadan aynı ölçüde süzgeç veya kapak al.",
+   "Yeni süzgeci deliğe oturt. Vidalıysa vidasını saat yönünde hafifçe sık.",
+   "Suyu açıp süzgecin oynamadığını ve suyun iyi aktığını kontrol et."
+  ],
+  "ustaya_git": [
+   "Süzgecin gövdesi de çatlak ve alttan su sızıyor (GDR008)",
+   "Uygun ölçüde süzgeç bulunamıyor"
+  ],
+  "kontrol": "Süzgeç yerine tam oturuyor, oynamıyor; su takılmadan iniyor.",
+  "riskli_yonlendirme": null
+ }
+]

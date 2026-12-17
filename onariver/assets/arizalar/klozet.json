@@ -1,0 +1,1009 @@
+[
+ {
+  "id": "KLZ001",
+  "kategori": "klozet",
+  "ad": "Rezervuar sürekli klozete su kaçırıyor (alt conta/klape)",
+  "foto_ipuclari": [
+   "Klozetin arka iç yüzeyinden ince ve sürekli su akıyor",
+   "Rezervuar arada kendi kendine kısa süre doluyor (fısıltı sesi)",
+   "Klozet iç yüzeyinde suyun aktığı yerde kireç veya pas izi",
+   "Rezervuarda su seviyesi taşma borusunun ağzının altında"
+  ],
+  "benzer_arizalar": [
+   "KLZ002",
+   "KLZ007",
+   "KLZ018"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Boşaltma ventili alt contası (klape contası)",
+    "miktar": "1 adet",
+    "not": "Eski contayı sökünce mağazaya götür, aynı çapta olanı al",
+    "arama": "boşaltma ventili contası"
+   },
+   {
+    "ad": "Gıda boyası veya birkaç damla mürekkep",
+    "miktar": "Birkaç damla",
+    "not": "Kaçağı kanıtlamak için; renkli tablet de olur",
+    "arama": "gıda boyası"
+   }
+  ],
+  "aletler": [
+   "Sünger",
+   "Kova ve bez",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Rezervuar kapağı porselendir, düşerse kırılır. Yere havlu serip üstüne koy.",
+   "Plastik parçaları zorlama, elle çevir; kırılırsa takım değişir."
+  ],
+  "adimlar": [
+   "Önce kaçağı kanıtla: rezervuara birkaç damla boya damlat, 15 dakika sifonu çekme.",
+   "Klozetin içine renkli su geldiyse sorun alt contadadır, devam et.",
+   "Klozetin yanındaki ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Sifonu çek, rezervuar boşalsın. Kalan suyu süngerle alıp kovaya sık.",
+   "Basma butonunun halkasını saat yönünün tersine çevirip çıkar, kapağı kaldırıp havlunun üstüne koy.",
+   "İçerinin fotoğrafını çek.",
+   "Ortadaki boşaltma ventilini tut, saat yönünün tersine çeyrek tur çevirip yukarı çek; çoğu takım bu şekilde yuvasından çıkar.",
+   "Ventilin altındaki lastik contayı çıkar. Sertleşmiş, çatlamış veya kireçliyse değiştir.",
+   "Contanın oturduğu yuvayı eski diş fırçasıyla temizle, kireci al.",
+   "Yeni contayı düz ve tam oturacak şekilde tak, ventili yuvasına koyup saat yönünde çeyrek tur çevirerek kilitle.",
+   "Kapağı ve butonu tak, ara musluğu saat yönünün tersine çevirerek yavaşça aç.",
+   "Rezervuar dolunca boya testini tekrar yap."
+  ],
+  "ustaya_git": [
+   "Ventil yuvasından çıkmıyorsa veya kilit tırnağı kırıldıysa",
+   "Rezervuarın kendisinde çatlak görürsen",
+   "Yeni contaya rağmen su kaçmaya devam ediyorsa (iç takım değişimi gerekebilir)"
+  ],
+  "kontrol": "Boya damlattıktan 15 dakika sonra klozetin içindeki su renksiz kalıyor ve rezervuar kendi kendine dolmuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ002",
+  "kategori": "klozet",
+  "ad": "Rezervuar taşma borusundan su akıyor (flatör ayarı)",
+  "foto_ipuclari": [
+   "Rezervuar içindeki su taşma borusunun ağzından içeri akıyor",
+   "Su seviyesi taşma borusu ağzına kadar ya da üstüne çıkmış",
+   "Doldurma ventili hiç susmuyor, sürekli su sesi var"
+  ],
+  "benzer_arizalar": [
+   "KLZ001",
+   "KLZ003",
+   "KLZ018"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Rezervuar doldurma ventili (flatörlü)",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Sadece ayar işe yaramazsa; yandan veya alttan girişli olduğuna bak, eskisini götür",
+    "arama": "rezervuar doldurma ventili"
+   }
+  ],
+  "aletler": [
+   "Düz tornavida",
+   "Sünger",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Kapağı yere havlu serip koy; porselen kırılır.",
+   "Ayar vidasını zorlama, plastik diş sıyırabilir."
+  ],
+  "adimlar": [
+   "Butonun halkasını saat yönünün tersine çevirip çıkar, rezervuar kapağını kaldır.",
+   "İçerinin fotoğrafını çek.",
+   "Doldurma ventiline bağlı yüzen parçayı (flatör) bul. Su yukarı çıkınca bu parça suyu keser.",
+   "Ara musluğu saat yönünde çevirip kapat, sifonu çek, rezervuar boşalsın.",
+   "Flatörü aşağı indir: çubuklu tipte ayar vidasını saat yönünün tersine çevir; dikey tipte yan klipsi sıkıp flatörü aşağı kaydır.",
+   "Hedef: su, taşma borusunun ağzından yaklaşık 2 cm aşağıda dursun. Rezervuarda su seviyesi çizgisi varsa ona göre ayarla.",
+   "Ara musluğu saat yönünün tersine çevirerek aç, rezervuarın dolmasını izle.",
+   "Su hedefin üstündeyse flatörü biraz daha indir; çok alttaysa biraz kaldır.",
+   "Su durduğu halde taşma borusuna akmaya devam ediyorsa ventilin iç contası bitmiştir; doldurma ventilini değiştir (KLZ007 adımları).",
+   "Kapağı ve butonu geri tak."
+  ],
+  "ustaya_git": [
+   "Doldurma ventilinin bağlantısından rezervuar dışına su sızıyorsa ve sıkınca geçmiyorsa",
+   "Ara musluk kapanmıyorsa veya kapatınca su kesilmiyorsa",
+   "Rezervuarda çatlak varsa"
+  ],
+  "kontrol": "Rezervuar dolunca su sesi tamamen kesiliyor ve su seviyesi taşma borusunun ağzının altında duruyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ003",
+  "kategori": "klozet",
+  "ad": "Rezervuar hiç dolmuyor (doldurma ventili tıkalı)",
+  "foto_ipuclari": [
+   "Sifon çekildikten sonra rezervuar boş kalıyor",
+   "Doldurma ventilinden hiç ses gelmiyor",
+   "Besleme hortumu ve ara musluk görünüyor, dışarıda sızıntı yok"
+  ],
+  "benzer_arizalar": [
+   "KLZ004",
+   "KLZ009",
+   "KLZ002"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Hortum contası 1/2\"",
+    "miktar": "2 adet",
+    "not": "Hortumu sökünce eski conta bozulmuşsa",
+    "arama": "hortum contası 1/2"
+   },
+   {
+    "ad": "Rezervuar doldurma ventili",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Temizlik işe yaramazsa; eskisini götür",
+    "arama": "rezervuar doldurma ventili"
+   }
+  ],
+  "aletler": [
+   "Kova ve bez",
+   "Kargaburun pense",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Plastik somunları elle çevir, anahtarla zorlarsan çatlar.",
+   "Süzgeci çıkarırken parçalama; çok sıkıysa ustaya bırak."
+  ],
+  "adimlar": [
+   "Önce evde başka musluklardan su geliyor mu bak. Gelmiyorsa sorun ana sudadır, bu rehber değil.",
+   "Klozetin yanındaki ara musluğun açık olduğuna bak: kolu saat yönünün tersine sonuna kadar çevir.",
+   "Hâlâ dolmuyorsa ara musluğu saat yönünde çevirip kapat.",
+   "Rezervuar kapağını kaldır, içerinin fotoğrafını çek.",
+   "Hortumun altına kova koy. Hortumun rezervuara bağlandığı somunu saat yönünün tersine elle çevirip çıkar.",
+   "Ventil girişindeki küçük süzgeci kargaburunla nazikçe çek, akan suda diş fırçasıyla temizle.",
+   "Hortumu kovaya tut, ara musluğu bir an açıp kapat; hortumdan güçlü su geliyorsa hortum sağlamdır.",
+   "Süzgeci yerine tak, hortumu saat yönünde elle sık.",
+   "Ara musluğu yavaşça aç. Hâlâ dolmuyorsa doldurma ventilini değiştir.",
+   "Bağlantıyı 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Evin hiçbir yerinde su yoksa (su kesintisi veya ana hat sorunu)",
+   "Ara musluk dönmüyorsa veya açınca gövdesinden su sızıyorsa",
+   "Hortumdan da su gelmiyorsa ve ara musluk açıksa"
+  ],
+  "kontrol": "Sifonu çekince rezervuar 1-2 dakika içinde doluyor ve kendiliğinden duruyor; bağlantılarda nem yok.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ004",
+  "kategori": "klozet",
+  "ad": "Rezervuar çok yavaş doluyor",
+  "foto_ipuclari": [
+   "Rezervuar dolarken ince ve zayıf su sesi",
+   "Doldurma ventili ve süzgecinde beyaz kireç",
+   "Ara musluk yarı açık konumda görünüyor",
+   "Besleme hortumu bükülmüş veya ezilmiş"
+  ],
+  "benzer_arizalar": [
+   "KLZ003",
+   "KLZ009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "1 bardak",
+    "not": "Kireçli parçaları bekletmek için; başka kimyasalla karıştırma",
+    "arama": "beyaz sirke"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2\"",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Hortum ezikse; boyunu ölç, uçların ölçüsüne bak",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "Kova ve bez",
+   "Kargaburun pense",
+   "Eski diş fırçası",
+   "Küçük kase"
+  ],
+  "uyarilar": [
+   "Plastik somunları elle sık.",
+   "Sirkeyi çamaşır suyu veya başka temizleyiciyle karıştırma."
+  ],
+  "adimlar": [
+   "Ara musluğun kolunu saat yönünün tersine sonuna kadar çevir; yarı kapalı kalmış olabilir.",
+   "Besleme hortumu bükülmüş mü bak. Bükükse düzelt.",
+   "Hâlâ yavaşsa ara musluğu saat yönünde çevirip kapat ve kapağı kaldır.",
+   "İçerinin fotoğrafını çek.",
+   "Hortumun altına kova koy, hortum somununu saat yönünün tersine elle sök.",
+   "Ventil girişindeki süzgeci kargaburunla çıkar.",
+   "Süzgeci sirkeli kasede 30 dakika beklet, sonra diş fırçasıyla fırçala ve durula.",
+   "Süzgeci tak, hortumu saat yönünde elle sık.",
+   "Ara musluğu yavaşça aç, dolma süresine bak. Hâlâ yavaşsa ventil eskimiştir, değiştir.",
+   "Bağlantıyı 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Evdeki tüm musluklarda su zayıfsa (bina basıncı sorunu)",
+   "Ara musluk tam açılmıyor veya takılıyorsa",
+   "Bağlantıda sızıntı sıkınca geçmiyorsa"
+  ],
+  "kontrol": "Rezervuar sifon çektikten sonra 1-2 dakikada doluyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ005",
+  "kategori": "klozet",
+  "ad": "Rezervuar basma butonu takılıyor veya geri gelmiyor",
+  "foto_ipuclari": [
+   "Basma butonu içeride kalmış, yüzeyle aynı hizada değil",
+   "Buton etrafında kireç veya sabun kalıntısı",
+   "Buton halkası eğri oturmuş"
+  ],
+  "benzer_arizalar": [
+   "KLZ006",
+   "KLZ001",
+   "KLZ017"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke",
+    "miktar": "Yarım bardak",
+    "not": "Kireçli butonu temizlemek için",
+    "arama": "beyaz sirke"
+   }
+  ],
+  "aletler": [
+   "Eski diş fırçası",
+   "Bez",
+   "Maket bıçağı (gerekirse)"
+  ],
+  "uyarilar": [
+   "Rezervuar kapağını havlunun üstüne koy; porselen kırılır.",
+   "Buton halkasını aşırı sıkma, buton sıkışır."
+  ],
+  "adimlar": [
+   "Buton halkasını saat yönünün tersine çevirip çıkar.",
+   "Rezervuar kapağını kaldır, butonla birlikte ters çevirip havluya koy.",
+   "İtici çubukların fotoğrafını çek.",
+   "Butonu kapaktan çıkar. Kireç varsa sirkeli bezle sil, diş fırçasıyla temizle, durula.",
+   "Butonu birkaç kez bas bırak; yayı rahat çalışıyor mu bak.",
+   "Kapağı yerine koymadan önce içeride boşaltma ventilinin üstüne bak: buton çubuğu ventile değmeden 1-2 mm boşluk kalmalı.",
+   "Çubuk uzunsa ayar dişinden saat yönünün tersine çevirerek kısalt; kesilen tipse maket bıçağıyla bir çentik kısalt.",
+   "Kapağı ve butonu tak, halkayı saat yönünde elle, zorlamadan sık.",
+   "Sifonu birkaç kez çek, buton geri geliyor mu bak."
+  ],
+  "ustaya_git": [
+   "Butonun içindeki yay veya tırnak kırıksa (KLZ006 buton değişimi)",
+   "Ventil buton bırakılınca kapanmıyor ve su akmaya devam ediyorsa"
+  ],
+  "kontrol": "Buton bastıktan sonra kendiliğinden yerine dönüyor, su akışı duruyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ006",
+  "kategori": "klozet",
+  "ad": "Rezervuar basma butonu kırık (buton değişimi)",
+  "foto_ipuclari": [
+   "Butonun yüzeyi çatlak veya bir parçası kopmuş",
+   "Buton halkası kırık, buton boşta dönüyor",
+   "Çift butonun bir yarısı basılmıyor"
+  ],
+  "benzer_arizalar": [
+   "KLZ005",
+   "KLZ007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Rezervuar basma butonu (ayarlı çubuklu)",
+    "miktar": "1 adet",
+    "not": "Kapaktaki delik çapını ölç ve eski butonu götür; iç takımına uygun olmalı",
+    "arama": "rezervuar basma butonu"
+   }
+  ],
+  "aletler": [
+   "Metre veya cetvel",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Kapağı havlunun üstüne koy; porselen kırılır.",
+   "Halkayı elle sık, aşırı sıkarsan buton sıkışır."
+  ],
+  "adimlar": [
+   "Buton halkasını saat yönünün tersine çevirip çıkar. Kırıksa parçalarını dikkatle topla.",
+   "Rezervuar kapağını kaldır, havluya koy.",
+   "İçerinin ve butonun fotoğrafını çek.",
+   "Eski butonu kapaktan çıkar. Kapaktaki deliğin çapını ölç.",
+   "Aynı çapta ve iç takımına uyan butonu al.",
+   "Yeni butonu kapaktaki delikten geçir, halkasını alttan saat yönünde elle sık.",
+   "Buton çubuklarını ayarla: kapak kapandığında çubuklar ventile 1-2 mm boşlukla dursun.",
+   "Kapağı yerine koy, büyük ve küçük butona ayrı ayrı bas.",
+   "Gerekirse kapağı açıp çubuk boyunu tekrar ayarla."
+  ],
+  "ustaya_git": [
+   "Uygun buton bulunamıyorsa (iç takım komple değişebilir: KLZ007)",
+   "Kapakta çatlak varsa"
+  ],
+  "kontrol": "İki buton da sifonu çalıştırıyor, bırakınca geri geliyor ve su duruyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ007",
+  "kategori": "klozet",
+  "ad": "Dıştan rezervuar iç takımı komple değişimi",
+  "foto_ipuclari": [
+   "Rezervuar klozetin üstünde veya duvarda, dışarıdan görünüyor",
+   "İç takımda kırık, kireçlenmiş, sararmış plastik parçalar",
+   "Birden fazla sorun aynı anda: kaçırma, geç dolma, buton takılma"
+  ],
+  "benzer_arizalar": [
+   "KLZ001",
+   "KLZ002",
+   "KLZ008"
+  ],
+  "zorluk": 3,
+  "sure_dk": 90,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Rezervuar iç takımı (doldurma + boşaltma ventili + buton)",
+    "miktar": "1 takım",
+    "not": "Rezervuarın fotoğrafını ve deliklerin ölçüsünü götür; su girişinin yandan mı alttan mı olduğuna bak",
+    "arama": "rezervuar iç takımı"
+   },
+   {
+    "ad": "Rezervuar klozet bağlantı takımı (conta ve cıvata)",
+    "miktar": "1 takım",
+    "not": "Klozet üstü rezervuarlarda gerekli",
+    "arama": "rezervuar bağlantı takımı"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2\"",
+    "miktar": "1 adet",
+    "not": "Eskisi yıpranmışsa, aynı boyda",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar",
+   "Yıldız ve düz tornavida",
+   "Sünger, kova ve bez",
+   "Telefon kamerası"
+  ],
+  "uyarilar": [
+   "Porselen cıvataları aşırı sıkarsan rezervuar veya klozet çatlar.",
+   "Rezervuar ağırdır; kaldırırken iki elle tut, gerekirse yardım al.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Ara musluğu saat yönünde kapat, sifonu çek, kalan suyu süngerle al.",
+   "Butonu ve kapağı çıkar, her açıdan fotoğraf çek.",
+   "Hortum somununu saat yönünün tersine çevirip sök, altına kova koy.",
+   "Klozet üstü rezervuarsa: klozetin altındaki iki cıvatanın somunlarını saat yönünün tersine sök, rezervuarı dik kaldırıp havlulu yere koy.",
+   "Rezervuarın altındaki büyük plastik somunu saat yönünün tersine çevir, boşaltma ventilini çıkar.",
+   "Doldurma ventilinin altındaki somunu da saat yönünün tersine sök, ventili çıkar.",
+   "Delik çevrelerini sil. Yeni ventilleri contaları içte kalacak şekilde yerleştir, somunlarını elle sık, sonra anahtarla en fazla çeyrek tur ver.",
+   "Klozet üstü rezervuarsa yeni bağlantı contasını tak, rezervuarı yerine koy, cıvataları sırayla biraz biraz ve eşit sık; rezervuar oynamayınca dur.",
+   "Hortumu bağla: elle sık, anahtarla çeyrek tur.",
+   "Flatörü ayarla: su taşma borusunun ağzından yaklaşık 2 cm aşağıda dursun.",
+   "Ara musluğu yavaşça aç, butonu ve kapağı tak.",
+   "Sifonu birkaç kez çek, alt bağlantıları 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Rezervuar duvar içindeyse (gömme rezervuar: bu rehber değil)",
+   "Eski somunlar kireçten dönmüyorsa veya cıvatalar paslanıp kopuyorsa",
+   "Rezervuar veya klozette çatlak varsa"
+  ],
+  "kontrol": "Rezervuar doluyor, su seviyesi taşma borusunun altında duruyor, sifon iki butonla da çalışıyor ve alttan peçete kuru kalıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ008",
+  "kategori": "klozet",
+  "ad": "Rezervuar ile klozet birleşiminden sızıntı",
+  "foto_ipuclari": [
+   "Rezervuar ile klozetin birleştiği yerde damla veya ıslaklık",
+   "Klozetin arkasında, yerde su birikintisi",
+   "Rezervuar elle itince oynuyor",
+   "Cıvata başlarında pas izi"
+  ],
+  "benzer_arizalar": [
+   "KLZ009",
+   "KLZ007",
+   "KLZ013"
+  ],
+  "zorluk": 3,
+  "sure_dk": 60,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Rezervuar klozet bağlantı takımı (büyük conta, cıvata ve pullar)",
+    "miktar": "1 takım",
+    "not": "Eski contayı götür, aynı çapta olanı al",
+    "arama": "rezervuar bağlantı takımı"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar",
+   "Düz tornavida",
+   "Sünger, kova ve bez"
+  ],
+  "uyarilar": [
+   "Cıvataları eşit ve az sık; fazla sıkarsan porselen çatlar.",
+   "Rezervuarı kaldırırken iki elle tut."
+  ],
+  "adimlar": [
+   "Önce suyun gerçekten birleşimden geldiğini anla: hortum bağlantısını kuru peçeteyle sil; kuru kalıyorsa sorun birleşimdedir.",
+   "Rezervuar oynuyorsa önce cıvataları dene: klozetin altındaki somunları sırayla çeyrek tur saat yönünde sık, oynama bitince dur.",
+   "Sızıntı geçmezse ara musluğu saat yönünde kapat, sifonu çek, kalan suyu süngerle al.",
+   "Fotoğraf çek. Hortum somununu saat yönünün tersine sök.",
+   "Klozetin altındaki iki somunu saat yönünün tersine çevirip çıkar, rezervuarı dik kaldırıp havlulu yere koy.",
+   "Eski büyük contayı ve cıvata pullarını çıkar, yüzeyleri kireçten temizle.",
+   "Yeni büyük contayı boşaltma ventilinin altına, cıvata contalarını rezervuarın içine gelecek şekilde tak.",
+   "Rezervuarı yerine koy, somunları elle tak, sonra sağ ve sol sırayla yarım tur sık; rezervuar oynamayınca dur.",
+   "Hortumu bağla, ara musluğu yavaşça aç.",
+   "Birkaç kez sifon çek, birleşimi 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Rezervuarda veya klozet kulağında çatlak varsa",
+   "Cıvatalar paslanıp sökülmüyorsa",
+   "Su klozetin dibinden, yerden geliyorsa (klozet bağlantısı)"
+  ],
+  "kontrol": "Sifon çektikten sonra birleşim yerine tuttuğun peçete kuru kalıyor, rezervuar oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ009",
+  "kategori": "klozet",
+  "ad": "Rezervuar besleme hortumu sızdırıyor",
+  "foto_ipuclari": [
+   "Ara musluk ile rezervuar arasındaki metal örgülü hortumda damla",
+   "Hortum örgüsü paslanmış, kabarmış veya kopmuş",
+   "Hortum somununun altında ıslaklık"
+  ],
+  "benzer_arizalar": [
+   "KLZ008",
+   "KLZ015",
+   "MSL009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Spiral flex hortum 1/2\"",
+    "miktar": "1 adet",
+    "not": "Eski hortumun boyunu ölç; uç ölçüleri (1/2 veya 3/8) eskisiyle aynı olsun",
+    "arama": "spiral flex hortum 1/2"
+   },
+   {
+    "ad": "Hortum contası 1/2\"",
+    "miktar": "2 adet",
+    "not": "Sadece somun sızdırıyorsa conta değiştirmek yeter",
+    "arama": "hortum contası 1/2"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar",
+   "Kova ve bez"
+  ],
+  "uyarilar": [
+   "Örgüsü kabarmış hortumu bekletme; patlayabilir.",
+   "Plastik somunları elle, metal somunları anahtarla çeyrek tur sık; fazlası çatlatır."
+  ],
+  "adimlar": [
+   "Ara musluğu saat yönünde sonuna kadar çevirip kapat.",
+   "Sifonu çek ki hortumdaki basınç boşalsın.",
+   "Hortumun altına kova ve bez koy, fotoğraf çek.",
+   "Hortumun üst ucunu rezervuardan, alt ucunu ara musluktan saat yönünün tersine çevirerek sök.",
+   "Hortumun boyunu ve uçlarını eskisiyle karşılaştır.",
+   "Yeni hortumun contalarının içeride olduğuna bak.",
+   "Önce ara musluk ucunu, sonra rezervuar ucunu saat yönünde elle sık.",
+   "Metal somunlara anahtarla en fazla çeyrek tur ver. Hortumu bükme, rahat bir kavis yapsın.",
+   "Ara musluğu yavaşça aç, rezervuar dolsun.",
+   "İki ucu 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Ara musluk kapanmıyorsa (ana vanayı kapat: TSS004) veya musluk gövdesinden su sızıyorsa",
+   "Ara musluğun duvara girdiği yerden su geliyorsa"
+  ],
+  "kontrol": "Hortumun iki ucuna tutulan peçete 10 dakika sonra kuru kalıyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "KLZ010",
+  "kategori": "klozet",
+  "ad": "Klozet kapağı gevşek ve oynuyor",
+  "foto_ipuclari": [
+   "Klozet kapağı sağa sola kayıyor",
+   "Menteşe vidalarının kapakçıkları açık veya kayıp",
+   "Kapak klozetle hizalı değil, yana kaymış"
+  ],
+  "benzer_arizalar": [
+   "KLZ011",
+   "KLZ013"
+  ],
+  "zorluk": 1,
+  "sure_dk": 10,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Klozet kapağı menteşe vidası seti",
+    "miktar": "1 takım",
+    "not": "Sadece eski vidalar kırık veya paslıysa",
+    "arama": "klozet kapağı menteşe vidası"
+   }
+  ],
+  "aletler": [
+   "Yıldız veya düz tornavida",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Plastik somunları elle sık; zorlarsan diş sıyırır."
+  ],
+  "adimlar": [
+   "Kapağı kaldır, menteşelerin üstündeki küçük kapakçıkları tırnağınla veya düz tornavidayla aç.",
+   "Kapağı klozetin ortasına hizala.",
+   "Üstten vidalı tipte: vidaları tornavidayla saat yönünde sık.",
+   "Alttan somunlu tipte: bir elinle üstten vidayı tut, diğer elinle klozetin altındaki plastik somunu saat yönünde çevir.",
+   "Vidalar dönüp sıkışmıyorsa altındaki genişleyen lastik dübel bitmiştir; vida setini değiştir.",
+   "Kapakçıkları kapat, kapağı birkaç kez aç kapa."
+  ],
+  "ustaya_git": [
+   "Klozetin menteşe deliği kırık veya çatlaksa",
+   "Vida seti değiştirildiği halde kapak hâlâ oynuyorsa (kapağın menteşesi kırık olabilir: KLZ011)"
+  ],
+  "kontrol": "Kapak oturunca elle yana itildiğinde kaymıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ011",
+  "kategori": "klozet",
+  "ad": "Klozet kapağı değişimi",
+  "foto_ipuclari": [
+   "Kapakta çatlak, kırık menteşe veya sararma",
+   "Kapak klozetin boyutuna uymuyor, taşıyor",
+   "Yavaş kapanma özelliği bozulmuş, kapak çarparak kapanıyor"
+  ],
+  "benzer_arizalar": [
+   "KLZ010"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Klozet kapağı (yavaş kapanan veya normal)",
+    "miktar": "1 adet",
+    "not": "Klozetin boyunu, enini ve iki menteşe deliği arasını ölç; mümkünse fotoğrafını götür",
+    "arama": "klozet kapağı"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Yıldız veya düz tornavida",
+   "Bez ve temizleyici"
+  ],
+  "uyarilar": [
+   "Plastik somunları elle sık, fazla sıkma.",
+   "Eldiven tak, menteşe çevresini temizledikten sonra elini yıka."
+  ],
+  "adimlar": [
+   "Ölç: iki menteşe deliği arası, deliklerden klozetin ön ucuna kadar boy ve en geniş yer.",
+   "Ölçülere uyan kapağı al.",
+   "Menteşe kapakçıklarını aç, vidaları tut ve alttaki somunları saat yönünün tersine çevirip çıkar.",
+   "Eski kapağı kaldır, delik çevresini temizle.",
+   "Yeni kapağın vidalarını menteşelere takıp deliklerden geçir.",
+   "Kapağı klozetin ortasına hizala.",
+   "Somunları alttan saat yönünde elle sık; üstten vidalı tipte tornavidayla sık.",
+   "Kapakçıkları kapat, kapağı birkaç kez aç kapa."
+  ],
+  "ustaya_git": [
+   "Menteşe deliği kırık veya klozette çatlak varsa",
+   "Klozetin menteşe delikleri standart değilse ve uygun kapak bulunamıyorsa"
+  ],
+  "kontrol": "Kapak klozetle hizalı, oynamıyor ve düzgün kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ012",
+  "kategori": "klozet",
+  "ad": "Klozet tıkalı (pompa ile açma)",
+  "foto_ipuclari": [
+   "Klozette su seviyesi yüksek, yavaş iniyor veya hiç inmiyor",
+   "Su klozet ağzına yakın",
+   "Klozette kağıt birikmiş"
+  ],
+  "benzer_arizalar": [
+   "GDR002",
+   "GDR011"
+  ],
+  "zorluk": 2,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Klozet pompası (uzun ağızlı)",
+    "miktar": "1 adet",
+    "not": "Düz lavabo pompası değil, altında uzun ağız olanı al",
+    "arama": "klozet pompası"
+   },
+   {
+    "ad": "Uzun plastik eldiven",
+    "miktar": "1 çift",
+    "not": "",
+    "arama": "uzun bulaşık eldiveni"
+   }
+  ],
+  "aletler": [
+   "Eski havlular",
+   "Kova"
+  ],
+  "uyarilar": [
+   "Tekrar sifon çekme; klozet taşar.",
+   "Daha önce kimyasal açıcı döktüysen pompalama; sıçrar ve yakar. Ustaya git.",
+   "Oyuncak, telefon gibi sert bir şey düştüyse pompalama, içeri iter."
+  ],
+  "adimlar": [
+   "Sifonu tekrar çekme. Klozetin çevresine eski havlu ser.",
+   "Eldivenini giy.",
+   "Su çok yüksekse kovayla biraz al; pompanın lastiğini örtecek kadar su kalsın.",
+   "Pompanın uzun ağzını eğik sokarak içindeki havayı çıkar, sonra deliğe tam oturt.",
+   "İlk basışı yavaş yap ki su sıçramasın.",
+   "Sonra pompayı 15-20 kez hızlıca it ve kuvvetle çek. Çekmek itmek kadar önemli.",
+   "Pompayı çıkar, su iniyor mu bak. İnmiyorsa iki tur daha dene.",
+   "Su inince sifon yerine kovayla yavaşça su dök; rahat gidiyorsa sifonu çek.",
+   "Pompayı sıcak suyla yıka, havluları ayrı yıka, ellerini yıka."
+  ],
+  "ustaya_git": [
+   "Lavabo, duş veya yer süzgeci de aynı anda taşıyorsa (ana hat tıkalı)",
+   "Üç turdan sonra hâlâ açılmıyorsa",
+   "Klozete sert bir cisim düştüyse"
+  ],
+  "kontrol": "Sifon çekince su hızla iniyor ve klozet normal seviyede doluyor.",
+  "riskli_yonlendirme": "RSK011"
+ },
+ {
+  "id": "KLZ013",
+  "kategori": "klozet",
+  "ad": "Klozet zemin vidaları gevşek; klozet oynuyor",
+  "foto_ipuclari": [
+   "Klozetin yanlarında vida kapakçıkları, biri açık veya kayıp",
+   "Klozet ile zemin arasında silikon kopmuş, aralık var",
+   "Vida başları paslı"
+  ],
+  "benzer_arizalar": [
+   "KLZ014",
+   "KLZ008"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Klozet montaj vidası seti (vida, pul, kapak)",
+    "miktar": "1 takım",
+    "not": "Sadece eski vidalar paslıysa; aynı boyu al",
+    "arama": "klozet montaj vidası"
+   }
+  ],
+  "aletler": [
+   "Lokma veya ayarlı anahtar",
+   "Düz tornavida",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Vidaları biraz biraz sık; fazla sıkarsan klozet çatlar.",
+   "Klozetin dibinden su geliyorsa sıkma, ustaya git."
+  ],
+  "adimlar": [
+   "Klozetin dibine bak: yerde su veya kötü koku varsa dur, ustaya git.",
+   "Klozetin iki yanındaki vida kapakçıklarını düz tornavidayla nazikçe çıkar.",
+   "Vida başlarının fotoğrafını çek.",
+   "Anahtarla bir taraftaki vidayı çeyrek tur saat yönünde çevir, sonra diğer taraftakini.",
+   "Sırayla çeyrek tur sıkmaya devam et; klozet oynamaz olunca hemen dur.",
+   "Vida boşta dönüyor ve sıkışmıyorsa zemindeki dübel bitmiştir; zorlama.",
+   "Paslı vidayı aynı boyda yenisiyle değiştir, pulunu unutma.",
+   "Kapakçıkları tak. Aralık kaldıysa silikonu yenile (KLZ014)."
+  ],
+  "ustaya_git": [
+   "Vida boşta dönüyor ve sıkışmıyorsa (dübel yenilemek için klozet sökülmeli)",
+   "Klozetin dibinden su sızıyor veya koku geliyorsa",
+   "Klozette çatlak görürsen"
+  ],
+  "kontrol": "Klozetin üstüne oturup sağa sola kıpırdayınca oynamıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ014",
+  "kategori": "klozet",
+  "ad": "Klozet dibindeki silikon kararmış (yenileme)",
+  "foto_ipuclari": [
+   "Klozetin zeminle birleştiği çizgide siyah veya kahverengi lekeler",
+   "Silikon yer yer kopmuş, kabarmış",
+   "Silikonun altında kir birikmiş"
+  ],
+  "benzer_arizalar": [
+   "KLZ013",
+   "SLK005"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Antibakteriyel banyo silikonu",
+    "miktar": "1 tüp",
+    "not": "Beyaz veya şeffaf, ıslak hacim için olan",
+    "arama": "banyo silikonu antibakteriyel"
+   },
+   {
+    "ad": "Silikon tabancası",
+    "miktar": "1 adet",
+    "not": "",
+    "arama": "silikon tabancası"
+   },
+   {
+    "ad": "Maskeleme bandı",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "maskeleme bandı"
+   }
+  ],
+  "aletler": [
+   "Maket bıçağı veya silikon kazıyıcı",
+   "Silikon düzeltme spatulası",
+   "Bez, eldiven"
+  ],
+  "uyarilar": [
+   "Maket bıçağını kendinden uzağa doğru çek.",
+   "Temizlikte tek bir ürün kullan; çamaşır suyunu başka kimyasalla asla karıştırma, pencereyi aç.",
+   "Silikon 24 saat suya değmesin."
+  ],
+  "adimlar": [
+   "Eldivenini giy, pencereyi aç.",
+   "Eski silikonu maket bıçağıyla iki kenarından kes, ucundan tutup çekerek sök.",
+   "Kalan parçaları kazıyıcıyla al. Zemine ve porselene bıçakla bastırma.",
+   "Birleşim yerini temizleyip iyice kurula; birkaç saat kurumaya bırak.",
+   "Klozetin kenarına ve zemine, aralarında 3-4 mm boşluk bırakarak maskeleme bandı yapıştır.",
+   "Silikonu tabancayla tek ve düzgün bir çizgi halinde sık.",
+   "Sabunlu suya batırdığın spatula ya da parmakla bir kerede düzelt.",
+   "Silikon yaşken bantları hemen, dışa doğru çekerek sök.",
+   "24 saat klozeti silme ve zemini yıkama."
+  ],
+  "ustaya_git": [
+   "Silikonu sökünce altında ıslaklık veya su birikintisi çıkarsa (klozet bağlantısı sızdırıyor)",
+   "Klozet oynuyorsa önce KLZ013'ü yap, geçmezse ustaya git"
+  ],
+  "kontrol": "Silikon çizgisi düz, boşluksuz ve 24 saat sonra parmakla bastırınca yapışmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ015",
+  "kategori": "klozet",
+  "ad": "Taharet musluğu sızdırıyor veya çalışmıyor",
+  "foto_ipuclari": [
+   "Klozetin yanında duvardan çıkan küçük taharet musluğu",
+   "Musluğun kolundan veya altından damla",
+   "Musluk açılınca taharetten su gelmiyor veya çok az geliyor"
+  ],
+  "benzer_arizalar": [
+   "KLZ016",
+   "KLZ009",
+   "MSL010"
+  ],
+  "zorluk": 2,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Taharet musluğu 1/2\"",
+    "miktar": "1 adet",
+    "not": "Eskisini götür, aynı bağlantı tipinde olanı al",
+    "arama": "taharet musluğu"
+   },
+   {
+    "ad": "Teflon bant",
+    "miktar": "1 rulo",
+    "not": "",
+    "arama": "teflon bant"
+   },
+   {
+    "ad": "Spiral flex hortum 1/2\"",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Hortum yıpranmışsa",
+    "arama": "spiral flex hortum 1/2"
+   }
+  ],
+  "aletler": [
+   "Ayarlı (İngiliz) anahtar",
+   "Kova ve bez",
+   "Eski diş fırçası"
+  ],
+  "uyarilar": [
+   "Taharet musluğu duvara doğrudan bağlıdır; sökmeden önce evin ana vanasını kapat (TSS004).",
+   "Duvardaki bağlantı dönerse veya oynarsa hemen dur."
+  ],
+  "adimlar": [
+   "Sızıntı hortum somunundaysa önce sadece somunu saat yönünde çeyrek tur sık. Geçtiyse iş bitti.",
+   "Geçmediyse veya musluk kolundan sızıyorsa ya da hiç su gelmiyorsa evin ana vanasını kapat.",
+   "Başka bir musluğu açıp basıncı boşalt. Altına kova ve bez koy, fotoğraf çek.",
+   "Hortum somununu saat yönünün tersine çevirip musluktan ayır.",
+   "Su gelmiyorduysa musluğun çıkışındaki süzgeci ve hortumu temizle; tıkalı olan buysa geri tak.",
+   "Musluk bozuksa musluğu anahtarla saat yönünün tersine yavaşça çevirip sök. Duvardaki bağlantı onunla birlikte dönerse hemen dur.",
+   "Duvardaki dişi temizle. Yeni musluğun dişine teflonu, dişin ucuna bakarken saat yönünde 10-15 tur sar.",
+   "Yeni musluğu saat yönünde önce elle, sonra anahtarla, kolu yukarı bakana kadar çevir. Zorlama.",
+   "Hortumu bağla, elle sık, anahtarla çeyrek tur ver.",
+   "Ana vanayı yavaşça aç, musluğu aç kapa, 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Duvardaki bağlantı dönüyor, oynuyor veya duvarın içinden su geliyorsa",
+   "Ana vana kapanmıyorsa",
+   "Musluğu değiştirdikten sonra hâlâ hiç su gelmiyorsa"
+  ],
+  "kontrol": "Taharet musluğu açılınca su rahat geliyor, kapanınca damlama yok ve bağlantılar 10 dakika kuru kalıyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "KLZ016",
+  "kategori": "klozet",
+  "ad": "Taharet borusu kireçlenmiş; az su geliyor",
+  "foto_ipuclari": [
+   "Klozetin içindeki taharet ağzında beyaz veya sarı kireç",
+   "Taharetten su ince veya yana fışkırıyor",
+   "Taharet musluğu açık ama akış zayıf"
+  ],
+  "benzer_arizalar": [
+   "KLZ015",
+   "MSL020"
+  ],
+  "zorluk": 1,
+  "sure_dk": 40,
+  "guvenlik": "su_kapat",
+  "malzemeler": [
+   {
+    "ad": "Beyaz sirke veya limon tuzu",
+    "miktar": "1 bardak sirke veya 1 yemek kaşığı limon tuzu",
+    "not": "İkisinden birini kullan; çamaşır suyuyla asla karıştırma",
+    "arama": "limon tuzu"
+   },
+   {
+    "ad": "Küçük naylon poşet ve lastik",
+    "miktar": "1 adet",
+    "not": "Taharet ağzını sirkeye batırmak için",
+    "arama": "buzdolabı poşeti"
+   }
+  ],
+  "aletler": [
+   "Eski diş fırçası",
+   "Kürdan",
+   "Eldiven"
+  ],
+  "uyarilar": [
+   "Eldiven tak, pencereyi aç.",
+   "Kireç çözücüyü başka bir temizleyiciyle karıştırma."
+  ],
+  "adimlar": [
+   "Taharet musluğunu kapat. Eldivenini giy.",
+   "Klozeti iyice temizle ve taharet ağzının çevresini kurula.",
+   "Poşete sirke koy, taharet ağzı içinde kalacak şekilde geçirip lastikle bağla. Ağız ayrı çubuksa çubuğu çıkarıp bardakta beklet.",
+   "1-2 saat bekle.",
+   "Poşeti çıkar, ağzı diş fırçasıyla fırçala, delikleri kürdanla nazikçe aç.",
+   "Musluğu açıp 1 dakika su akıt, kireç parçaları gitsin.",
+   "Akış hâlâ zayıfsa ana vanayı veya ara musluğu kapat, hortumun musluk tarafındaki somunu sök, içindeki süzgeci temizle (KLZ015).",
+   "Her şeyi tak, suyu yavaşça aç, bağlantıyı 10 dakika kuru peçeteyle kontrol et."
+  ],
+  "ustaya_git": [
+   "Taharet borusu klozetin içinde kırık veya çatlaksa",
+   "Temizliğe rağmen hiç su gelmiyorsa"
+  ],
+  "kontrol": "Taharetten su düzgün ve tek demet halinde geliyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "KLZ017",
+  "kategori": "klozet",
+  "ad": "Gömme rezervuar kumanda paneli (buton) takılıyor",
+  "foto_ipuclari": [
+   "Duvarda klozetin üstünde düz bir kumanda plakası, rezervuar görünmüyor",
+   "Plakadaki butonlardan biri içeride kalıyor veya sert basılıyor",
+   "Plaka duvara tam oturmamış, kenarında boşluk var"
+  ],
+  "benzer_arizalar": [
+   "KLZ005",
+   "KLZ001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Gömme rezervuar kumanda paneli",
+    "miktar": "1 adet (gerekirse)",
+    "not": "Plakanın arkasındaki model etiketinin fotoğrafını götür; sadece aynı sisteme uyan alınır",
+    "arama": "gömme rezervuar kumanda paneli"
+   }
+  ],
+  "aletler": [
+   "Yumuşak bez",
+   "Eski diş fırçası",
+   "Telefon kamerası"
+  ],
+  "uyarilar": [
+   "Sadece kumanda plakasını ve hemen arkasındaki itici çubukları ellersin. Duvarın içindeki hiçbir parçayı sökme.",
+   "Plakayı tornavidayla kanırtma; seramik kırılır."
+  ],
+  "adimlar": [
+   "Plakayı çıkar: çoğu plaka yukarı itilip alttan öne çekilerek çıkar. Emin değilsen kılavuza bak.",
+   "Arkadaki itici çubukların ve ayar parçalarının fotoğrafını çek.",
+   "Plakanın arkasını ve butonları ılık suyla nemli bezle sil, kireci diş fırçasıyla al.",
+   "Butonlara ayrı ayrı bas; yayları rahat geri geliyor mu bak.",
+   "İtici çubuklar ve plaka arasında kılavuzun dediği kadar boşluk olmalı; çubuk çok uzunsa butona hep basılı kalır.",
+   "Çubuk boyu ayarlıysa çubuğu kılavuzdaki gibi bir diş kısalt veya uzat.",
+   "Plakayı eğri değil, tam düz yerine oturt; aşırı bastırma.",
+   "Sifonu iki butonla da birkaç kez çalıştır."
+  ],
+  "ustaya_git": [
+   "Plakanın arkasındaki açıklıkta ıslaklık, damlama veya duvar içinde su sesi varsa",
+   "Çubuk ayarı ve temizlik işe yaramazsa",
+   "Duvar içindeki çerçeve veya mekanizma kırıksa"
+  ],
+  "kontrol": "İki buton da rahat basılıyor, bırakınca hemen geri geliyor ve sifon su çekmeyi bitirince duruyor.",
+  "riskli_yonlendirme": "RSK009"
+ },
+ {
+  "id": "KLZ018",
+  "kategori": "klozet",
+  "ad": "Sifon çekince az su geliyor (rezervuar su seviyesi ayarı)",
+  "foto_ipuclari": [
+   "Rezervuardaki su seviyesi taşma borusunun çok altında",
+   "Sifon çekilince klozet tam temizlenmiyor",
+   "Flatör en alt konumda"
+  ],
+  "benzer_arizalar": [
+   "KLZ002",
+   "KLZ004"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "su_kapat",
+  "malzemeler": [],
+  "aletler": [
+   "Düz tornavida",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Kapağı havlunun üstüne koy; porselen kırılır.",
+   "Ayar vidasını zorlama."
+  ],
+  "adimlar": [
+   "Ara musluğun tam açık olduğuna bak: kolu saat yönünün tersine sonuna kadar çevir.",
+   "Butonu ve rezervuar kapağını çıkar, fotoğraf çek.",
+   "Su seviyesine bak. Taşma borusunun ağzından 2 cm'den çok aşağıdaysa su azdır.",
+   "Ara musluğu saat yönünde kapat, sifonu çek.",
+   "Flatörü yukarı al: çubuklu tipte ayar vidasını saat yönünde çevir; dikey tipte klipsi sıkıp flatörü yukarı kaydır.",
+   "Hedef: su taşma borusunun ağzından yaklaşık 2 cm aşağıda dursun.",
+   "Çift butonlu takımda boşaltma ventilinde küçük-büyük su ayarı varsa büyük butonu en yüksek konuma getir.",
+   "Ara musluğu yavaşça aç, rezervuar dolsun, sifonu çekip dene.",
+   "Kapağı ve butonu tak."
+  ],
+  "ustaya_git": [
+   "Su ayardan sonra taşma borusuna akıyorsa ve geri indirince yine az geliyorsa",
+   "Sifon iyi su verdiği halde klozet temizlenmiyorsa (gider tarafı sorunlu olabilir)"
+  ],
+  "kontrol": "Rezervuar dolunca su taşma borusunun ağzının 2 cm altında duruyor ve sifon klozeti tam temizliyor.",
+  "riskli_yonlendirme": null
+ }
+]

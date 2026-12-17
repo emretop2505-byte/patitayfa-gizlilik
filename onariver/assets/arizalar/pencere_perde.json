@@ -1,0 +1,900 @@
+[
+ {
+  "id": "PNC001",
+  "kategori": "pencere_perde",
+  "ad": "PVC pencere zor kapanıyor (kanat ayarı)",
+  "foto_ipuclari": [
+   "Kanat kapanırken alt köşesi kasaya çarpıyor veya sürtüyor",
+   "Kanat ile kasa arasındaki boşluk bir yanda geniş, öbür yanda dar",
+   "Kol zor dönüyor, kanadı bastırmak gerekiyor"
+  ],
+  "benzer_arizalar": [
+   "PNC004",
+   "PNC005",
+   "PNC016"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "PVC pencere ayar anahtarı (alyan 4 mm)",
+    "miktar": "1 adet",
+    "not": "Normal 4 mm alyan da olur",
+    "arama": "pvc pencere ayar anahtarı"
+   },
+   {
+    "ad": "Silikonlu yağlayıcı sprey",
+    "miktar": "1 kutu",
+    "not": "Mekanizma ve mantarlar için",
+    "arama": "silikon sprey yağlayıcı"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Hep içeriden çalış; pencereden dışarı sarkma.",
+   "Kanadı menteşeden çıkarma; ayarlar kanat takılıyken yapılır.",
+   "Cam çatlaksa dokunma, camcı çağır."
+  ],
+  "adimlar": [
+   "Pencereyi açıp kanadın kasaya nerede sürttüğüne bak; sürten yerde iz olur.",
+   "Kanat kenarındaki mekanizmayı ve yuvarlak mantarları bezle sil, mantarlara ve menteşelere biraz yağ sık.",
+   "Kolu 10 kez çevir; zorlanma geçtiyse iş bitti.",
+   "Kanat alttan sürtüyorsa alt menteşenin plastik kapağını çıkar.",
+   "Menteşenin üstündeki vidaya alyanı tak, çeyrek tur çevir ve kanadı kapatıp dene; kötüleştiyse ters yöne çevir.",
+   "Kanat kol tarafında kasaya çarpıyorsa alt menteşenin yanındaki vidayı ve üstteki makasın vidasını çeyrek tur çevirip dene.",
+   "Kol çok sıkı dönüyorsa kanat kenarındaki mantarları alyanla veya penseyle biraz çevirip daha gevşek konuma al.",
+   "Her ayardan sonra kanadı açıp kapatarak dene."
+  ],
+  "ustaya_git": [
+   "Menteşe veya makas kırıksa",
+   "Kanat iki ayardan sonra hâlâ çarpıyorsa",
+   "Kasa duvardan oynuyorsa"
+  ],
+  "kontrol": "Kanat sürtmeden kapanıyor ve kol zorlanmadan aşağı iniyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC002",
+  "kategori": "pencere_perde",
+  "ad": "PVC pencere kolu değişimi",
+  "foto_ipuclari": [
+   "Kırık, çatlak veya boşta dönen pencere kolu",
+   "Kolun altındaki dönebilen kapak (rozet)",
+   "Kolun takıldığı yerde kare mil"
+  ],
+  "benzer_arizalar": [
+   "PNC001"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "PVC pencere kolu",
+    "miktar": "1 adet",
+    "not": "Eski kolu mağazaya götür; mil boyu aynı olsun. Çocuk varsa kilitli kol al",
+    "arama": "pvc pencere kolu"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Hep içeriden çalış.",
+   "Kolu sökerken pencere kapalı olsun; mekanizma kendiliğinden dönmesin."
+  ],
+  "adimlar": [
+   "Pencereyi kapat; kol aşağı baksın.",
+   "Kolun altındaki ince kapağı parmağınla tut, çeyrek tur çevir; altında iki vida görünür.",
+   "İki vidayı saat yönünün tersine (sola) çevirip sök.",
+   "Kolu düz bir şekilde kendine doğru çekip çıkar.",
+   "Yeni kolu aynı konumda (aşağı bakarken) mile oturt.",
+   "İki vidayı tak, sağa çevirerek sık.",
+   "Kapağı geri çevirip vidaları kapat.",
+   "Kolu aç, devir, kapat konumlarına çevirip dene."
+  ],
+  "ustaya_git": [
+   "Yeni kol takıldığı halde mekanizma dönmüyorsa",
+   "Vida delikleri profilde dağılmışsa"
+  ],
+  "kontrol": "Kol oynamıyor; pencere açılıyor, devriliyor ve sıkıca kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC003",
+  "kategori": "pencere_perde",
+  "ad": "PVC pencere fitili değişimi",
+  "foto_ipuclari": [
+   "Kanat veya kasa çevresindeki lastik fitil çatlamış, sertleşmiş veya kopmuş",
+   "Fitil kanaldan dışarı çıkmış",
+   "Fitilde siyah küf izi"
+  ],
+  "benzer_arizalar": [
+   "PNC004"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Pencere fitili (PVC pencereye uygun)",
+    "miktar": "kanat çevresi kadar + 20 cm",
+    "not": "Eski fitilden 10 cm kesip mağazaya götür; aynı şekilde olmalı",
+    "arama": "pvc pencere fitili"
+   },
+   {
+    "ad": "Fitil yağı veya silikonlu sprey",
+    "miktar": "1 kutu",
+    "not": "Takılınca fitili yumuşak tutar",
+    "arama": "fitil bakım spreyi"
+   }
+  ],
+  "aletler": [
+   "Makas",
+   "Metre",
+   "Düz tornavida"
+  ],
+  "uyarilar": [
+   "Hep içeriden çalış; kanadın dış yüzüne uzanma.",
+   "Fitili gerdirerek takma; kısalıp köşede boşluk bırakır."
+  ],
+  "adimlar": [
+   "Pencereyi aç; kanadın çevresini metreyle ölç.",
+   "Eski fitilin bir ucunu bul ve yavaşça çekip kanaldan çıkar.",
+   "Kanalın içini düz tornavidanın ucu ve nemli bezle temizle.",
+   "Yeni fitili kanadın üst ortasından başlat.",
+   "Fitilin ayağını kanala parmağınla bastırarak sok; gerdirme.",
+   "Köşelerde fitili kesme, kıvırarak dön.",
+   "Başladığın yere gelince 2-3 mm fazla bırakıp kes ve iki ucu birbirine bastır.",
+   "Fitile ince bir kat sprey sık, pencereyi kapatıp kağıt testi yap: kâğıdı araya sıkıştır, çekince zor çıkmalı."
+  ],
+  "ustaya_git": [
+   "Fitil kanalı kırık veya yoksa",
+   "Yeni fitille kanat kapanmıyorsa"
+  ],
+  "kontrol": "Fitil her yerde kanala oturmuş; kapalı pencereye sıkıştırılan kâğıt zor çıkıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC004",
+  "kategori": "pencere_perde",
+  "ad": "Kapalı pencereden hava geliyor",
+  "foto_ipuclari": [
+   "Kanat kenarında yıpranmış fitil",
+   "Kasa ile duvar arasında boşluk veya kırık silikon",
+   "Pencere kenarında perdenin hava ile oynaması"
+  ],
+  "benzer_arizalar": [
+   "PNC003",
+   "PNC001"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "PVC pencere ayar anahtarı (alyan 4 mm)",
+    "miktar": "1 adet",
+    "not": "Mantar ayarı için",
+    "arama": "pvc pencere ayar anahtarı"
+   },
+   {
+    "ad": "Beyaz akrilik mastik veya silikon",
+    "miktar": "1 tüp",
+    "not": "Yalnız içteki kasa-duvar birleşimi için",
+    "arama": "akrilik mastik beyaz"
+   }
+  ],
+  "aletler": [
+   "Silikon tabancası",
+   "Alyan anahtar seti",
+   "Bir kâğıt"
+  ],
+  "uyarilar": [
+   "Yalnız içeriden çalış; dış taraftaki boşlukları doldurmak için dışarı sarkma.",
+   "Cam ile çerçeve arasından hava geliyorsa camcıya git."
+  ],
+  "adimlar": [
+   "Kâğıt testi yap: pencerenin arasına bir kâğıt sıkıştır, pencereyi kapat ve kâğıdı çek.",
+   "Bunu kanadın her kenarında tekrarla; kâğıdın kolay çıktığı yerleri not et.",
+   "Kanat kenarındaki yuvarlak mantarları bul; alyanla veya penseyle sıkı (kış) konumuna çevir.",
+   "Kâğıt testini tekrarla.",
+   "Hâlâ kolay çıkıyorsa fitil yıpranmıştır; fitili değiştir (PVC pencere fitili rehberi).",
+   "Hava kasa ile duvar arasından geliyorsa içteki eski kırık silikonu bıçakla kazı.",
+   "Temiz ve kuru birleşim yerine içeriden mastik çek, ıslak parmakla düzelt."
+  ],
+  "ustaya_git": [
+   "Hava dış taraftan, kasa ile duvar arasından geliyorsa",
+   "Kanat sıkı konumda bile kâğıdı tutmuyorsa"
+  ],
+  "kontrol": "Kâğıt testinde kâğıt her kenarda zor çıkıyor ve pencere kenarında esinti hissedilmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC005",
+  "kategori": "pencere_perde",
+  "ad": "Pencere menteşesi gıcırdıyor veya sert",
+  "foto_ipuclari": [
+   "Alt menteşe veya üst makas çevresinde kir ve toz",
+   "Videoda kanat açılırken gıcırtı",
+   "Kurumuş, kararmış yağ izi"
+  ],
+  "benzer_arizalar": [
+   "PNC001"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Silikonlu yağlayıcı sprey",
+    "miktar": "1 kutu",
+    "not": "Hafif makine yağı da olur",
+    "arama": "silikon sprey yağlayıcı"
+   }
+  ],
+  "aletler": [
+   "Eski diş fırçası",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Hep içeriden çalış.",
+   "Yağı fitile ve cama sıkma."
+  ],
+  "adimlar": [
+   "Pencereyi tamamen aç.",
+   "Alt menteşedeki ve üstteki makastaki tozu diş fırçasıyla temizle.",
+   "Alt menteşenin dönme noktasına kısa bir kez sprey sık.",
+   "Kanat kenarındaki mekanizmanın hareketli yerlerine ve mantarlara da sık.",
+   "Pencereyi devirme konumuna al, üstteki makasın kayan parçasına sık.",
+   "Kanadı 10 kez açıp kapat, devirip kapat.",
+   "Taşan yağı bezle sil."
+  ],
+  "ustaya_git": [
+   "Menteşe veya makas çatlamışsa",
+   "Kanat devirme konumunda yerinden çıkıyorsa"
+  ],
+  "kontrol": "Kanat sessiz ve yumuşak açılıyor, devriliyor ve kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC006",
+  "kategori": "pencere_perde",
+  "ad": "Sineklik takma",
+  "foto_ipuclari": [
+   "Sinekliksiz açık pencere veya balkon kapısı",
+   "Kasa iç yüzünde düz kenar",
+   "Eski sineklikten kalan cırt bant veya yapışkan izi"
+  ],
+  "benzer_arizalar": [
+   "PNC007"
+  ],
+  "zorluk": 1,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Cırt bantlı sineklik seti",
+    "miktar": "1 adet",
+    "not": "Pencerenin iç ölçüsünden büyük olanı al; fazlası kesilir",
+    "arama": "cırtlı sineklik"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Makas",
+   "Bez ve alkol"
+  ],
+  "uyarilar": [
+   "Sinekliği içeriden tak; dış yüzeye ulaşmak için dışarı sarkma.",
+   "Merdiven gerekirse sağlam iki basamaklı merdiven kullan."
+  ],
+  "adimlar": [
+   "Pencereyi aç; kasanın iç kenarının genişliğini ve yüksekliğini ölç.",
+   "Kasanın iç yüzünü alkollü bezle sil ve kurusun.",
+   "Cırt bandı kasanın dört kenarına, köşelerden başlayarak yapıştır ve bastır.",
+   "Yapıştırıcının tutması için yarım saat bekle.",
+   "Tülü üst kenardan başlayarak cırt banda bastır.",
+   "Sonra yanları, en son altı bastır; tül gergin ama kırışıksız olsun.",
+   "Taşan tülü makasla kes.",
+   "Kanadın tüle değmeden kapanıp kapanmadığını kontrol et."
+  ],
+  "ustaya_git": [
+   "Menteşeli veya pileli sineklik dışarıdan takılacaksa",
+   "Pencere yüksekte ve iç kenara içeriden ulaşamıyorsan"
+  ],
+  "kontrol": "Tül dört kenardan boşluksuz yapışık, pencere tüle takılmadan açılıp kapanıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC007",
+  "kategori": "pencere_perde",
+  "ad": "Sineklik tülü yırtık (tül değişimi)",
+  "foto_ipuclari": [
+   "Sineklik tülünde delik veya yırtık",
+   "Alüminyum çerçeveli sineklik",
+   "Çerçeve kanalındaki lastik fitil"
+  ],
+  "benzer_arizalar": [
+   "PNC006"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Sineklik tülü",
+    "miktar": "çerçeveden her yanda 5 cm büyük",
+    "not": "",
+    "arama": "sineklik tülü"
+   },
+   {
+    "ad": "Sineklik fitili",
+    "miktar": "çerçeve çevresi kadar",
+    "not": "Eski fitil sertleşmişse; kalınlığı aynı olsun",
+    "arama": "sineklik fitili"
+   }
+  ],
+  "aletler": [
+   "Fitil makarası (sineklik ruleti)",
+   "Maket bıçağı",
+   "Düz tornavida"
+  ],
+  "uyarilar": [
+   "Sinekliği yerinden içeriden çıkar; dışarı uzanıp tutmaya çalışma.",
+   "Maket bıçağını kendinden uzağa doğru çek."
+  ],
+  "adimlar": [
+   "Sineklik çerçevesini yerinden çıkar ve bir masaya yatır.",
+   "Çerçeve kanalındaki fitilin ucunu tornavidayla kaldır, fitili çekip çıkar.",
+   "Eski tülü çıkar ve kanalı temizle.",
+   "Yeni tülü çerçevenin üstüne ser; her yanda 5 cm fazla kalsın.",
+   "Bir köşeden başlayarak fitili tülün üstünden kanala koy ve makarayla bastırarak it.",
+   "Karşı kenara geçerken tülü hafifçe ger; kırışık kalmasın.",
+   "Dört kenar bitince fitili kes.",
+   "Fazla tülü maket bıçağıyla fitilin dış kenarından kes.",
+   "Sinekliği yerine tak."
+  ],
+  "ustaya_git": [
+   "Çerçeve eğilmiş veya köşesi kırıksa",
+   "Pileli veya stor sineklik mekanizması bozuksa"
+  ],
+  "kontrol": "Tül gergin ve kırışıksız, fitil kanaldan çıkmıyor ve sineklik yerine rahat oturuyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC008",
+  "kategori": "pencere_perde",
+  "ad": "Stor perde mekanizması çalışmıyor veya zinciri koptu",
+  "foto_ipuclari": [
+   "Kopmuş boncuklu plastik zincir",
+   "Perde yukarı çıkmıyor veya kendiliğinden iniyor",
+   "Perde borusunun ucunda plastik mekanizma"
+  ],
+  "benzer_arizalar": [
+   "PNC011"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Stor perde zinciri ve zincir eki",
+    "miktar": "1 takım",
+    "not": "Boncuk aralığı eskisiyle aynı olsun",
+    "arama": "stor perde zinciri"
+   },
+   {
+    "ad": "Stor perde mekanizması",
+    "miktar": "1 adet",
+    "not": "Mekanizma kırıksa; boru çapını ölç (örnek 25 veya 32 mm)",
+    "arama": "stor perde mekanizması"
+   },
+   {
+    "ad": "Zincir gergi aparatı",
+    "miktar": "1 adet",
+    "not": "Çocuklu evde zinciri duvara sabitlemek için",
+    "arama": "stor zincir gergi"
+   }
+  ],
+  "aletler": [
+   "Sağlam iki basamaklı merdiven",
+   "Düz tornavida",
+   "Metre"
+  ],
+  "uyarilar": [
+   "Çocuk varsa zinciri boşta sarkıtma; duvara gergiyle sabitle.",
+   "Perdeyi indirirken başının üstüne düşmemesi için iki elinle tut."
+  ],
+  "adimlar": [
+   "Perdeyi elinle sonuna kadar indir.",
+   "Merdivene çık; perde borusunu iki ucundan tutup montaj ayaklarından yukarı doğru iterek çıkar.",
+   "Zincir yalnızca koptuysa: iki ucu zincir ekiyle birleştir ve 7. adıma geç.",
+   "Mekanizma bozuksa borunun zincirli ucundaki plastik mekanizmayı borudan çekip çıkar.",
+   "Yeni mekanizmayı aynı yöne bakacak şekilde boruya sonuna kadar it.",
+   "Zinciri mekanizmanın makarasına geçir.",
+   "Boruyu montaj ayaklarına önce mekanizma tarafından, sonra öbür uçtan oturt.",
+   "Zinciri çekip perdeyi indirip kaldır; perde yamuk sarılıyorsa boruyu çıkarıp düz tak.",
+   "Zinciri gergi aparatıyla duvara sabitle."
+  ],
+  "ustaya_git": [
+   "Montaj ayağı duvardan veya tavandan sökülmüşse ve delmek gerekiyorsa",
+   "Motorlu stor perdeyse"
+  ],
+  "kontrol": "Perde zincirle sonuna kadar iniyor ve çıkıyor, bıraktığın yerde kalıyor ve zincir sabit.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC009",
+  "kategori": "pencere_perde",
+  "ad": "Korniş veya perde rayı düştü",
+  "foto_ipuclari": [
+   "Duvarda veya tavanda boş kalmış dübel delikleri",
+   "Sarkmış veya yere düşmüş korniş",
+   "Dübel delik çevresinde dökülmüş sıva"
+  ],
+  "benzer_arizalar": [
+   "PNC010",
+   "PNC011"
+  ],
+  "zorluk": 2,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Plastik dübel 8 mm ve vida",
+    "miktar": "korniş ayağı başına 1",
+    "not": "Gazbeton duvarda gazbeton dübeli, alçıpanda alçıpan dübeli kullan",
+    "arama": "plastik dübel 8 mm"
+   },
+   {
+    "ad": "Korniş montaj ayağı",
+    "miktar": "eskisi kadar",
+    "not": "Eskisi kırıldıysa; her 1-1,2 metreye bir ayak koy",
+    "arama": "korniş montaj ayağı"
+   }
+  ],
+  "aletler": [
+   "Darbeli matkap ve 8 mm uç",
+   "Kablo ve boru dedektörü",
+   "Sağlam iki basamaklı merdiven",
+   "Su terazisi",
+   "Koruyucu gözlük"
+  ],
+  "uyarilar": [
+   "Delmeden önce dedektörle kablo ve boru ara.",
+   "Prizin ve anahtarın tam üstünü ve altını delme; kablolar oradan geçer.",
+   "Pencereden dışarı sarkma; tabure yerine iki basamaklı merdiven kullan.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Perdeyi kornişten çıkar, kornişi indir.",
+   "Eski deliklere bak; dübel boşalmışsa eski deliğin 3-4 cm yanına yeni yer işaretle.",
+   "Dedektörü her işaretin üstünde gezdir; ötüyorsa başka yer seç.",
+   "İşaretleri su terazisiyle aynı hizaya getir.",
+   "Gözlüğünü tak; merdivene çık ve matkabı duvara dik tutarak 8 mm delik aç.",
+   "Tozu üfle, dübeli deliğe it.",
+   "Montaj ayaklarını vidalarla sık.",
+   "Kornişi ayaklara oturt ve kilitle, sonra perdeyi tak.",
+   "Kornişi hafifçe aşağı çekerek sağlam mı dene."
+  ],
+  "ustaya_git": [
+   "Delik açınca toz yerine su çıkarsa veya bakır görürsen (hemen dur)",
+   "Tavan asma tavan veya ince alçıpansa ve ağır perde asılacaksa",
+   "Dübel her yerde boşa dönüyorsa"
+  ],
+  "kontrol": "Korniş düz duruyor, hafif çekince oynamıyor ve perde rahat kayıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC010",
+  "kategori": "pencere_perde",
+  "ad": "Perde rayı makarası veya kancası kırık",
+  "foto_ipuclari": [
+   "Raydan sarkan veya eksik plastik makara",
+   "Kırık perde kancası",
+   "Perdenin bir bölümü raydan aşağı sarkmış"
+  ],
+  "benzer_arizalar": [
+   "PNC009"
+  ],
+  "zorluk": 1,
+  "sure_dk": 25,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Perde rayı makarası",
+    "miktar": "eksik sayısı kadar + 5",
+    "not": "Eski makarayı mağazaya götür; ray tipine uymalı",
+    "arama": "perde rayı makarası"
+   },
+   {
+    "ad": "Perde kancası",
+    "miktar": "eksik sayısı kadar + 5",
+    "not": "",
+    "arama": "perde kancası"
+   }
+  ],
+  "aletler": [
+   "Sağlam iki basamaklı merdiven",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Tabure veya sandalye kullanma; iki basamaklı merdiven kullan.",
+   "Pencereden dışarı sarkma."
+  ],
+  "adimlar": [
+   "Perdeyi kancalarından çıkarıp indir.",
+   "Rayın bir ucundaki tıpayı bul; vidalıysa tornavidayla sök, takmaysa çekip çıkar.",
+   "Kırık makaraları raydan uca doğru kaydırıp çıkar.",
+   "Yeni makaraları uçtan raya tek tek sok ve içeri kaydır.",
+   "Uç tıpasını geri tak.",
+   "Perdenin kırık kancalarını değiştir.",
+   "Perdeyi kancalarla makaralara tak ve açıp kapatarak dene."
+  ],
+  "ustaya_git": [
+   "Ray eğilmiş veya kırılmışsa",
+   "Ray tavandan sökülüyorsa (Korniş düştü rehberi)"
+  ],
+  "kontrol": "Perde takılmadan bir uçtan öbür uca kayıyor ve hiçbir yeri sarkmıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC011",
+  "kategori": "pencere_perde",
+  "ad": "Jaluzi veya zebra perde takma",
+  "foto_ipuclari": [
+   "Kutusunda yeni jaluzi veya zebra perde",
+   "Pencere kasası üstünde montaj alanı",
+   "Pencere kanadında perdesiz cam"
+  ],
+  "benzer_arizalar": [
+   "PNC008",
+   "PNC009"
+  ],
+  "zorluk": 2,
+  "sure_dk": 45,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Zebra perde veya jaluzi (ölçüye göre)",
+    "miktar": "1 adet",
+    "not": "Kanadın veya pencere boşluğunun genişliğini ve yüksekliğini ölçüp al",
+    "arama": "zebra perde"
+   },
+   {
+    "ad": "Delmeden montaj aparatı",
+    "miktar": "1 takım",
+    "not": "PVC kanada delmeden takmak istersen",
+    "arama": "zebra perde delmeden aparat"
+   },
+   {
+    "ad": "Plastik dübel 6 mm ve vida",
+    "miktar": "montaj ayağı başına 2",
+    "not": "Duvara veya tavana takacaksan",
+    "arama": "dübel 6 mm"
+   }
+  ],
+  "aletler": [
+   "Metre",
+   "Kablo ve boru dedektörü",
+   "Darbeli matkap ve 6 mm uç",
+   "Sağlam iki basamaklı merdiven",
+   "Yıldız tornavida"
+  ],
+  "uyarilar": [
+   "Duvarı delmeden önce dedektörle kablo ve boru ara; prizin ve anahtarın üst hizasını delme.",
+   "PVC kanada vida takacaksan camın olduğu yere yaklaşma; delmeden aparatı tercih et.",
+   "Çocuk varsa ip veya zinciri gergiyle duvara sabitle.",
+   "Kiradaysan ev sahibine haber ver."
+  ],
+  "adimlar": [
+   "Perdeyi nereye takacağına karar ver: kanadın üstüne, pencere boşluğunun içine veya duvara.",
+   "Ölçü al: kanada takılacaksa camın görünen genişliğine iki yandan 2-3 cm ekle.",
+   "Montaj ayaklarını yerine koyup kalemle işaretle; ayaklar perde genişliğine eşit dağılsın.",
+   "Delmeden aparat kullanıyorsan aparatı kanadın üst kenarına geçir ve ayakları aparata vidala.",
+   "Duvara takıyorsan dedektörü işaretlerde gezdir, sonra 6 mm delik açıp dübelleri tak.",
+   "Ayakları vidalarla sabitle.",
+   "Perdenin üst kutusunu ayaklara önden geçir ve arkaya doğru bastırarak klipsle.",
+   "Perdeyi indirip kaldır; kanadın açılıp kapandığını kontrol et.",
+   "İp veya zinciri gergiyle duvara sabitle."
+  ],
+  "ustaya_git": [
+   "Dedektör her yerde ötüyorsa",
+   "Perde 2 basamaklı merdivenle ulaşılamayacak yüksekliğe takılacaksa"
+  ],
+  "kontrol": "Perde düz iniyor ve çıkıyor, ayaklar oynamıyor ve pencere perdeye çarpmadan açılıyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC012",
+  "kategori": "pencere_perde",
+  "ad": "Manuel panjur kayışı koptu (kayış değişimi)",
+  "foto_ipuclari": [
+   "Duvardaki kayış sarıcı kutusundan sarkan kopuk kayış",
+   "Pencere üstünde içeriden kapağı açılan panjur kutusu",
+   "Panjur kayışı yıpranmış, liflenmiş"
+  ],
+  "benzer_arizalar": [],
+  "zorluk": 3,
+  "sure_dk": 60,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Panjur kayışı",
+    "miktar": "eski kayış boyu kadar",
+    "not": "Eskisinin genişliğini ölç (genelde 14 veya 22 mm); boyunu ölçemiyorsan pencere yüksekliğinin 2,5 katı al",
+    "arama": "panjur kayışı"
+   },
+   {
+    "ad": "Panjur kayış sarıcı",
+    "miktar": "1 adet",
+    "not": "Eski sarıcının yayı zayıfsa veya kırıksa; aynı genişlikte al",
+    "arama": "panjur kayış sarıcı"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Sağlam iki basamaklı merdiven",
+   "Makas",
+   "Metre",
+   "Mandal"
+  ],
+  "uyarilar": [
+   "Panjur tamamen inmiş ve pervaza oturmuş olmalı; yukarıda kaldıysa işe başlama.",
+   "Yalnız içeriden aç; panjur kutusu dışarıdan açılıyorsa yapma.",
+   "Sarıcının yayı gerilidir; makarayı birden bırakma, hızla döner.",
+   "Pencereden dışarı sarkma."
+  ],
+  "adimlar": [
+   "Panjurun tamamen aşağıda olduğunu gör; yukarıda takılı kaldıysa altına el sokma ve ustaya git.",
+   "Duvardaki sarıcı kutusunun vidalarını sök, sarıcıyı yuvasından çek.",
+   "Sarıcıdaki eski kayışı bir mandalla sarıcının ağzına tuttur, makara dönmesin.",
+   "Merdivenle panjur kutusunun iç kapağını aç; kayışın sarıldığı makarayı bul.",
+   "Makaradaki sarımın fotoğrafını çek; yeni kayışı da bu kalınlığa kadar saracaksın.",
+   "Eski kayışı makaradan elinle tur tur çöz ve ucunu makaranın yuvasından çıkar.",
+   "Yeni kayışın ucunu aynı yuvaya eskisi gibi tak.",
+   "Kayışı makaranın etrafından elinle sar; aşağı inen kısım odaya bakan taraftan insin ve fotoğraftaki kalınlığa gelince dur.",
+   "Sarıcıdaki eski kayışı mandalı tutarak çıkar; yeni kayışı sarıcının içindeki resme göre makarasına tak, gerekiyorsa fazlasını kes.",
+   "Sarıcıyı yuvasına koy ve vidala.",
+   "Kayışı yavaşça çekip panjuru biraz kaldır, sonra indir; düzgünse sonuna kadar kaldırıp indir.",
+   "Panjur kutusunun kapağını kapat."
+  ],
+  "ustaya_git": [
+   "Panjur yukarıda takılı kaldıysa",
+   "Panjur kutusu yalnız dışarıdan açılıyorsa",
+   "Makara, mil veya panjur çıtaları kırıksa",
+   "Yeni kayışla panjur sonuna kadar çıkmıyorsa"
+  ],
+  "kontrol": "Kayış çekince panjur sonuna kadar çıkıyor, bırakınca kayış sarıcıya geri sarılıyor ve panjur yavaşça iniyor.",
+  "riskli_yonlendirme": "RSK014"
+ },
+ {
+  "id": "PNC013",
+  "kategori": "pencere_perde",
+  "ad": "Pencere camında buğu ve yoğuşma",
+  "foto_ipuclari": [
+   "Camın oda tarafında su damlaları, özellikle alt kenarda",
+   "Pencere köşelerinde veya fitilde siyah küf",
+   "İki cam arasında silinemeyen buğu"
+  ],
+  "benzer_arizalar": [
+   "PNC014"
+  ],
+  "zorluk": 1,
+  "sure_dk": 15,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Nem ölçer (higrometre)",
+    "miktar": "1 adet",
+    "not": "Oda nemi yüzde 40-60 arası iyi",
+    "arama": "nem ölçer"
+   },
+   {
+    "ad": "Küf temizleyici",
+    "miktar": "1 şişe",
+    "not": "Başka temizlik ürünüyle karıştırma",
+    "arama": "küf temizleyici sprey"
+   }
+  ],
+  "aletler": [
+   "Emici bez",
+   "Lastik çekçek"
+  ],
+  "uyarilar": [
+   "Küf temizleyiciyi başka bir kimyasalla, özellikle çamaşır suyuyla karıştırma.",
+   "Küf temizlerken eldiven giy ve pencereyi aç.",
+   "Buğu iki camın arasındaysa silinmez: camcı çağır."
+  ],
+  "adimlar": [
+   "Buğu camın oda tarafında mı bak: parmağınla silince iz kalıyorsa odadaki nemdendir.",
+   "Sabah camdaki suyu çekçekle aşağı indir ve bezle kurula.",
+   "Günde 2-3 kez pencereleri 5-10 dakika sonuna kadar aç; aralık bırakmak yerine kısa ve tam aç.",
+   "Çamaşırı mümkünse kapalı odada kurutma; kurutuyorsan o odayı havalandır.",
+   "Yemek pişirirken ve banyodan sonra aspiratörü çalıştır veya pencereyi aç.",
+   "Kalın perdeyi ve eşyayı camdan biraz uzak tut; hava dolaşsın.",
+   "Fitildeki ve köşelerdeki küfü eldivenle küf temizleyiciyle sil, kurula.",
+   "Nem ölçerle bak; nem yüzde 60'ın üstündeyse havalandırmayı artır."
+  ],
+  "ustaya_git": [
+   "Buğu iki camın arasındaysa (ısıcam bozulmuş)",
+   "Duvarda da yaygın küf ve ıslaklık varsa",
+   "Havalandırmaya rağmen her gün cam sırılsıklamsa"
+  ],
+  "kontrol": "Sabahları camda damla toplanmıyor veya çok az toplanıyor ve küf geri gelmiyor.",
+  "riskli_yonlendirme": "RSK016"
+ },
+ {
+  "id": "PNC014",
+  "kategori": "pencere_perde",
+  "ad": "PVC pencerenin su tahliye delikleri tıkalı",
+  "foto_ipuclari": [
+   "Kasa alt kanalında su birikintisi",
+   "Alt kanalda küçük dikdörtgen delikler",
+   "Yağmurdan sonra pencere içine su sızmış"
+  ],
+  "benzer_arizalar": [
+   "PNC013",
+   "PNC004"
+  ],
+  "zorluk": 1,
+  "sure_dk": 20,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Esnek temizlik çubuğu veya ince plastik kablo bağı",
+    "miktar": "birkaç adet",
+    "not": "Metal tel profili çizebilir",
+    "arama": "kablo bağı"
+   }
+  ],
+  "aletler": [
+   "Elektrik süpürgesi (ince uçlu)",
+   "Eski diş fırçası",
+   "Bir bardak su"
+  ],
+  "uyarilar": [
+   "Yalnız içeriden çalış; dıştaki tahliye kapaklarını temizlemek için dışarı sarkma."
+  ],
+  "adimlar": [
+   "Pencereyi tamamen aç.",
+   "Kasanın alt kanalındaki yaprak, toz ve kiri süpürgeyle çek.",
+   "Kanalın dibindeki küçük dikdörtgen delikleri bul (genelde iki veya üç tane).",
+   "Kablo bağının ucunu deliğe sok ve ileri geri oynatarak tıkanıklığı aç.",
+   "Kanalı diş fırçasıyla fırçala, tozu tekrar çek.",
+   "Kanala yavaşça bir bardak su dök.",
+   "Suyun birkaç dakikada kanaldan çekildiğini izle.",
+   "Su hâlâ duruyorsa delikleri tekrar temizle."
+  ],
+  "ustaya_git": [
+   "Su kanaldan çekilmiyor ve delikler dışarıdan tıkalı görünüyorsa",
+   "Su kasa ile duvar arasından içeri giriyorsa"
+  ],
+  "kontrol": "Kanala dökülen su birkaç dakikada boşalıyor ve yağmurda içeri su girmiyor.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC015",
+  "kategori": "pencere_perde",
+  "ad": "Ahşap pencere kanadı şişmiş ve sıkışıyor",
+  "foto_ipuclari": [
+   "Ahşap kanat kenarında boya aşınması ve sürtme izi",
+   "Kanat kasaya sıkışmış, kapanmıyor",
+   "Ahşapta nem lekesi veya kabarmış boya"
+  ],
+  "benzer_arizalar": [
+   "PNC001"
+  ],
+  "zorluk": 3,
+  "sure_dk": 90,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "Mum veya kalıp sabun",
+    "miktar": "1 adet",
+    "not": "Sürten kenara sürmek için",
+    "arama": "beyaz mum"
+   },
+   {
+    "ad": "Zımpara kâğıdı 80 ve 120 kum",
+    "miktar": "2'şer yaprak",
+    "not": "",
+    "arama": "zımpara kağıdı"
+   },
+   {
+    "ad": "Ahşap koruyucu vernik veya boya",
+    "miktar": "1 küçük kutu",
+    "not": "Açılan çıplak ahşabı kapatmak için",
+    "arama": "ahşap koruyucu vernik"
+   }
+  ],
+  "aletler": [
+   "Yıldız tornavida",
+   "Zımpara takozu",
+   "Fırça",
+   "Toz maskesi"
+  ],
+  "uyarilar": [
+   "Hep içeriden çalış; pencereden dışarı sarkma.",
+   "Kanadı menteşeden çıkarmak gerekirse iki kişi yapın; kanat ağırdır.",
+   "Ev 2000'den eskiyse ve kanat eski boyalıysa zımparalama; boyada kurşun olabilir, ustaya danış."
+  ],
+  "adimlar": [
+   "Önce menteşe vidalarını sık; kanat sarkıksa bu yeterli olabilir.",
+   "Sürtme izini bul; izin olduğu kenar şişmiştir.",
+   "Kuru bir günde pencereyi birkaç saat açık bırak, ahşap biraz kurusun.",
+   "Sürten kenara mum veya sabun sür ve kanadı birkaç kez aç kapa.",
+   "Hâlâ sıkışıyorsa ve boya yeniyse sürten yeri zımpara takozuyla az az zımparala.",
+   "Her 2-3 dakikada kanadı kapatıp dene; fazla alma, kış geçince ahşap geri küçülür.",
+   "Kenar menteşe tarafındaysa veya altta kalıyorsa kanadı iki kişi menteşeden çıkarıp masaya yatırın ve orada zımparalayın.",
+   "Açılan çıplak ahşabı tozdan temizle ve vernik ya da boyayla kapat; su çekmesin."
+  ],
+  "ustaya_git": [
+   "Ahşap çürümüş, parmakla bastırınca çöküyorsa",
+   "Kanadın rendelenmesi gerekecek kadar sıkışıyorsa",
+   "Boya eski ve ev 2000'den eskiyse"
+  ],
+  "kontrol": "Kanat zorlamadan kapanıyor, kilit oturuyor ve açılan ahşap kapatılmış.",
+  "riskli_yonlendirme": null
+ },
+ {
+  "id": "PNC016",
+  "kategori": "pencere_perde",
+  "ad": "PVC balkon kapısı alttan sürtüyor veya kapanmıyor",
+  "foto_ipuclari": [
+   "Balkon kapısının alt köşesinde eşik veya kasa üzerinde sürtme izi",
+   "Kapı kol tarafında aşağı düşmüş",
+   "Kol inmiyor veya zorla iniyor"
+  ],
+  "benzer_arizalar": [
+   "PNC001"
+  ],
+  "zorluk": 2,
+  "sure_dk": 30,
+  "guvenlik": "dusuk",
+  "malzemeler": [
+   {
+    "ad": "PVC pencere ayar anahtarı (alyan 4 mm)",
+    "miktar": "1 adet",
+    "not": "Normal 4 mm alyan da olur",
+    "arama": "pvc pencere ayar anahtarı"
+   },
+   {
+    "ad": "Silikonlu yağlayıcı sprey",
+    "miktar": "1 kutu",
+    "not": "",
+    "arama": "silikon sprey yağlayıcı"
+   }
+  ],
+  "aletler": [
+   "Alyan anahtar seti",
+   "Bez"
+  ],
+  "uyarilar": [
+   "Kapıyı menteşeden çıkarma; ağırdır ve ayar takılıyken yapılır.",
+   "Ayar vidasını bir turdan fazla çevirme."
+  ],
+  "adimlar": [
+   "Kapıyı açıp eşiğe nerede sürttüğüne bak.",
+   "Mekanizmayı, mantarları ve menteşeleri bezle sil, biraz yağ sık.",
+   "Alt menteşenin plastik kapağını çıkar.",
+   "Menteşenin üstündeki vidaya alyanı tak; çeyrek tur çevirip kapıyı kapatarak dene.",
+   "Kapı yükselmediyse vidayı ters yöne çeyrek tur çevir ve tekrar dene.",
+   "Kapı kol tarafında hâlâ düşükse üstteki makasın yan vidasını çeyrek tur çevir; kapının üst köşesi menteşe tarafına çekilince kol tarafı yükselir, kötüleşirse ters çevir.",
+   "Her ayardan sonra kapıyı açıp kapat ve kolu indir.",
+   "Kapı rahat kapanınca menteşe kapağını tak."
+  ],
+  "ustaya_git": [
+   "Menteşe çatlak veya kırıksa",
+   "Eşik profili kalkmış veya kırıksa",
+   "Cam kanadın içinde kaymışsa (camcı veya PVC ustası)"
+  ],
+  "kontrol": "Kapı eşiğe sürtmeden kapanıyor ve kol zorlanmadan iniyor.",
+  "riskli_yonlendirme": null
+ }
+]
