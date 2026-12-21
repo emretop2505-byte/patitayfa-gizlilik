@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Patitayfa Gizlilik Politikası</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --tx: #1f1d1a; --mu: #5f5b54;
+    --pr: #6a45c4; --ln: #e4e0d8; --warn-bg: #fff4d6; --warn-ln: #e3c46a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #191919; --card: #242424; --tx: #f2f0ea; --mu: #b3afa6;
+      --pr: #a98cf0; --ln: #383838; --warn-bg: #3a3220; --warn-ln: #8a7432;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--tx);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--pr); }
+  h2 { font-size: 1.25rem; margin: 40px 0 10px; scroll-margin-top: 16px; }
+  .meta { color: var(--mu); margin: 0 0 24px; }
+  .card {
+    background: var(--card); border: 1px solid var(--ln); border-radius: 14px;
+    padding: 18px 20px; margin: 16px 0;
+  }
+  .draft {
+    background: var(--warn-bg); border: 1px solid var(--warn-ln);
+    border-radius: 12px; padding: 12px 16px; margin-bottom: 24px;
+  }
+  .fill { background: var(--warn-bg); border-radius: 4px; padding: 0 4px; }
+  nav ol { margin: 0; padding-left: 20px; }
+  nav a, a { color: var(--pr); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--ln); }
+  th { color: var(--mu); font-weight: 600; }
+  .path { font-weight: 600; white-space: nowrap; }
+  footer { color: var(--mu); font-size: 0.9rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+
+<div class="draft"><strong>TASLAK (yayınlanmadı):</strong> iOS 1.0 için hazırlandı. Hukuk incelemesinden ve iOS yayınından önce canlı <code>gizlilik.html</code> yerine konmamalıdır. Not: “1. Hesap” ve “Bulut yedekleme” bölümleri hesaplı sürümü anlatır; yayındaki uygulamada hesap kapalı ve kullanıcı anonim kimlikle çalışır. Yayından önce bu bölümler uygulamanın gerçek durumuna göre düzeltilmelidir.</div>
+<h1>Patitayfa Gizlilik Politikası</h1>
+<p class="meta">
+  Son güncelleme: <span class="fill">YAYIN TARİHİ (2.3.0)</span><br>
+  Veri sorumlusu: Emre Top (kişisel hesap), İstanbul / Bakırköy,
+  <a href="mailto:patitayfa@gmail.com">patitayfa@gmail.com</a>
+</p>
+
+<nav class="card" aria-label="İçindekiler">
+  <ol>
+    <li><a href="#kisaca">Kısaca</a></li>
+    <li><a href="#hesap">Hesap</a></li>
+    <li><a href="#cihaz">Cihazınızda kalan veriler</a></li>
+    <li><a href="#yedek">Bulut yedekleme (isteğe bağlı)</a></li>
+    <li><a href="#ortak">Ortak listelerdeki veriler</a></li>
+    <li><a href="#radar">Konum (Radar)</a></li>
+    <li><a href="#reklam">Reklamlar</a></li>
+    <li><a href="#abonelik">Pati Plus abonelikleri</a></li>
+    <li><a href="#saglayicilar">Kullandığımız hizmet sağlayıcılar</a></li>
+    <li><a href="#saklama">Saklama</a></li>
+    <li><a href="#verilerimi-sil">Verilerimi ve hesabımı sil</a></li>
+    <li><a href="#guvenlik">Güvenlik</a></li>
+    <li><a href="#cocuklar">Çocuklar</a></li>
+    <li><a href="#haklar">Haklarınız</a></li>
+    <li><a href="#degisiklikler">Değişiklikler</a></li>
+  </ol>
+</nav>
+
+<h2 id="kisaca">Kısaca</h2>
+<ul>
+  <li><strong>Hesap için e-posta adresiniz, adınız soyadınız ve hayvanınızın adı</strong>
+    kullanılır (e-posta, Google ya da Apple ile giriş). Hesap açmak isteğe
+    bağlıdır; misafir olarak da kullanabilirsiniz. Telefon numarası istemiyoruz.</li>
+  <li><strong>Hayvanınızın bilgileri varsayılan olarak telefonunuzda kalır.</strong>
+    Bunları buluta yalnızca siz <em>Bulut yedekleme</em>yi açarsanız, yalnızca
+    size özel olarak yedekleriz.</li>
+  <li><strong>Ortak listelere yalnızca sizin eklediğiniz kayıtlar gider</strong>
+    (mekân, kayıp ilanı, alarm, yürüyüş) ve bunlar diğer kullanıcılara
+    görünür.</li>
+  <li><strong>Konum isteğe bağlıdır</strong> ve yalnızca Radar içindir; yalnızca
+    yaklaşık konum istenir.</li>
+  <li><strong>Mikrofon yalnızca Pati Tercüman içindir.</strong> Ses kaydı
+    cihazınızda işlenir, hiçbir sunucuya gönderilmez ve saklanmaz.</li>
+  <li><strong>Ücretsiz kullanımda Google AdMob reklamları gösterilir;</strong>
+    Pati Plus üyelerine reklam gösterilmez. Uygulama çökmelerini düzeltmek için
+    Firebase Crashlytics kullanırız. Analiz aracı kullanmıyoruz ve verilerinizi
+    satmıyoruz.</li>
+</ul>
+
+<h2 id="hesap">1. Hesap</h2>
+<p>Hesap açmak isteğe bağlıdır. E-posta ve şifreyle, Google hesabınızla ya da
+(iPhone'da) Apple ile oturum açabilirsiniz. Firebase Authentication e-posta
+adresinizi, adınızı soyadınızı ve size özel bir kullanıcı kimliğini saklar.
+Apple ile girişte e-postanızı gizlemeyi seçerseniz Apple'ın yönlendirme adresi
+saklanır. Şifreniz bize görünmez. E-posta adresiniz diğer kullanıcılara
+gösterilmez. İlk girişte sorduğumuz hayvanınızın adı yalnızca cihazınızda
+saklanır.</p>
+
+<h2 id="cihaz">2. Cihazınızda kalan veriler</h2>
+<p>Hayvan profilleri, mikroçip numarası, bakım görevleri, sağlık karnesi, kilo
+geçmişi, favori mekânlar, görünen adınız, tema ve bildirim tercihleriniz
+cihazınızın yerel depolamasında saklanır. Bulut yedekleme kapalıyken bunlara
+biz erişemeyiz. AI Kontrol fotoğrafları yalnızca cihazınızda işlenir; hiçbir
+sunucuya gönderilmez.</p>
+<p>Pati Bütçem harcamaları, Pati Rutinim, Pati Döngüm kayıtları, Pati Stokları
+ve Pati Albüm'deki fotoğraf ve videolar da yalnızca cihazınızda saklanır; bulut
+yedeklemeye dahil değildir. Albümden "Galeriye kaydet" dediğinizde dosya
+telefonunuzun galerisine kopyalanır.</p>
+<p>Pati Tercüman, mikrofon izni verdiğinizde birkaç saniyelik ses kaydını
+yalnızca cihazınızda inceler ve hemen siler. Sonuçlar eğlence amaçlıdır; gerçek
+bir hayvan dili çevirisi değildir. Paylaşım kartı yalnızca siz "Paylaş" derseniz
+seçtiğiniz uygulamaya gönderilir.</p>
+
+<h2 id="yedek">3. Bulut yedekleme (isteğe bağlı)</h2>
+<ul>
+  <li>Varsayılan olarak <strong>kapalıdır</strong>. Profil › Hesap › Bulut
+    yedekleme ekranından açıp kapatabilirsiniz; e-postası doğrulanmış hesap
+    gerekir.</li>
+  <li>Açıkken hayvan profilleri, sağlık ve aşı kayıtları, kilo geçmişi, bakım
+    görevleri ve tamamlama kayıtları ile uygulama ayarları
+    <strong>yalnızca sizin erişebildiğiniz</strong> bir alana yedeklenir.</li>
+  <li><strong>Mikroçip numarası, notlar ve ilçe</strong> ayrı anahtarlarla
+    korunur; her biri varsayılan olarak kapalıdır ve siz açmadıkça yedeklenmez.</li>
+  <li>Senkron için cihazınıza rastgele bir kurulum kimliği atanır. Bu kimlik
+    donanım ya da reklam kimliği değildir.</li>
+  <li>Fotoğraflar, Alarm ve Radar verileri yedeklenmez.</li>
+  <li>“Buluttaki yedeği kaldır” ile yedeği istediğiniz an silebilirsiniz;
+    telefonunuzdaki kayıtlar silinmez.</li>
+</ul>
+
+<h2 id="ortak">4. Ortak listelerdeki veriler</h2>
+<p>Aşağıdaki kayıtları siz eklediğinizde Google Firebase (Cloud Firestore)
+üzerinde saklanır ve <strong>uygulamanın oturum açmış kullanıcılarına
+görünür</strong>:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Bölüm</th><th scope="col">Paylaşılan</th></tr></thead>
+  <tbody>
+    <tr><td>Mekân</td><td>mekân adı, ilçe, tür, kabul durumu, not</td></tr>
+    <tr><td>Kayıp</td><td>hayvanın adı/tanımı, tür, ırk, ilçe, yaklaşık yer, son görülme zamanı, özellikler, durum</td></tr>
+    <tr><td>Alarm</td><td>risk türü, ilçe, yaklaşık bölge, açıklama</td></tr>
+    <tr><td>Yürüyüş</td><td>halka açık buluşma yeri, ilçe, tarih-saat, kişi sınırı</td></tr>
+    <tr><td>Radar</td><td>yaklaşık bölge kodu, enerji ve sosyallik tercihi</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Her kayıtla birlikte kullanıcı kimliğiniz ve zaman bilgisi saklanır; bu
+kimlik kaydı yalnızca sahibinin düzenleyip silebilmesini sağlar. E-posta
+adresiniz kayıtlarla paylaşılmaz.</p>
+<p><strong>Lütfen serbest metin alanlarına</strong> telefon numarası, ev adresi
+ya da başkasına ait kişisel bilgi <strong>yazmayın</strong>.</p>
+<p><strong>Şikâyet ve engelleme:</strong> Bir içeriği şikâyet ettiğinizde
+şikâyet kaydı ve kullanıcı kimliğiniz yalnızca yöneticilerin incelemesi için
+saklanır. Engellediğiniz kullanıcıların içerikleri size gösterilmez.
+Uygunsuz içeriğe tolerans gösterilmez; şikâyetler incelenir.</p>
+
+<h2 id="radar">5. Konum (Radar)</h2>
+<ul>
+  <li>Radar <strong>varsayılan olarak kapalıdır</strong>.</li>
+  <li>Açtığınızda uygulama yalnızca <strong>yaklaşık konum</strong> izni ister;
+    kesin konum istenmez.</li>
+  <li>Konumunuz cihazınızda yaklaşık bir bölgeye yuvarlanır. Buluta yalnızca bu
+    bölge kodu gider; enlem ve boylam kaydedilmez.</li>
+  <li>Radar'ı kapattığınızda kaydınız silinir; kayıtlar en fazla 60 dakika
+    tutulur.</li>
+</ul>
+
+<h2 id="reklam">6. Reklamlar</h2>
+<ul>
+  <li>Android ve iPhone sürümlerinde, Pati Plus üyesi olmayan kullanıcılara
+    Google AdMob aracılığıyla alt menünün üstünde bir banner ve bölümler arasında
+    geçerken ara sıra tam ekran reklam gösterilir (en az 2 dakika arayla, günde
+    en fazla 8). Acil, Kayıp, Alarm, hesap, gizlilik ve satın alma ekranlarında
+    reklam gösterilmez.</li>
+  <li>Android'de Google, reklamları sunmak ve kişiselleştirmek için cihazın
+    reklam kimliğini kullanabilir. Telefonunuzun ayarlarından reklam kimliğini
+    sıfırlayabilir ya da silebilirsiniz.</li>
+  <li>İlk açılışta Google'ın onay penceresi (KVKK/GDPR) ve Apple'ın “Uygulamaların
+    takip etmesine izin ver” sorusu gösterilebilir. İzin verirseniz Google,
+    reklamları kişiselleştirmek için cihazın reklam tanımlayıcısını (IDFA)
+    kullanabilir. İzin vermezseniz IDFA paylaşılmaz ve kişiselleştirilmemiş reklam
+    gösterilir.</li>
+  <li>Google AdMob, reklamı sunmak, sıklığını sınırlamak ve kötüye kullanımı
+    önlemek için IP adresi, cihaz modeli, işletim sistemi, dil ve reklam
+    etkileşimi gibi bilgileri işler. Hayvan kayıtlarınız, konumunuz, ses
+    kayıtlarınız ve fotoğraflarınız reklam ağıyla paylaşılmaz.</li>
+  <li>İzni sonradan <span class="path">iPhone Ayarlar › Gizlilik ve Güvenlik ›
+    Takip</span> bölümünden değiştirebilirsiniz.</li>
+</ul>
+
+<h2 id="abonelik">7. Pati Plus abonelikleri</h2>
+<ul>
+  <li>Pati Plus aylık ve yıllık otomatik yenilenen bir aboneliktir. Ödeme,
+    iPhone'da Apple Kimliğinizden, Android'de Google Play hesabınızdan alınır.
+    Kart ve ödeme bilgilerinizi görmeyiz.</li>
+  <li>Uygulama, aboneliğinizin etkin olup olmadığını Apple/Google mağazasından
+    öğrenir ve bu bilgiyi yalnızca cihazınızda saklar.</li>
+  <li>İptal ve iade: iPhone'da <span class="path">Ayarlar › adınız ›
+    Abonelikler</span>, Android'de <span class="path">Google Play › Ödemeler ve
+    abonelikler</span>. İade talepleri Apple veya Google üzerinden yapılır.</li>
+</ul>
+
+<h2 id="saglayicilar">8. Kullandığımız hizmet sağlayıcılar</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Sağlayıcı</th><th scope="col">Hizmet</th><th scope="col">Konum</th></tr></thead>
+  <tbody>
+    <tr><td>Google (Firebase)</td><td>Authentication (hesap), Cloud Firestore (ortak listeler ve isteğe bağlı yedek), App Check (uygulama doğrulama), Crashlytics (çökme raporu: cihaz modeli, işletim sistemi, hata kaydı; kişisel içerik eklenmez)</td><td>AB (europe-west1, Belçika)</td></tr>
+    <tr><td>Google (AdMob)</td><td>Reklam gösterimi (Pati Plus üyesi olmayanlara)</td><td>Küresel</td></tr>
+    <tr><td>Google Play / Apple App Store</td><td>Pati Plus abonelik ödemeleri (kart bilgileriniz bize gelmez)</td><td>Küresel</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Firebase, hizmeti sunarken IP adresi ve cihaz bilgisi gibi teknik verileri
+işleyebilir. Google'ın gizlilik politikası:
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<p><strong>Kullanmadıklarımız:</strong> analiz araçları, sosyal medya izleyicileri,
+konumunuzu ya da hayvan kayıtlarınızı reklam için paylaşma.</p>
+<p><strong>Bildirimler:</strong> Günlük hatırlatmalar (09:30 ve 19:30) yalnızca
+izin verirseniz telefonunuzun içinde zamanlanır; bunun için hiçbir sunucuya veri
+gönderilmez. Profil › Bildirim'den kapatabilirsiniz.</p>
+
+<h2 id="saklama">9. Saklama</h2>
+<ul>
+  <li>Cihazdaki veriler: siz silene kadar.</li>
+  <li>Bulut yedeği: siz kaldırana ya da hesabınızı silene kadar.</li>
+  <li>Mekân, ilan, alarm, yürüyüş: siz silene ya da hesabınızı silene kadar.</li>
+  <li>Radar kaydı: en fazla 60 dakika.</li>
+</ul>
+
+<h2 id="verilerimi-sil">10. Verilerimi ve hesabımı sil</h2>
+<div class="card">
+  <p><strong>Hesabı silmek:</strong> <span class="path">Profil › Hesap ›
+  Hesabı sil</span>. Önce buluttaki size özel veriler silinir, sonra hesabınız
+  kapatılır. İşlem yarıda kalırsa uygulamayı yeniden açtığınızda kaldığı yerden
+  tamamlanır.</p>
+  <p><strong>Yalnızca bu cihazdaki verileri silmek:</strong>
+  <span class="path">Profil › Gizlilik › Tüm verilerimi sil</span>.</p>
+  <p><strong>Uygulamaya erişemiyorsanız:</strong> ayrıntılar için
+  <a href="hesap-silme.html">Hesap silme</a> sayfasına bakın.</p>
+  <p><strong>Silinmeyenler:</strong> başka kullanıcıların kayıtları ve
+  yöneticilerin şikâyet incelemelerine ait, kimliğinizi içermeyen işlem
+  kayıtları.</p>
+</div>
+
+<h2 id="guvenlik">11. Güvenlik</h2>
+<ul>
+  <li>Bulut kayıtlarına erişim güvenlik kurallarıyla sınırlandırılmıştır;
+    yedeğinize yalnızca siz erişebilirsiniz.</li>
+  <li>Bağlantılar şifrelidir (HTTPS/TLS).</li>
+  <li>Cihazdaki veriler cihazınızın kendi güvenliğine bağlıdır.</li>
+</ul>
+<p>Hiçbir sistem tamamen güvenli değildir. Bir veri ihlali olursa KVKK'nın
+öngördüğü şekilde Kurul'a ve ilgili kişilere bildirim yapılır.</p>
+
+<h2 id="cocuklar">12. Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir.</p>
+
+<h2 id="haklar">13. Haklarınız</h2>
+<p>KVKK m.11 kapsamındaki haklarınız için
+<a href="mailto:patitayfa@gmail.com">patitayfa@gmail.com</a> adresine
+yazabilirsiniz.</p>
+
+<h2 id="degisiklikler">14. Değişiklikler</h2>
+<p>Bu politikayı güncellediğimizde “Son güncelleme” tarihini değiştirir, önemli
+değişiklikleri uygulama içinde duyururuz.</p>
+
+<footer>Patitayfa</footer>
+</main>
+</body>
+</html>
