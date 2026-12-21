@@ -50,7 +50,7 @@
 
 <h1>Patitayfa Gizlilik Politikası</h1>
 <p class="meta">
-  Son güncelleme: 15.12.2026<br>
+  Son güncelleme: 22 Aralık 2026<br>
   Veri sorumlusu: Emre Top (kişisel hesap), İstanbul / Bakırköy,
   <a href="mailto:patitayfa@gmail.com">patitayfa@gmail.com</a>
 </p>
@@ -63,6 +63,8 @@
     <li><a href="#yedek">Bulut yedekleme (isteğe bağlı)</a></li>
     <li><a href="#ortak">Ortak listelerdeki veriler</a></li>
     <li><a href="#radar">Konum (Radar)</a></li>
+    <li><a href="#reklam">Reklamlar</a></li>
+    <li><a href="#abonelik">Pati Plus abonelikleri</a></li>
     <li><a href="#saglayicilar">Kullandığımız hizmet sağlayıcılar</a></li>
     <li><a href="#saklama">Saklama</a></li>
     <li><a href="#verilerimi-sil">Verilerimi ve hesabımı sil</a></li>
@@ -75,8 +77,9 @@
 
 <h2 id="kisaca">Kısaca</h2>
 <ul>
-  <li><strong>Hesap için yalnızca e-posta adresiniz</strong> (ya da Google ile
-    giriş) kullanılır. Telefon numarası istemiyoruz.</li>
+  <li><strong>Hesap için e-posta adresiniz, adınız soyadınız ve hayvanınızın adı</strong>
+    kullanılır (e-posta, Google ya da Apple ile giriş). Hesap açmak isteğe
+    bağlıdır; misafir olarak da kullanabilirsiniz. Telefon numarası istemiyoruz.</li>
   <li><strong>Hayvanınızın bilgileri varsayılan olarak telefonunuzda kalır.</strong>
     Bunları buluta yalnızca siz <em>Bulut yedekleme</em>yi açarsanız, yalnızca
     size özel olarak yedekleriz.</li>
@@ -87,15 +90,20 @@
     yaklaşık konum istenir.</li>
   <li><strong>Mikrofon yalnızca Pati Tercüman içindir.</strong> Ses kaydı
     cihazınızda işlenir, hiçbir sunucuya gönderilmez ve saklanmaz.</li>
-  <li><strong>Reklam, analiz ya da izleme aracı kullanmıyoruz.</strong>
-    Verilerinizi satmıyoruz.</li>
+  <li><strong>Ücretsiz kullanımda Google AdMob reklamları gösterilir;</strong>
+    Pati Plus üyelerine reklam gösterilmez. Uygulama çökmelerini düzeltmek için
+    Firebase Crashlytics kullanırız. Analiz aracı kullanmıyoruz ve verilerinizi
+    satmıyoruz.</li>
 </ul>
 
 <h2 id="hesap">1. Hesap</h2>
-<p>Topluluk özelliklerini kullanmak için e-posta ve şifreyle ya da Google
-hesabınızla oturum açarsınız. Firebase Authentication e-posta adresinizi ve size
-özel bir kullanıcı kimliğini saklar. Şifreniz bize görünmez. E-posta adresiniz
-diğer kullanıcılara gösterilmez. Görünen adınız yalnızca cihazınızda saklanır.</p>
+<p>Hesap açmak isteğe bağlıdır. E-posta ve şifreyle, Google hesabınızla ya da
+(iPhone'da) Apple ile oturum açabilirsiniz. Firebase Authentication e-posta
+adresinizi, adınızı soyadınızı ve size özel bir kullanıcı kimliğini saklar.
+Apple ile girişte e-postanızı gizlemeyi seçerseniz Apple'ın yönlendirme adresi
+saklanır. Şifreniz bize görünmez. E-posta adresiniz diğer kullanıcılara
+gösterilmez. İlk girişte sorduğumuz hayvanınızın adı yalnızca cihazınızda
+saklanır.</p>
 
 <h2 id="cihaz">2. Cihazınızda kalan veriler</h2>
 <p>Hayvan profilleri, mikroçip numarası, bakım görevleri, sağlık karnesi, kilo
@@ -166,22 +174,62 @@ Uygunsuz içeriğe tolerans gösterilmez; şikâyetler incelenir.</p>
     tutulur.</li>
 </ul>
 
-<h2 id="saglayicilar">6. Kullandığımız hizmet sağlayıcılar</h2>
+<h2 id="reklam">6. Reklamlar</h2>
+<ul>
+  <li>Android ve iPhone sürümlerinde, Pati Plus üyesi olmayan kullanıcılara
+    Google AdMob aracılığıyla alt menünün üstünde bir banner ve bölümler arasında
+    geçerken ara sıra tam ekran reklam gösterilir (en az 2 dakika arayla, günde
+    en fazla 8). Acil, Kayıp, Alarm, hesap, gizlilik ve satın alma ekranlarında
+    reklam gösterilmez.</li>
+  <li>Android'de Google, reklamları sunmak ve kişiselleştirmek için cihazın
+    reklam kimliğini kullanabilir. Telefonunuzun ayarlarından reklam kimliğini
+    sıfırlayabilir ya da silebilirsiniz.</li>
+  <li>İlk açılışta Google'ın onay penceresi (KVKK/GDPR) ve Apple'ın “Uygulamaların
+    takip etmesine izin ver” sorusu gösterilebilir. İzin verirseniz Google,
+    reklamları kişiselleştirmek için cihazın reklam tanımlayıcısını (IDFA)
+    kullanabilir. İzin vermezseniz IDFA paylaşılmaz ve kişiselleştirilmemiş reklam
+    gösterilir.</li>
+  <li>Google AdMob, reklamı sunmak, sıklığını sınırlamak ve kötüye kullanımı
+    önlemek için IP adresi, cihaz modeli, işletim sistemi, dil ve reklam
+    etkileşimi gibi bilgileri işler. Hayvan kayıtlarınız, konumunuz, ses
+    kayıtlarınız ve fotoğraflarınız reklam ağıyla paylaşılmaz.</li>
+  <li>İzni sonradan <span class="path">iPhone Ayarlar › Gizlilik ve Güvenlik ›
+    Takip</span> bölümünden değiştirebilirsiniz.</li>
+</ul>
+
+<h2 id="abonelik">7. Pati Plus abonelikleri</h2>
+<ul>
+  <li>Pati Plus aylık ve yıllık otomatik yenilenen bir aboneliktir. Ödeme,
+    iPhone'da Apple Kimliğinizden, Android'de Google Play hesabınızdan alınır.
+    Kart ve ödeme bilgilerinizi görmeyiz.</li>
+  <li>Uygulama, aboneliğinizin etkin olup olmadığını Apple/Google mağazasından
+    öğrenir ve bu bilgiyi yalnızca cihazınızda saklar.</li>
+  <li>İptal ve iade: iPhone'da <span class="path">Ayarlar › adınız ›
+    Abonelikler</span>, Android'de <span class="path">Google Play › Ödemeler ve
+    abonelikler</span>. İade talepleri Apple veya Google üzerinden yapılır.</li>
+</ul>
+
+<h2 id="saglayicilar">8. Kullandığımız hizmet sağlayıcılar</h2>
 <div class="table-wrap">
 <table>
   <thead><tr><th scope="col">Sağlayıcı</th><th scope="col">Hizmet</th><th scope="col">Konum</th></tr></thead>
   <tbody>
-    <tr><td>Google (Firebase)</td><td>Authentication (hesap), Cloud Firestore (ortak listeler ve isteğe bağlı yedek), App Check (uygulama doğrulama)</td><td>AB (europe-west1, Belçika)</td></tr>
+    <tr><td>Google (Firebase)</td><td>Authentication (hesap), Cloud Firestore (ortak listeler ve isteğe bağlı yedek), App Check (uygulama doğrulama), Crashlytics (çökme raporu: cihaz modeli, işletim sistemi, hata kaydı; kişisel içerik eklenmez)</td><td>AB (europe-west1, Belçika)</td></tr>
+    <tr><td>Google (AdMob)</td><td>Reklam gösterimi (Pati Plus üyesi olmayanlara)</td><td>Küresel</td></tr>
+    <tr><td>Google Play / Apple App Store</td><td>Pati Plus abonelik ödemeleri (kart bilgileriniz bize gelmez)</td><td>Küresel</td></tr>
   </tbody>
 </table>
 </div>
 <p>Firebase, hizmeti sunarken IP adresi ve cihaz bilgisi gibi teknik verileri
 işleyebilir. Google'ın gizlilik politikası:
 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
-<p><strong>Kullanmadıklarımız:</strong> reklam ağları, analiz araçları, çökme
-raporlama, sosyal medya izleyicileri.</p>
+<p><strong>Kullanmadıklarımız:</strong> analiz araçları, sosyal medya izleyicileri,
+konumunuzu ya da hayvan kayıtlarınızı reklam için paylaşma.</p>
+<p><strong>Bildirimler:</strong> Günlük hatırlatmalar (09:30 ve 19:30) yalnızca
+izin verirseniz telefonunuzun içinde zamanlanır; bunun için hiçbir sunucuya veri
+gönderilmez. Profil › Bildirim'den kapatabilirsiniz.</p>
 
-<h2 id="saklama">7. Saklama</h2>
+<h2 id="saklama">9. Saklama</h2>
 <ul>
   <li>Cihazdaki veriler: siz silene kadar.</li>
   <li>Bulut yedeği: siz kaldırana ya da hesabınızı silene kadar.</li>
@@ -189,7 +237,7 @@ raporlama, sosyal medya izleyicileri.</p>
   <li>Radar kaydı: en fazla 60 dakika.</li>
 </ul>
 
-<h2 id="verilerimi-sil">8. Verilerimi ve hesabımı sil</h2>
+<h2 id="verilerimi-sil">10. Verilerimi ve hesabımı sil</h2>
 <div class="card">
   <p><strong>Hesabı silmek:</strong> <span class="path">Profil › Hesap ›
   Hesabı sil</span>. Önce buluttaki size özel veriler silinir, sonra hesabınız
@@ -204,7 +252,7 @@ raporlama, sosyal medya izleyicileri.</p>
   kayıtları.</p>
 </div>
 
-<h2 id="guvenlik">9. Güvenlik</h2>
+<h2 id="guvenlik">11. Güvenlik</h2>
 <ul>
   <li>Bulut kayıtlarına erişim güvenlik kurallarıyla sınırlandırılmıştır;
     yedeğinize yalnızca siz erişebilirsiniz.</li>
@@ -214,15 +262,15 @@ raporlama, sosyal medya izleyicileri.</p>
 <p>Hiçbir sistem tamamen güvenli değildir. Bir veri ihlali olursa KVKK'nın
 öngördüğü şekilde Kurul'a ve ilgili kişilere bildirim yapılır.</p>
 
-<h2 id="cocuklar">10. Çocuklar</h2>
+<h2 id="cocuklar">12. Çocuklar</h2>
 <p>Uygulama çocuklara yönelik değildir.</p>
 
-<h2 id="haklar">11. Haklarınız</h2>
+<h2 id="haklar">13. Haklarınız</h2>
 <p>KVKK m.11 kapsamındaki haklarınız için
 <a href="mailto:patitayfa@gmail.com">patitayfa@gmail.com</a> adresine
 yazabilirsiniz.</p>
 
-<h2 id="degisiklikler">12. Değişiklikler</h2>
+<h2 id="degisiklikler">14. Değişiklikler</h2>
 <p>Bu politikayı güncellediğimizde “Son güncelleme” tarihini değiştirir, önemli
 değişiklikleri uygulama içinde duyururuz.</p>
 
